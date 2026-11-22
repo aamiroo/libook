@@ -1,30 +1,47 @@
-// Dance with Linux — small UX helpers (progress bar + back-to-top)
+/* Small reader enhancements; mdBook remains responsible for navigation/search. */
 (function () {
-    var bar = document.createElement('div');
-    bar.id = 'dwl-progress';
-    document.body.appendChild(bar);
+  'use strict';
 
-    var topBtn = document.createElement('button');
-    topBtn.id = 'dwl-top-btn';
-    topBtn.setAttribute('aria-label', 'برو بالا');
-    topBtn.innerHTML = '&#8593;';
-    document.body.appendChild(topBtn);
+  if (document.getElementById('dwl-progress')) return;
 
-    var main = document.querySelector('.content main') || document.querySelector('main') || document.body;
+  var progress = document.createElement('div');
+  progress.id = 'dwl-progress';
+  progress.setAttribute('aria-hidden', 'true');
+  document.body.appendChild(progress);
 
-    function update() {
-        var scrollTop = window.scrollY || document.documentElement.scrollTop;
-        var docHeight = document.documentElement.scrollHeight - window.innerHeight;
-        var pct = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
-        bar.style.width = pct + '%';
-        topBtn.style.display = scrollTop > 400 ? 'flex' : 'none';
-    }
+  var topButton = document.createElement('button');
+  topButton.id = 'dwl-top-btn';
+  topButton.type = 'button';
+  topButton.setAttribute('aria-label', 'بازگشت به ابتدای صفحه');
+  topButton.title = 'بازگشت به بالا';
+  topButton.textContent = '↑';
+  document.body.appendChild(topButton);
 
-    topBtn.addEventListener('click', function () {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-    });
+  var scheduled = false;
 
-    window.addEventListener('scroll', update, { passive: true });
-    window.addEventListener('resize', update);
-    update();
+  function update() {
+    var root = document.documentElement;
+    var scrollTop = window.scrollY || root.scrollTop || 0;
+    var scrollable = Math.max(0, root.scrollHeight - window.innerHeight);
+    var percent = scrollable ? Math.min(100, (scrollTop / scrollable) * 100) : 0;
+
+    progress.style.width = percent.toFixed(2) + '%';
+    topButton.style.display = scrollTop > 480 ? 'flex' : 'none';
+    scheduled = false;
+  }
+
+  function requestUpdate() {
+    if (scheduled) return;
+    scheduled = true;
+    window.requestAnimationFrame(update);
+  }
+
+  topButton.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  window.addEventListener('scroll', requestUpdate, { passive: true });
+  window.addEventListener('resize', requestUpdate, { passive: true });
+  window.addEventListener('load', requestUpdate, { once: true });
+  requestUpdate();
 })();
