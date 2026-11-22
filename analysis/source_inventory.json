@@ -1,0 +1,3191 @@
+[
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/SUMMARY.md",
+    "kind": "index",
+    "title": "Summary",
+    "chapter": null,
+    "order": null,
+    "chars": 1837,
+    "words": 311,
+    "headings": [
+      {
+        "level": 1,
+        "title": "Summary"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": [
+      "./front-matter.md",
+      "./part1/Fedora.md",
+      "./part1/index.md",
+      "./part1/از-Red-Hatتا-Debian.md",
+      "./part1/جایی-که-لینوکس-ترکوند.md",
+      "./part1/حال-ندارم-بخونم-االن.md",
+      "./part1/خودآزمون-فصل-اول.md",
+      "./part1/داستان-شکلگیر-ی-لینوکس.md",
+      "./part1/شخصیتهای-اصلی.md",
+      "./part1/نصب-لینوکس-روی-virtual-box.md",
+      "./part1/نصب-لینوکس-روی-سیستم.md",
+      "./part1/نصب-لینوکس.md",
+      "./part1/نقش-نت-اسکیپ-در-مهم-کردن-لینوکس.md",
+      "./part1/نگاه-کمی-فنیتر-به-سیستمعامل.md",
+      "./part1/وقتی-از-آزادی-حرف-میزنیم-دقیقا-از-چی-حرف-میزنیم.md",
+      "./part1/چیز-ی-که-باعث-شد-لینوکس-فراتر-از-دنیای-برنامهنویسا-بره.md",
+      "./part2/1چککردن-PATH.md",
+      "./part2/2استفاده-از-کامند-help.md",
+      "./part2/3میتوانید-helpرا-با-دستور-ی-که-میخواهید-به-کار-ببرید.md",
+      "./part2/4دستور-man.md",
+      "./part2/5استفاده-از-info.md",
+      "./part2/Bashچگونه-کار-میکند.md",
+      "./part2/index.md",
+      "./part2/آرگمانها-arguments.md",
+      "./part2/آپشنها-options.md",
+      "./part2/آپشنهایی-که-مقدار-میپذیرند.md",
+      "./part2/بررسی-الگین-خود.md",
+      "./part2/بررسی-دایرکتور-یها.md",
+      "./part2/تمرین-فصل-دوم.md",
+      "./part2/جایی-که-آرگمانها-با-آپشنها-قاطی-میشوند.md",
+      "./part2/رفع-خطاهای-رایج.md",
+      "./part2/ساخت-فایل.md",
+      "./part2/شروع-کار-با-دسکتاپ.md",
+      "./part2/قدمزدن-در-فضای-دسکتاپ.md",
+      "./part2/متاکاراکتر-space.md",
+      "./part2/متاکاراکتر-امپرسند.md",
+      "./part2/متاکاراکتر-دابل-پایپالین.md",
+      "./part2/متاکاراکتر-دبل-امپرسند.md",
+      "./part2/متاکاراکتر-پایپ-pipe-با-عالمت.md",
+      "./part2/متاکاراکتر-کوچکتر-یا-یا-ورودی-استاندارد.md",
+      "./part2/متاکاراکتر-یا-خروجی-استاندارد.md",
+      "./part2/متاکاراکترها.md",
+      "./part2/متغیرهای-محیطی-enviroment-variables.md",
+      "./part2/میانبرهای-ترمینال.md",
+      "./part2/پاککردن-فایل-کامند-rmdir.md",
+      "./part2/پیداکردن-اطالعات-در-مورد-کامندها.md",
+      "./part2/چجور-ی-از-یک-shellخارج-شویم.md",
+      "./part2/چگونه-به-یک-shellدسترسی-داشته-باشیم.md",
+      "./part2/کامند-cp.md",
+      "./part2/کامند-mkdir.md",
+      "./part2/کامند-mv.md",
+      "./part2/کامند-rm.md",
+      "./part2/کامندهای-پایهای.md",
+      "./part2/کرنل-kernel.md",
+      "./part3/Relative-Path.md",
+      "./part3/Script-File-Permision.md",
+      "./part3/index.md",
+      "./part3/shellها.md",
+      "./part3/آرگمانهای-اسکریپت.md",
+      "./part3/اسکلت-یک-shell-script.md",
+      "./part3/تعریف-متغیر.md",
+      "./part3/تمرین-فصل-سوم.md",
+      "./part3/حذف-گروه.md",
+      "./part3/حلقهها.md",
+      "./part3/در-مورد-ساختن-گروهها.md",
+      "./part3/دستورات-برای-پرمیشنها.md",
+      "./part3/شرط-if.md",
+      "./part3/قولوقرارها-سر-اسمگذار-ی-اسکریپتها.md",
+      "./part3/مرجع-سریع-کامندها.md",
+      "./part3/مسیرها.md",
+      "./part3/ورودیها-و-خروجیها.md",
+      "./part3/چجور-ی-یک-shell-scriptرا-اجرا-میکنند.md",
+      "./لایسنس.md",
+      "./واژهنامه.md"
+    ]
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/front-matter.md",
+    "kind": "page",
+    "title": "💃 Dance with Linux",
+    "chapter": null,
+    "order": null,
+    "chars": 2420,
+    "words": 489,
+    "headings": [
+      {
+        "level": 1,
+        "title": "💃 Dance with Linux"
+      },
+      {
+        "level": 2,
+        "title": "سلام :)"
+      },
+      {
+        "level": 2,
+        "title": "این کتاب برای کیه؟"
+      },
+      {
+        "level": 2,
+        "title": "چرا اصلاً لینوکس؟"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": [
+      "./part1/index.html",
+      "https://t.me/saharshaker",
+      "https://t.me/saharshakerbot"
+    ]
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part1/Fedora.md",
+    "kind": "chapter",
+    "title": "Fedora",
+    "chapter": null,
+    "order": null,
+    "chars": 4859,
+    "words": 983,
+    "headings": [
+      {
+        "level": 2,
+        "title": "Fedora"
+      },
+      {
+        "level": 3,
+        "title": "برای شروع چی نصب کنیم؟"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part1/index.md",
+    "kind": "index",
+    "title": "🐧 فصل اول: تولد گنو/لینوکس",
+    "chapter": null,
+    "order": null,
+    "chars": 801,
+    "words": 156,
+    "headings": [
+      {
+        "level": 1,
+        "title": "🐧 فصل اول: تولد گنو/لینوکس"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": [
+      "./Fedora.html",
+      "./از-Red-Hatتا-Debian.html",
+      "./جایی-که-لینوکس-ترکوند.html",
+      "./حال-ندارم-بخونم-االن.html",
+      "./خودآزمون-فصل-اول.html",
+      "./داستان-شکلگیر-ی-لینوکس.html",
+      "./شخصیتهای-اصلی.html",
+      "./نصب-لینوکس-روی-virtual-box.html",
+      "./نصب-لینوکس-روی-سیستم.html",
+      "./نصب-لینوکس.html",
+      "./نقش-نت-اسکیپ-در-مهم-کردن-لینوکس.html",
+      "./نگاه-کمی-فنیتر-به-سیستمعامل.html",
+      "./وقتی-از-آزادی-حرف-میزنیم-دقیقا-از-چی-حرف-میزنیم.html",
+      "./چیز-ی-که-باعث-شد-لینوکس-فراتر-از-دنیای-برنامهنویسا-بره.html"
+    ]
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part1/از-Red-Hatتا-Debian.md",
+    "kind": "chapter",
+    "title": "از Red Hat تا Debian",
+    "chapter": null,
+    "order": null,
+    "chars": 764,
+    "words": 163,
+    "headings": [
+      {
+        "level": 2,
+        "title": "از Red Hat تا Debian"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part1/جایی-که-لینوکس-ترکوند.md",
+    "kind": "chapter",
+    "title": "جایی که لینوکس ترکوند!!!!",
+    "chapter": null,
+    "order": null,
+    "chars": 2352,
+    "words": 490,
+    "headings": [
+      {
+        "level": 2,
+        "title": "جایی که لینوکس ترکوند!!!!"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part1/حال-ندارم-بخونم-االن.md",
+    "kind": "chapter",
+    "title": "حال ندارم بخونم الان",
+    "chapter": null,
+    "order": null,
+    "chars": 696,
+    "words": 148,
+    "headings": [
+      {
+        "level": 2,
+        "title": "حال ندارم بخونم الان"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part1/خودآزمون-فصل-اول.md",
+    "kind": "chapter",
+    "title": "خودآزمون: فصل اول",
+    "chapter": null,
+    "order": null,
+    "chars": 1444,
+    "words": 289,
+    "headings": [
+      {
+        "level": 2,
+        "title": "خودآزمون: فصل اول"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part1/داستان-شکلگیر-ی-لینوکس.md",
+    "kind": "chapter",
+    "title": "داستان شکل‌گیری لینوکس",
+    "chapter": null,
+    "order": null,
+    "chars": 6452,
+    "words": 1312,
+    "headings": [
+      {
+        "level": 2,
+        "title": "داستان شکل‌گیری لینوکس"
+      },
+      {
+        "level": 3,
+        "title": "لینوکس چیه؟"
+      },
+      {
+        "level": 3,
+        "title": "اپن‌سورس چیه؟"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [
+      "../images/p020-006.png"
+    ],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part1/شخصیتهای-اصلی.md",
+    "kind": "chapter",
+    "title": "شخصیت‌های اصلی",
+    "chapter": null,
+    "order": null,
+    "chars": 510,
+    "words": 83,
+    "headings": [
+      {
+        "level": 2,
+        "title": "شخصیت‌های اصلی"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [
+      "../images/p013-005.png"
+    ],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part1/نصب-لینوکس-روی-virtual-box.md",
+    "kind": "chapter",
+    "title": "نصب لینوکس روی VirtualBox",
+    "chapter": null,
+    "order": null,
+    "chars": 4567,
+    "words": 887,
+    "headings": [
+      {
+        "level": 2,
+        "title": "نصب لینوکس روی VirtualBox"
+      },
+      {
+        "level": 3,
+        "title": "ساخت ماشین مجازی"
+      },
+      {
+        "level": 3,
+        "title": "نصب Ubuntu روی ماشین مجازی"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [
+      "../images/p057-009.png",
+      "../images/p060-010.png",
+      "../images/p061-011.png",
+      "../images/p061-012.png",
+      "../images/p062-013.png",
+      "../images/p063-014.png",
+      "../images/p063-015.png",
+      "../images/p064-016.png"
+    ],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part1/نصب-لینوکس-روی-سیستم.md",
+    "kind": "chapter",
+    "title": "نصب لینوکس روی سیستم",
+    "chapter": null,
+    "order": null,
+    "chars": 1022,
+    "words": 203,
+    "headings": [
+      {
+        "level": 2,
+        "title": "نصب لینوکس روی سیستم"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part1/نصب-لینوکس.md",
+    "kind": "chapter",
+    "title": "نصب لینوکس",
+    "chapter": null,
+    "order": null,
+    "chars": 2019,
+    "words": 408,
+    "headings": [
+      {
+        "level": 2,
+        "title": "نصب لینوکس"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part1/نقش-نت-اسکیپ-در-مهم-کردن-لینوکس.md",
+    "kind": "chapter",
+    "title": "نقش نت‌اسکیپ در مهم کردن لینوکس",
+    "chapter": null,
+    "order": null,
+    "chars": 7051,
+    "words": 1460,
+    "headings": [
+      {
+        "level": 2,
+        "title": "نقش نت‌اسکیپ در مهم کردن لینوکس"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [
+      "../images/p035-008.png"
+    ],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part1/نگاه-کمی-فنیتر-به-سیستمعامل.md",
+    "kind": "chapter",
+    "title": "نگاه کمی فنی‌تر به سیستم‌عامل",
+    "chapter": null,
+    "order": null,
+    "chars": 7181,
+    "words": 1417,
+    "headings": [
+      {
+        "level": 2,
+        "title": "نگاه کمی فنی‌تر به سیستم‌عامل"
+      },
+      {
+        "level": 3,
+        "title": "چه فرقی بین لینوکس و سیستم‌عامل‌های دیگه هست؟"
+      },
+      {
+        "level": 3,
+        "title": "توزیع لینوکس چیست؟"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part1/وقتی-از-آزادی-حرف-میزنیم-دقیقا-از-چی-حرف-میزنیم.md",
+    "kind": "chapter",
+    "title": "وقتی از آزادی حرف می‌زنیم دقیقاً از چی حرف می‌زنیم؟!",
+    "chapter": null,
+    "order": null,
+    "chars": 9262,
+    "words": 1893,
+    "headings": [
+      {
+        "level": 2,
+        "title": "وقتی از آزادی حرف می‌زنیم دقیقاً از چی حرف می‌زنیم؟!"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part1/چیز-ی-که-باعث-شد-لینوکس-فراتر-از-دنیای-برنامهنویسا-بره.md",
+    "kind": "chapter",
+    "title": "چیزی که باعث شد لینوکس فراتر از دنیای برنامه‌نویس‌ها بره",
+    "chapter": null,
+    "order": null,
+    "chars": 1352,
+    "words": 270,
+    "headings": [
+      {
+        "level": 2,
+        "title": "چیزی که باعث شد لینوکس فراتر از دنیای برنامه‌نویس‌ها بره"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/1چککردن-PATH.md",
+    "kind": "chapter",
+    "title": "چک‌کردن PATH",
+    "chapter": null,
+    "order": null,
+    "chars": 495,
+    "words": 95,
+    "headings": [
+      {
+        "level": 2,
+        "title": "چک‌کردن PATH"
+      }
+    ],
+    "fence_markers": 2,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/2استفاده-از-کامند-help.md",
+    "kind": "chapter",
+    "title": "استفاده از کامند help",
+    "chapter": null,
+    "order": null,
+    "chars": 495,
+    "words": 96,
+    "headings": [
+      {
+        "level": 2,
+        "title": "استفاده از کامند help"
+      }
+    ],
+    "fence_markers": 2,
+    "tables": 0,
+    "images": [
+      "../images/p102-031.png"
+    ],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/3میتوانید-helpرا-با-دستور-ی-که-میخواهید-به-کار-ببرید.md",
+    "kind": "chapter",
+    "title": "می‌توانید --help را با دستوری که می‌خواهید به کار ببرید",
+    "chapter": null,
+    "order": null,
+    "chars": 441,
+    "words": 88,
+    "headings": [
+      {
+        "level": 2,
+        "title": "می‌توانید --help را با دستوری که می‌خواهید به کار ببرید"
+      }
+    ],
+    "fence_markers": 4,
+    "tables": 0,
+    "images": [
+      "../images/p103-032.png",
+      "../images/p104-033.png"
+    ],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/4دستور-man.md",
+    "kind": "chapter",
+    "title": "دستور man",
+    "chapter": null,
+    "order": null,
+    "chars": 297,
+    "words": 54,
+    "headings": [
+      {
+        "level": 2,
+        "title": "دستور man"
+      }
+    ],
+    "fence_markers": 4,
+    "tables": 0,
+    "images": [
+      "../images/p106-034.png"
+    ],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/5استفاده-از-info.md",
+    "kind": "chapter",
+    "title": "استفاده از info",
+    "chapter": null,
+    "order": null,
+    "chars": 435,
+    "words": 77,
+    "headings": [
+      {
+        "level": 2,
+        "title": "استفاده از info"
+      },
+      {
+        "level": 3,
+        "title": "دستور gnome-help"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [
+      "../images/p108-035.png"
+    ],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/Bashچگونه-کار-میکند.md",
+    "kind": "chapter",
+    "title": "Bash چگونه کار می‌کند؟",
+    "chapter": null,
+    "order": null,
+    "chars": 686,
+    "words": 141,
+    "headings": [
+      {
+        "level": 2,
+        "title": "Bash چگونه کار می‌کند؟"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/index.md",
+    "kind": "index",
+    "title": "💻 فصل دوم: قلب لینوکس",
+    "chapter": null,
+    "order": null,
+    "chars": 1495,
+    "words": 257,
+    "headings": [
+      {
+        "level": 1,
+        "title": "💻 فصل دوم: قلب لینوکس"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": [
+      "./1چککردن-PATH.html",
+      "./2استفاده-از-کامند-help.html",
+      "./3میتوانید-helpرا-با-دستور-ی-که-میخواهید-به-کار-ببرید.html",
+      "./4دستور-man.html",
+      "./5استفاده-از-info.html",
+      "./Bashچگونه-کار-میکند.html",
+      "./آرگمانها-arguments.html",
+      "./آپشنها-options.html",
+      "./آپشنهایی-که-مقدار-میپذیرند.html",
+      "./بررسی-الگین-خود.html",
+      "./بررسی-دایرکتور-یها.html",
+      "./تمرین-فصل-دوم.html",
+      "./جایی-که-آرگمانها-با-آپشنها-قاطی-میشوند.html",
+      "./رفع-خطاهای-رایج.html",
+      "./ساخت-فایل.html",
+      "./شروع-کار-با-دسکتاپ.html",
+      "./قدمزدن-در-فضای-دسکتاپ.html",
+      "./متاکاراکتر-space.html",
+      "./متاکاراکتر-امپرسند.html",
+      "./متاکاراکتر-دابل-پایپالین.html",
+      "./متاکاراکتر-دبل-امپرسند.html",
+      "./متاکاراکتر-پایپ-pipe-با-عالمت.html",
+      "./متاکاراکتر-کوچکتر-یا-یا-ورودی-استاندارد.html",
+      "./متاکاراکتر-یا-خروجی-استاندارد.html",
+      "./متاکاراکترها.html",
+      "./متغیرهای-محیطی-enviroment-variables.html",
+      "./میانبرهای-ترمینال.html",
+      "./پاککردن-فایل-کامند-rmdir.html",
+      "./پیداکردن-اطالعات-در-مورد-کامندها.html",
+      "./چجور-ی-از-یک-shellخارج-شویم.html",
+      "./چگونه-به-یک-shellدسترسی-داشته-باشیم.html",
+      "./کامند-cp.html",
+      "./کامند-mkdir.html",
+      "./کامند-mv.html",
+      "./کامند-rm.html",
+      "./کامندهای-پایهای.html",
+      "./کرنل-kernel.html"
+    ]
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/آرگمانها-arguments.md",
+    "kind": "chapter",
+    "title": "آرگمان‌ها (arguments)",
+    "chapter": null,
+    "order": null,
+    "chars": 447,
+    "words": 87,
+    "headings": [
+      {
+        "level": 2,
+        "title": "آرگمان‌ها (arguments)"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [
+      "../images/diagrams/command-anatomy.svg",
+      "../images/p109-036.png"
+    ],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/آپشنها-options.md",
+    "kind": "chapter",
+    "title": "آپشن‌ها (options)",
+    "chapter": null,
+    "order": null,
+    "chars": 3037,
+    "words": 645,
+    "headings": [
+      {
+        "level": 2,
+        "title": "آپشن‌ها (options)"
+      },
+      {
+        "level": 3,
+        "title": "آپشن‌های تک‌حرفی"
+      },
+      {
+        "level": 3,
+        "title": "آپشن‌های long (بلند)"
+      }
+    ],
+    "fence_markers": 10,
+    "tables": 0,
+    "images": [
+      "../images/p094-028.png",
+      "../images/p096-029.png"
+    ],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/آپشنهایی-که-مقدار-میپذیرند.md",
+    "kind": "chapter",
+    "title": "آپشن‌هایی که مقدار می‌پذیرند",
+    "chapter": null,
+    "order": null,
+    "chars": 902,
+    "words": 195,
+    "headings": [
+      {
+        "level": 2,
+        "title": "آپشن‌هایی که مقدار می‌پذیرند"
+      }
+    ],
+    "fence_markers": 6,
+    "tables": 0,
+    "images": [
+      "../images/p098-030.png"
+    ],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/بررسی-الگین-خود.md",
+    "kind": "chapter",
+    "title": "بررسی لاگین خود",
+    "chapter": null,
+    "order": null,
+    "chars": 2131,
+    "words": 438,
+    "headings": [
+      {
+        "level": 2,
+        "title": "بررسی لاگین خود"
+      },
+      {
+        "level": 3,
+        "title": "بررسی هویت خودتان"
+      },
+      {
+        "level": 3,
+        "title": "فهمیدن shell دیفالت"
+      }
+    ],
+    "fence_markers": 4,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/بررسی-دایرکتور-یها.md",
+    "kind": "chapter",
+    "title": "بررسی دایرکتوری‌ها",
+    "chapter": null,
+    "order": null,
+    "chars": 985,
+    "words": 183,
+    "headings": [
+      {
+        "level": 2,
+        "title": "بررسی دایرکتوری‌ها"
+      }
+    ],
+    "fence_markers": 4,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/تمرین-فصل-دوم.md",
+    "kind": "chapter",
+    "title": "تمرین: فصل دوم",
+    "chapter": null,
+    "order": null,
+    "chars": 1805,
+    "words": 388,
+    "headings": [
+      {
+        "level": 2,
+        "title": "تمرین: فصل دوم"
+      },
+      {
+        "level": 3,
+        "title": "خودآزمون سریع"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/جایی-که-آرگمانها-با-آپشنها-قاطی-میشوند.md",
+    "kind": "chapter",
+    "title": "جایی که آرگمان‌ها با آپشن‌ها قاطی می‌شوند",
+    "chapter": null,
+    "order": null,
+    "chars": 1198,
+    "words": 244,
+    "headings": [
+      {
+        "level": 2,
+        "title": "جایی که آرگمان‌ها با آپشن‌ها قاطی می‌شوند"
+      }
+    ],
+    "fence_markers": 4,
+    "tables": 0,
+    "images": [
+      "../images/p111-037.png"
+    ],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/رفع-خطاهای-رایج.md",
+    "kind": "chapter",
+    "title": "رفع خطاهای رایج",
+    "chapter": null,
+    "order": null,
+    "chars": 1755,
+    "words": 358,
+    "headings": [
+      {
+        "level": 2,
+        "title": "رفع خطاهای رایج"
+      },
+      {
+        "level": 3,
+        "title": "`command not found`"
+      },
+      {
+        "level": 3,
+        "title": "`No such file or directory`"
+      },
+      {
+        "level": 3,
+        "title": "`Permission denied`"
+      },
+      {
+        "level": 3,
+        "title": "`Is a directory`"
+      },
+      {
+        "level": 3,
+        "title": "ترمینال یک‌جا گیر کرده و هیچی تایپ نمی‌کنم اثر نداره"
+      }
+    ],
+    "fence_markers": 8,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/ساخت-فایل.md",
+    "kind": "chapter",
+    "title": "ساخت فایل",
+    "chapter": null,
+    "order": null,
+    "chars": 889,
+    "words": 184,
+    "headings": [
+      {
+        "level": 2,
+        "title": "ساخت فایل"
+      }
+    ],
+    "fence_markers": 4,
+    "tables": 0,
+    "images": [
+      "../images/p149-053.png"
+    ],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/شروع-کار-با-دسکتاپ.md",
+    "kind": "chapter",
+    "title": "شروع کار با دسکتاپ",
+    "chapter": null,
+    "order": null,
+    "chars": 2889,
+    "words": 596,
+    "headings": [
+      {
+        "level": 2,
+        "title": "شروع کار با دسکتاپ"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [
+      "../images/p069-017.png"
+    ],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/قدمزدن-در-فضای-دسکتاپ.md",
+    "kind": "chapter",
+    "title": "قدم‌زدن در فضای دسکتاپ",
+    "chapter": null,
+    "order": null,
+    "chars": 1384,
+    "words": 251,
+    "headings": [
+      {
+        "level": 2,
+        "title": "قدم‌زدن در فضای دسکتاپ"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [
+      "../images/p077-018.png",
+      "../images/p077-019.png",
+      "../images/p078-020.png",
+      "../images/p078-021.png",
+      "../images/p079-022.png",
+      "../images/p080-023.png",
+      "../images/p080-024.png",
+      "../images/p081-025.png"
+    ],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/متاکاراکتر-space.md",
+    "kind": "chapter",
+    "title": "متاکاراکتر space",
+    "chapter": null,
+    "order": null,
+    "chars": 390,
+    "words": 80,
+    "headings": [
+      {
+        "level": 2,
+        "title": "متاکاراکتر space"
+      },
+      {
+        "level": 3,
+        "title": "متاکاراکتر space"
+      }
+    ],
+    "fence_markers": 2,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/متاکاراکتر-امپرسند.md",
+    "kind": "chapter",
+    "title": "متاکاراکتر امپرسند (&)",
+    "chapter": null,
+    "order": null,
+    "chars": 850,
+    "words": 159,
+    "headings": [
+      {
+        "level": 2,
+        "title": "متاکاراکتر امپرسند (&)"
+      }
+    ],
+    "fence_markers": 2,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/متاکاراکتر-دابل-پایپالین.md",
+    "kind": "chapter",
+    "title": "متاکاراکتر دابل پایپ‌لاین (||)",
+    "chapter": null,
+    "order": null,
+    "chars": 447,
+    "words": 90,
+    "headings": [
+      {
+        "level": 2,
+        "title": "متاکاراکتر دابل پایپ‌لاین (||)"
+      }
+    ],
+    "fence_markers": 2,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/متاکاراکتر-دبل-امپرسند.md",
+    "kind": "chapter",
+    "title": "متاکاراکتر دبل امپرسند (&&)",
+    "chapter": null,
+    "order": null,
+    "chars": 1005,
+    "words": 211,
+    "headings": [
+      {
+        "level": 2,
+        "title": "متاکاراکتر دبل امپرسند (&&)"
+      }
+    ],
+    "fence_markers": 6,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/متاکاراکتر-پایپ-pipe-با-عالمت.md",
+    "kind": "chapter",
+    "title": "متاکاراکتر پایپ (pipe)، با علامت |",
+    "chapter": null,
+    "order": null,
+    "chars": 1069,
+    "words": 227,
+    "headings": [
+      {
+        "level": 2,
+        "title": "متاکاراکتر پایپ (pipe)، با علامت |"
+      }
+    ],
+    "fence_markers": 6,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/متاکاراکتر-کوچکتر-یا-یا-ورودی-استاندارد.md",
+    "kind": "chapter",
+    "title": "متاکاراکتر < یا ورودی استاندارد",
+    "chapter": null,
+    "order": null,
+    "chars": 233,
+    "words": 47,
+    "headings": [
+      {
+        "level": 2,
+        "title": "متاکاراکتر < یا ورودی استاندارد"
+      },
+      {
+        "level": 3,
+        "title": "یک مثال عینی: دستور wc"
+      }
+    ],
+    "fence_markers": 12,
+    "tables": 0,
+    "images": [
+      "../images/diagrams/pipe-redirect-flow.svg",
+      "../images/p122-041.png",
+      "../images/p123-042.png",
+      "../images/p129-043.png",
+      "../images/p129-044.png",
+      "../images/p130-045.png"
+    ],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/متاکاراکتر-یا-خروجی-استاندارد.md",
+    "kind": "chapter",
+    "title": "متاکاراکتر > یا خروجی استاندارد",
+    "chapter": null,
+    "order": null,
+    "chars": 1613,
+    "words": 324,
+    "headings": [
+      {
+        "level": 2,
+        "title": "متاکاراکتر > یا خروجی استاندارد"
+      }
+    ],
+    "fence_markers": 4,
+    "tables": 0,
+    "images": [
+      "../images/p118-039.png",
+      "../images/p120-040.png"
+    ],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/متاکاراکترها.md",
+    "kind": "chapter",
+    "title": "متاکاراکترها",
+    "chapter": null,
+    "order": null,
+    "chars": 590,
+    "words": 117,
+    "headings": [
+      {
+        "level": 2,
+        "title": "متاکاراکترها"
+      },
+      {
+        "level": 3,
+        "title": "متاکاراکتر نقطه‌ویرگول (;)"
+      }
+    ],
+    "fence_markers": 2,
+    "tables": 0,
+    "images": [
+      "../images/p112-038.png"
+    ],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/متغیرهای-محیطی-enviroment-variables.md",
+    "kind": "chapter",
+    "title": "متغیر‌های محیطی (environment variables)",
+    "chapter": null,
+    "order": null,
+    "chars": 1762,
+    "words": 367,
+    "headings": [
+      {
+        "level": 2,
+        "title": "متغیر‌های محیطی (environment variables)"
+      }
+    ],
+    "fence_markers": 2,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/میانبرهای-ترمینال.md",
+    "kind": "chapter",
+    "title": "میانبرهای ترمینال که زندگی‌تان را راحت‌تر می‌کنند",
+    "chapter": null,
+    "order": null,
+    "chars": 1983,
+    "words": 410,
+    "headings": [
+      {
+        "level": 2,
+        "title": "میانبرهای ترمینال که زندگی‌تان را راحت‌تر می‌کنند"
+      },
+      {
+        "level": 3,
+        "title": "Tab: تکمیل خودکار (autocomplete)"
+      },
+      {
+        "level": 3,
+        "title": "فلش بالا و پایین: تاریخچهٔ دستورها"
+      },
+      {
+        "level": 3,
+        "title": "Ctrl+C: متوقف‌کردن یک دستور"
+      },
+      {
+        "level": 3,
+        "title": "Ctrl+L: پاک‌کردن صفحه"
+      },
+      {
+        "level": 3,
+        "title": "Ctrl+R: جست‌وجو در تاریخچه"
+      }
+    ],
+    "fence_markers": 2,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/پاککردن-فایل-کامند-rmdir.md",
+    "kind": "chapter",
+    "title": "پاک‌کردن دایرکتوری، کامند rmdir",
+    "chapter": null,
+    "order": null,
+    "chars": 1274,
+    "words": 247,
+    "headings": [
+      {
+        "level": 2,
+        "title": "پاک‌کردن دایرکتوری، کامند rmdir"
+      }
+    ],
+    "fence_markers": 8,
+    "tables": 0,
+    "images": [
+      "../images/p145-052.png"
+    ],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/پیداکردن-اطالعات-در-مورد-کامندها.md",
+    "kind": "chapter",
+    "title": "پیداکردن اطلاعات در مورد کامندها",
+    "chapter": null,
+    "order": null,
+    "chars": 837,
+    "words": 167,
+    "headings": [
+      {
+        "level": 2,
+        "title": "پیداکردن اطلاعات در مورد کامندها"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/چجور-ی-از-یک-shellخارج-شویم.md",
+    "kind": "chapter",
+    "title": "چجوری از یک shell خارج شویم؟",
+    "chapter": null,
+    "order": null,
+    "chars": 789,
+    "words": 152,
+    "headings": [
+      {
+        "level": 2,
+        "title": "چجوری از یک shell خارج شویم؟"
+      },
+      {
+        "level": 3,
+        "title": "نحوهٔ نوشتن کامند‌ها (command syntax)"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/چگونه-به-یک-shellدسترسی-داشته-باشیم.md",
+    "kind": "chapter",
+    "title": "چگونه به یک shell دسترسی داشته باشیم؟",
+    "chapter": null,
+    "order": null,
+    "chars": 2810,
+    "words": 550,
+    "headings": [
+      {
+        "level": 2,
+        "title": "چگونه به یک shell دسترسی داشته باشیم؟"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [
+      "../images/p086-027.png"
+    ],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/کامند-cp.md",
+    "kind": "chapter",
+    "title": "کامند cp",
+    "chapter": null,
+    "order": null,
+    "chars": 1855,
+    "words": 394,
+    "headings": [
+      {
+        "level": 2,
+        "title": "کامند cp"
+      },
+      {
+        "level": 3,
+        "title": "مشکل cp با دایرکتوری‌ها"
+      }
+    ],
+    "fence_markers": 6,
+    "tables": 0,
+    "images": [
+      "../images/p153-057.png",
+      "../images/p154-058.png",
+      "../images/p155-059.png",
+      "../images/p156-060.png",
+      "../images/p157-061.png"
+    ],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/کامند-mkdir.md",
+    "kind": "chapter",
+    "title": "کامند mkdir",
+    "chapter": null,
+    "order": null,
+    "chars": 2669,
+    "words": 540,
+    "headings": [
+      {
+        "level": 2,
+        "title": "کامند mkdir"
+      },
+      {
+        "level": 3,
+        "title": "آپشن -p در mkdir"
+      },
+      {
+        "level": 3,
+        "title": "ساخت چند دایرکتوری با هم"
+      }
+    ],
+    "fence_markers": 14,
+    "tables": 0,
+    "images": [
+      "../images/p136-046.png",
+      "../images/p137-047.png",
+      "../images/p138-048.png",
+      "../images/p140-049.png",
+      "../images/p141-050.png",
+      "../images/p142-051.png"
+    ],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/کامند-mv.md",
+    "kind": "chapter",
+    "title": "کامند mv",
+    "chapter": null,
+    "order": null,
+    "chars": 988,
+    "words": 213,
+    "headings": [
+      {
+        "level": 2,
+        "title": "کامند mv"
+      },
+      {
+        "level": 3,
+        "title": "تغییر اسم یک فایل"
+      },
+      {
+        "level": 3,
+        "title": "جابه‌جایی یک فایل به دایرکتوری دیگر"
+      },
+      {
+        "level": 3,
+        "title": "جابه‌جایی همراه با تغییر اسم"
+      }
+    ],
+    "fence_markers": 8,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/کامند-rm.md",
+    "kind": "chapter",
+    "title": "کامند rm",
+    "chapter": null,
+    "order": null,
+    "chars": 1264,
+    "words": 261,
+    "headings": [
+      {
+        "level": 2,
+        "title": "کامند rm"
+      }
+    ],
+    "fence_markers": 8,
+    "tables": 0,
+    "images": [
+      "../images/p150-054.png",
+      "../images/p151-055.png",
+      "../images/p152-056.png"
+    ],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/کامندهای-پایهای.md",
+    "kind": "chapter",
+    "title": "کامندهای پایه‌ای",
+    "chapter": null,
+    "order": null,
+    "chars": 391,
+    "words": 81,
+    "headings": [
+      {
+        "level": 2,
+        "title": "کامندهای پایه‌ای"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part2/کرنل-kernel.md",
+    "kind": "chapter",
+    "title": "کرنل (kernel)",
+    "chapter": null,
+    "order": null,
+    "chars": 2035,
+    "words": 419,
+    "headings": [
+      {
+        "level": 2,
+        "title": "کرنل (kernel)"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [
+      "../images/diagrams/kernel-shell-layers.svg",
+      "../images/p082-026.png"
+    ],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part3/Relative-Path.md",
+    "kind": "chapter",
+    "title": "Relative Path",
+    "chapter": null,
+    "order": null,
+    "chars": 806,
+    "words": 159,
+    "headings": [
+      {
+        "level": 2,
+        "title": "Relative Path"
+      }
+    ],
+    "fence_markers": 2,
+    "tables": 0,
+    "images": [
+      "../images/diagrams/absolute-vs-relative.svg"
+    ],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part3/Script-File-Permision.md",
+    "kind": "chapter",
+    "title": "Script File Permission",
+    "chapter": null,
+    "order": null,
+    "chars": 1504,
+    "words": 313,
+    "headings": [
+      {
+        "level": 2,
+        "title": "Script File Permission"
+      },
+      {
+        "level": 3,
+        "title": "سه نوع پرمیشن"
+      },
+      {
+        "level": 3,
+        "title": "سه گروه دسترسی"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 5,
+    "images": [
+      "../images/diagrams/permissions-breakdown.svg"
+    ],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part3/index.md",
+    "kind": "index",
+    "title": "📜 فصل سوم: شل‌اسکریپت‌نویسی",
+    "chapter": null,
+    "order": null,
+    "chars": 899,
+    "words": 169,
+    "headings": [
+      {
+        "level": 1,
+        "title": "📜 فصل سوم: شل‌اسکریپت‌نویسی"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": [
+      "./Relative-Path.html",
+      "./Script-File-Permision.html",
+      "./shellها.html",
+      "./آرگمانهای-اسکریپت.html",
+      "./اسکلت-یک-shell-script.html",
+      "./تعریف-متغیر.html",
+      "./تمرین-فصل-سوم.html",
+      "./حذف-گروه.html",
+      "./حلقهها.html",
+      "./در-مورد-ساختن-گروهها.html",
+      "./دستورات-برای-پرمیشنها.html",
+      "./شرط-if.html",
+      "./قولوقرارها-سر-اسمگذار-ی-اسکریپتها.html",
+      "./مرجع-سریع-کامندها.html",
+      "./مسیرها.html",
+      "./ورودیها-و-خروجیها.html",
+      "./چجور-ی-یک-shell-scriptرا-اجرا-میکنند.html"
+    ]
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part3/shellها.md",
+    "kind": "chapter",
+    "title": "shell ها",
+    "chapter": null,
+    "order": null,
+    "chars": 1728,
+    "words": 363,
+    "headings": [
+      {
+        "level": 2,
+        "title": "shell ها"
+      },
+      {
+        "level": 3,
+        "title": "shell گرافیکی و shell کامندلاینی"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [
+      "../images/p166-063.png"
+    ],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part3/آرگمانهای-اسکریپت.md",
+    "kind": "chapter",
+    "title": "آرگمان‌های اسکریپت",
+    "chapter": null,
+    "order": null,
+    "chars": 1171,
+    "words": 236,
+    "headings": [
+      {
+        "level": 2,
+        "title": "آرگمان‌های اسکریپت"
+      }
+    ],
+    "fence_markers": 6,
+    "tables": 5,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part3/اسکلت-یک-shell-script.md",
+    "kind": "chapter",
+    "title": "اسکلت یک shell script",
+    "chapter": null,
+    "order": null,
+    "chars": 3023,
+    "words": 615,
+    "headings": [
+      {
+        "level": 2,
+        "title": "اسکلت یک shell script"
+      },
+      {
+        "level": 3,
+        "title": "این ۵ مرحله را در عمل ببینیم"
+      },
+      {
+        "level": 3,
+        "title": "بریم سراغ Hello world"
+      }
+    ],
+    "fence_markers": 24,
+    "tables": 0,
+    "images": [
+      "../images/diagrams/script-anatomy.svg",
+      "../images/p184-067.png",
+      "../images/p185-068.png",
+      "../images/p187-069.png",
+      "../images/p188-070.png",
+      "../images/p189-071.png",
+      "../images/p190-072.png"
+    ],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part3/تعریف-متغیر.md",
+    "kind": "chapter",
+    "title": "تعریف متغیر",
+    "chapter": null,
+    "order": null,
+    "chars": 417,
+    "words": 83,
+    "headings": [
+      {
+        "level": 2,
+        "title": "تعریف متغیر"
+      }
+    ],
+    "fence_markers": 4,
+    "tables": 0,
+    "images": [
+      "../images/p192-073.png"
+    ],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part3/تمرین-فصل-سوم.md",
+    "kind": "chapter",
+    "title": "تمرین: فصل سوم",
+    "chapter": null,
+    "order": null,
+    "chars": 1660,
+    "words": 338,
+    "headings": [
+      {
+        "level": 2,
+        "title": "تمرین: فصل سوم"
+      },
+      {
+        "level": 3,
+        "title": "خودآزمون سریع"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part3/حذف-گروه.md",
+    "kind": "chapter",
+    "title": "ساخت و حذف گروه",
+    "chapter": null,
+    "order": null,
+    "chars": 827,
+    "words": 172,
+    "headings": [
+      {
+        "level": 2,
+        "title": "ساخت و حذف گروه"
+      },
+      {
+        "level": 3,
+        "title": "حذف گروه"
+      }
+    ],
+    "fence_markers": 8,
+    "tables": 0,
+    "images": [
+      "../images/p182-065.png",
+      "../images/p183-066.png"
+    ],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part3/حلقهها.md",
+    "kind": "chapter",
+    "title": "حلقه‌ها (loops)",
+    "chapter": null,
+    "order": null,
+    "chars": 1217,
+    "words": 257,
+    "headings": [
+      {
+        "level": 2,
+        "title": "حلقه‌ها (loops)"
+      },
+      {
+        "level": 3,
+        "title": "حلقهٔ for"
+      },
+      {
+        "level": 3,
+        "title": "حلقهٔ while"
+      }
+    ],
+    "fence_markers": 10,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part3/در-مورد-ساختن-گروهها.md",
+    "kind": "chapter",
+    "title": "در مورد ساختن گروه‌ها",
+    "chapter": null,
+    "order": null,
+    "chars": 1739,
+    "words": 371,
+    "headings": [
+      {
+        "level": 2,
+        "title": "در مورد ساختن گروه‌ها"
+      }
+    ],
+    "fence_markers": 6,
+    "tables": 0,
+    "images": [
+      "../images/diagrams/user-group-relation.svg"
+    ],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part3/دستورات-برای-پرمیشنها.md",
+    "kind": "chapter",
+    "title": "دستورات برای پرمیشن‌ها",
+    "chapter": null,
+    "order": null,
+    "chars": 2440,
+    "words": 481,
+    "headings": [
+      {
+        "level": 2,
+        "title": "دستورات برای پرمیشن‌ها"
+      },
+      {
+        "level": 3,
+        "title": "خواندن پرمیشن از روی خروجی ls -l"
+      },
+      {
+        "level": 3,
+        "title": "تغییر پرمیشن به روش نمادی (symbolic)"
+      }
+    ],
+    "fence_markers": 12,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part3/شرط-if.md",
+    "kind": "chapter",
+    "title": "شرط‌گذاری با if",
+    "chapter": null,
+    "order": null,
+    "chars": 954,
+    "words": 191,
+    "headings": [
+      {
+        "level": 2,
+        "title": "شرط‌گذاری با if"
+      },
+      {
+        "level": 3,
+        "title": "اسکلت کلی if"
+      },
+      {
+        "level": 3,
+        "title": "چند مقایسهٔ رایج"
+      },
+      {
+        "level": 3,
+        "title": "else: وقتی شرط برقرار نبود"
+      }
+    ],
+    "fence_markers": 8,
+    "tables": 8,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part3/قولوقرارها-سر-اسمگذار-ی-اسکریپتها.md",
+    "kind": "chapter",
+    "title": "قول‌وقرارها سر اسم‌گذاری اسکریپت‌ها",
+    "chapter": null,
+    "order": null,
+    "chars": 1182,
+    "words": 224,
+    "headings": [
+      {
+        "level": 2,
+        "title": "قول‌وقرارها سر اسم‌گذاری اسکریپت‌ها"
+      },
+      {
+        "level": 3,
+        "title": "۱. یک دایرکتوری مشخص برای اسکریپت‌ها بسازید"
+      },
+      {
+        "level": 3,
+        "title": "۲. اسم درست‌وحسابی برای اسکریپت انتخاب کنید"
+      },
+      {
+        "level": 3,
+        "title": "۳. اسکریپت را با پسوند مناسب shell تمام کنید"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part3/مرجع-سریع-کامندها.md",
+    "kind": "chapter",
+    "title": "مرجع سریع: کامندها و متاکاراکترها",
+    "chapter": null,
+    "order": null,
+    "chars": 2239,
+    "words": 406,
+    "headings": [
+      {
+        "level": 2,
+        "title": "مرجع سریع: کامندها و متاکاراکترها"
+      },
+      {
+        "level": 3,
+        "title": "کامندهای پرکاربرد"
+      },
+      {
+        "level": 3,
+        "title": "آپشن‌های رایج"
+      },
+      {
+        "level": 3,
+        "title": "میانبرهای ترمینال"
+      },
+      {
+        "level": 3,
+        "title": "متاکاراکترها"
+      },
+      {
+        "level": 3,
+        "title": "مسیرها"
+      },
+      {
+        "level": 3,
+        "title": "پرمیشن‌ها"
+      },
+      {
+        "level": 3,
+        "title": "چک‌کردن نتیجهٔ یک دستور"
+      },
+      {
+        "level": 3,
+        "title": "آرگمان‌های اسکریپت"
+      },
+      {
+        "level": 3,
+        "title": "حلقه‌ها"
+      }
+    ],
+    "fence_markers": 4,
+    "tables": 46,
+    "images": [],
+    "links": [
+      "https://t.me/saharshaker"
+    ]
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part3/مسیرها.md",
+    "kind": "chapter",
+    "title": "مسیرها",
+    "chapter": null,
+    "order": null,
+    "chars": 898,
+    "words": 171,
+    "headings": [
+      {
+        "level": 2,
+        "title": "مسیرها"
+      },
+      {
+        "level": 3,
+        "title": "Absolute Path"
+      }
+    ],
+    "fence_markers": 2,
+    "tables": 0,
+    "images": [
+      "../images/p169-064.png"
+    ],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part3/ورودیها-و-خروجیها.md",
+    "kind": "chapter",
+    "title": "ورودی‌ها و خروجی‌ها",
+    "chapter": null,
+    "order": null,
+    "chars": 1030,
+    "words": 209,
+    "headings": [
+      {
+        "level": 2,
+        "title": "ورودی‌ها و خروجی‌ها"
+      }
+    ],
+    "fence_markers": 2,
+    "tables": 0,
+    "images": [
+      "../images/p193-074.png",
+      "../images/p195-075.png",
+      "../images/p197-076.png",
+      "../images/p198-077.png"
+    ],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/part3/چجور-ی-یک-shell-scriptرا-اجرا-میکنند.md",
+    "kind": "chapter",
+    "title": "چجوری یک shell script را اجرا می‌کنند؟",
+    "chapter": null,
+    "order": null,
+    "chars": 893,
+    "words": 180,
+    "headings": [
+      {
+        "level": 2,
+        "title": "چجوری یک shell script را اجرا می‌کنند؟"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [
+      "../images/diagrams/filesystem-tree.svg"
+    ],
+    "links": []
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/لایسنس.md",
+    "kind": "page",
+    "title": "لایسنس و اجازه‌ها",
+    "chapter": null,
+    "order": null,
+    "chars": 844,
+    "words": 162,
+    "headings": [
+      {
+        "level": 1,
+        "title": "لایسنس و اجازه‌ها"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": [
+      "https://t.me/saharshaker"
+    ]
+  },
+  {
+    "repo": "gnulinux_intro",
+    "path": "gnulinux_intro/src/واژهنامه.md",
+    "kind": "page",
+    "title": "واژه‌نامه",
+    "chapter": null,
+    "order": null,
+    "chars": 1572,
+    "words": 279,
+    "headings": [
+      {
+        "level": 1,
+        "title": "واژه‌نامه"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 27,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/about.html.md",
+    "kind": "page",
+    "title": "درباره کتاب لینوکس و زندگی",
+    "chapter": "advanced",
+    "order": "1",
+    "chars": 656,
+    "words": 140,
+    "headings": [
+      {
+        "level": 2,
+        "title": "درباره کتاب لینوکس و زندگی"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": [
+      "/support.html"
+    ]
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/all.html.md.eco",
+    "kind": "page",
+    "title": "لینوکس و زندگی",
+    "chapter": null,
+    "order": null,
+    "chars": 186,
+    "words": 39,
+    "headings": [],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/chapters/about.html.md",
+    "kind": "chapter",
+    "title": "درباره این کتاب",
+    "chapter": "فهرست",
+    "order": ".5",
+    "chars": 403,
+    "words": 88,
+    "headings": [],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/chapters/being_hacker.html.md",
+    "kind": "chapter",
+    "title": "چگونه هکر شویم",
+    "chapter": "زندگی حرفه‌ای",
+    "order": "46",
+    "chars": 33574,
+    "words": 6742,
+    "headings": [
+      {
+        "level": 2,
+        "title": "منش هکر"
+      },
+      {
+        "level": 2,
+        "title": "مهارت‌های پایه‌ای برای هکر شدن"
+      },
+      {
+        "level": 2,
+        "title": "سؤالاتی که زیاد پرسیده شده اند"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [
+      "/images/glider.png"
+    ],
+    "links": [
+      "http://catb.org/~esr//writings/unix-koans",
+      "http://catb.org/~esr/faqs/loginataka.html",
+      "http://catb.org/~esr/faqs/smart-questions.html",
+      "http://catb.org/~esr/html-hell.html",
+      "http://catb.org/~esr/writings/cathedral-bazaar/index.html",
+      "http://catb.org/~esr/writings/hacker-history/hacker-history.html",
+      "http://catb.org/~esr/writings/homesteading/",
+      "http://catb.org/~esr/writings/taoup/",
+      "http://en.tldp.org/HOWTO//Unix-and-Internet-Fundamentals-HOWTO/",
+      "http://en.tldp.org/HOWTO/Hardware-HOWTO/index.html",
+      "http://en.tldp.org/HOWTO/Reading-List-HOWTO/index.html",
+      "http://en.tldp.org/HOWTO/Software-Release-Practice-HOWTO/index.html",
+      "http://en.tldp.org/HOWTO/Unix-and-Internet-Fundamentals-HOWTO/index.html",
+      "http://jadi.net/2011/01/saveshe-hacker-shodan/",
+      "http://linuxmafia.com/faq/Linux_PR/newlug.html",
+      "http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf",
+      "http://samsara.circus.com/~omni/geek.html",
+      "http://search.excite.com/search.gw?search=&quot;HACKER+FAQ&quot;++seebach&amp;tsug=-1&amp;c+sug=10",
+      "http://www.bsd.org/",
+      "http://www.catb.org/jargon",
+      "http://www.catb.org/~esr/faqs/hacker-howto.html",
+      "http://www.catb.org/~esr/faqs/loginataka.html",
+      "http://www.linux.org/",
+      "http://www.linuxjournal.com/article.php?sid=3882",
+      "http://www.lisp.org/",
+      "http://www.make-a-web-site.com/",
+      "http://www.opensource.org/",
+      "http://www.oreilly.com/catalog/html5/",
+      "http://www.perl.com/",
+      "http://www.plethora.net/~seebs/faqs/hacker.html",
+      "http://www.python.org/",
+      "http://www.python.org/doc/Intros.html",
+      "http://www.tldp.org/",
+      "http://www.tldp.org/links/index.html",
+      "news://alt.2600/"
+    ]
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/chapters/choosing_your_path.html.md",
+    "kind": "chapter",
+    "title": "انتخاب مسیر حرفه ای",
+    "chapter": "زندگی حرفه‌ای",
+    "order": "43.5",
+    "chars": 13394,
+    "words": 2893,
+    "headings": [
+      {
+        "level": 2,
+        "title": "بایاس پروجکشن"
+      },
+      {
+        "level": 2,
+        "title": "اگر هنرپیشه نشوید، شغل هالیوودی نخواهید داشت"
+      },
+      {
+        "level": 2,
+        "title": "متخصص شدن یک مسیر تک خطی نیست"
+      },
+      {
+        "level": 2,
+        "title": "پس بهترین کار چیست؟"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [
+      "/images/hackers_hack.jpg"
+    ],
+    "links": [
+      "/chapters/is_there_a_good_company.html",
+      "http://jadi.net/tag/%DA%A9%D8%AA%D8%A7%D8%A8-%D8%B5%D9%88%D8%AA%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%87%D8%A7%DB%8C-%D8%AC%D9%86%DA%AF%DB%8C/",
+      "http://www.imdb.com/title/tt0113243/"
+    ]
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/chapters/commandline_advanced.html.md",
+    "kind": "chapter",
+    "title": "مباحث پیشرفته خط فرمان",
+    "chapter": "مباحث پیشرفته",
+    "order": "26",
+    "chars": 27,
+    "words": 6,
+    "headings": [],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/chapters/commandline_basics.html.md",
+    "kind": "chapter",
+    "title": "آشنایی با خط فرمان",
+    "chapter": "مباحث پیشرفته",
+    "order": "21",
+    "chars": 771,
+    "words": 166,
+    "headings": [],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/chapters/common_shell_commands.html.md",
+    "kind": "chapter",
+    "title": "دستورات معمول خط فرمان",
+    "chapter": "مباحث پیشرفته",
+    "order": "22",
+    "chars": 19784,
+    "words": 4083,
+    "headings": [
+      {
+        "level": 1,
+        "title": "کار با فایل‌ها و دایرکتوری‌ها"
+      },
+      {
+        "level": 2,
+        "title": "ls برای دیدن فهرست دایرکتوری‌ها و فایل‌ها"
+      },
+      {
+        "level": 2,
+        "title": "pwd برای دیدن مسیر جاری"
+      },
+      {
+        "level": 2,
+        "title": "cd برای حرکت در دایرکتوری ها"
+      },
+      {
+        "level": 2,
+        "title": "cp برای کپی کردن فایل‌ها"
+      },
+      {
+        "level": 2,
+        "title": "rm برای حذف فایل‌ها"
+      },
+      {
+        "level": 2,
+        "title": "mv برای تغییر نام یا مسیر فایل‌ها"
+      },
+      {
+        "level": 2,
+        "title": "touch برای ایجاد یا آپدیت تاریخ یک فایل"
+      },
+      {
+        "level": 2,
+        "title": "mkdir"
+      },
+      {
+        "level": 2,
+        "title": "rmdir"
+      },
+      {
+        "level": 2,
+        "title": "cat برای نمایش محتویات یک فایل متنی"
+      },
+      {
+        "level": 2,
+        "title": "less برای بررسی محتویات فایل‌های متنی"
+      },
+      {
+        "level": 2,
+        "title": "wc برای گرفتن آمار یک متن"
+      },
+      {
+        "level": 2,
+        "title": "grep برای جستجوی متن"
+      },
+      {
+        "level": 2,
+        "title": "sudo برای اجرای دستورات با دسترسی روت"
+      },
+      {
+        "level": 2,
+        "title": "passwd"
+      },
+      {
+        "level": 2,
+        "title": "clear"
+      },
+      {
+        "level": 2,
+        "title": "date"
+      },
+      {
+        "level": 2,
+        "title": "locate"
+      },
+      {
+        "level": 2,
+        "title": "cal"
+      },
+      {
+        "level": 2,
+        "title": "history"
+      },
+      {
+        "level": 2,
+        "title": "man"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": [
+      "/chapters/commandline_basics.html",
+      "/chapters/directory_structure.html"
+    ]
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/chapters/common_steps_after_desktop_install.html.md",
+    "kind": "chapter",
+    "title": "قدم های مرسوم بعد از نصب لینوکس دسکتاپ",
+    "chapter": "لینوکس روزمره",
+    "order": "16",
+    "chars": 2804,
+    "words": 480,
+    "headings": [],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/chapters/concentrate.html.md",
+    "kind": "chapter",
+    "title": "ایجاد انگیزه و تمرکز",
+    "chapter": "زندگی حرفه‌ای",
+    "order": "48.5",
+    "chars": 7707,
+    "words": 1647,
+    "headings": [
+      {
+        "level": 2,
+        "title": "پیشرفت سخت است"
+      },
+      {
+        "level": 2,
+        "title": "از خودمون نباید جلو بیافتیم"
+      },
+      {
+        "level": 2,
+        "title": "مسیر حرکت شما باید رو به جلو باشه"
+      },
+      {
+        "level": 2,
+        "title": "مواظب سرمایه‌داری خبیث باشین"
+      },
+      {
+        "level": 2,
+        "title": "شما تعیین کننده همه چیز نیستین"
+      },
+      {
+        "level": 2,
+        "title": "انسان یک پیوستار نیست"
+      },
+      {
+        "level": 2,
+        "title": "چیزهای ضروری در مقابل چیزهای مهم"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": [
+      "http://jadi.net/podcast"
+    ]
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/chapters/datacenter.html.md",
+    "kind": "chapter",
+    "title": "دیتاسنترها",
+    "chapter": "زندگی حرفه‌ای",
+    "order": "43.5",
+    "chars": 4246,
+    "words": 886,
+    "headings": [
+      {
+        "level": 2,
+        "title": "قدرت شخصیت و اعتماد به نفس"
+      },
+      {
+        "level": 2,
+        "title": "مهارت‌های فنی"
+      },
+      {
+        "level": 2,
+        "title": "قدرت فیزیکی"
+      },
+      {
+        "level": 2,
+        "title": "اطلاعات اولیه از دیتاسنتر"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [
+      "/images/datacenter.work.jpg"
+    ],
+    "links": [
+      "http://www2.schneider-electric.com/sites/corporate/en/products-services/training/energy-university/energy-university.page"
+    ]
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/chapters/directory_structure.html.md",
+    "kind": "chapter",
+    "title": "ساختار فایل‌ها و دایرکتوری‌ها",
+    "chapter": "مباحث پیشرفته",
+    "order": "20",
+    "chars": 9884,
+    "words": 1955,
+    "headings": [
+      {
+        "level": 2,
+        "title": "منابع برای مطالعه بیشتر"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": [
+      "https://en.wikipedia.org/wiki/Filesystem_Hierarchy_Standard"
+    ]
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/chapters/does_university_woth_it.html.md",
+    "kind": "chapter",
+    "title": "آیا به دانشگاه بروم",
+    "chapter": "زندگی حرفه‌ای",
+    "order": "42",
+    "chars": 3976,
+    "words": 829,
+    "headings": [],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": [
+      "http://jadi.net/2012/09/is-university-good-for-you/"
+    ]
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/chapters/everyday_life.html.md",
+    "kind": "chapter",
+    "title": "نرم‌افزارهای روزمره",
+    "chapter": "لینوکس روزمره",
+    "order": "19",
+    "chars": 2577,
+    "words": 378,
+    "headings": [],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/chapters/get_help.html.md",
+    "kind": "chapter",
+    "title": "کمک گرفتن و ادامه راه",
+    "chapter": "جامعه لینوکس",
+    "order": "36",
+    "chars": 4179,
+    "words": 888,
+    "headings": [],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": [
+      "irc://irc.freenode.net/#technotux"
+    ]
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/chapters/gnulinuxhistory.html.md",
+    "kind": "chapter",
+    "title": "تاریخچه گنو/لینوکس",
+    "chapter": "اصول و مقدمات",
+    "order": "2.5",
+    "chars": 7250,
+    "words": 1430,
+    "headings": [
+      {
+        "level": 2,
+        "title": "یونیکس"
+      },
+      {
+        "level": 2,
+        "title": "لینوس و لینوکس"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/chapters/hacker_manifesto.html.md",
+    "kind": "chapter",
+    "title": "بیانیه هکرها",
+    "chapter": "زندگی حرفه‌ای",
+    "order": "45",
+    "chars": 3820,
+    "words": 828,
+    "headings": [],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/chapters/how_to_connect_domain_and_host.html.md",
+    "kind": "chapter",
+    "title": "چگونه یک دامین و یک هاست را به یکدیگر متصل کنیم",
+    "chapter": "مباحث پیشرفته",
+    "order": "28",
+    "chars": 2942,
+    "words": 607,
+    "headings": [],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/chapters/how_to_install_software.html.md",
+    "kind": "chapter",
+    "title": "نصب نرم افزارها",
+    "chapter": "لینوکس روزمره",
+    "order": "18",
+    "chars": 6605,
+    "words": 1329,
+    "headings": [
+      {
+        "level": 2,
+        "title": "مفهوم نصب برنامه"
+      },
+      {
+        "level": 2,
+        "title": "مفهوم مدیر بسته"
+      },
+      {
+        "level": 2,
+        "title": "نصب با رابط گرافیکی مدیر بسته"
+      },
+      {
+        "level": 2,
+        "title": "نصب با مدیر بسته در خط فرمان"
+      },
+      {
+        "level": 2,
+        "title": "نصب از طریق کامپایل برنامه"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/chapters/how_to_learn_english.html.md",
+    "kind": "chapter",
+    "title": "چگونه در انگلیسی پیشرفت کنیم",
+    "chapter": "زندگی حرفه‌ای",
+    "order": "43.65",
+    "chars": 3287,
+    "words": 695,
+    "headings": [],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": [
+      "/chapters/how_to_learn_x.html",
+      "http://9gag.com",
+      "http://archive.org/stream/winniethepooh01miln/winniethepooh01miln_djvu.txt",
+      "http://arstechnica.com/",
+      "http://slashdot.org",
+      "http://slashdot.org/",
+      "http://wired.com/",
+      "http://www.gutenberg.org/ebooks/345"
+    ]
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/chapters/how_to_learn_x.html.md",
+    "kind": "chapter",
+    "title": "چگونه فلان چیز رو یاد بگیرم",
+    "chapter": "زندگی حرفه‌ای",
+    "order": "48",
+    "chars": 6684,
+    "words": 1471,
+    "headings": [
+      {
+        "level": 3,
+        "title": "چهار شیوه یادگیری"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [
+      "/images/hmmodel.png"
+    ],
+    "links": [
+      "http://linuxbook.ir/chapters/how_to_become_a_hacker.html"
+    ]
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/chapters/installing_linux.html.md",
+    "kind": "chapter",
+    "title": "نصب لینوکس",
+    "chapter": "لینوکس روزمره",
+    "order": "15",
+    "chars": 51,
+    "words": 10,
+    "headings": [],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/chapters/is_internet_a_place_to_earn_money.html.md",
+    "kind": "chapter",
+    "title": "آیا خواهید تونست [بدون تخصص] از اینترنت درآمد کسب کنید؟",
+    "chapter": "زندگی حرفه‌ای",
+    "order": "43.7",
+    "chars": 6282,
+    "words": 1351,
+    "headings": [
+      {
+        "level": 3,
+        "title": "اسپم فرستادن"
+      },
+      {
+        "level": 3,
+        "title": "اسپم بودن"
+      },
+      {
+        "level": 3,
+        "title": "کارهای تبلیغاتی جهانی"
+      },
+      {
+        "level": 3,
+        "title": "کارهای واقعی از «طریق» اینترنت"
+      },
+      {
+        "level": 2,
+        "title": "سوال‌هایی که باید از خودتون بپرسین"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/chapters/is_there_a_good_company.html.md",
+    "kind": "chapter",
+    "title": "آیا شرکت خوبی هست که قدر من رو بدونه",
+    "chapter": "زندگی حرفه‌ای",
+    "order": "43",
+    "chars": 5191,
+    "words": 1116,
+    "headings": [],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [
+      "/images/homeofthe_wageslave.gif"
+    ],
+    "links": [
+      "http://jadi.net/2011/04/%DA%86%DB%8C%D8%B2%D9%87%D8%A7%DB%8C%DB%8C-%DA%A9%D9%87-%D8%AF%D8%B1-%D9%85%D8%AF%D8%B1%D8%B3%D9%87-%DB%8C%D8%A7%D8%AF-%D9%86%D9%85%DB%8C-%D8%AF%D9%87%D9%86%D8%AF/",
+      "http://jadi.net/2012/08/sherkate-khoob-ham-darim/"
+    ]
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/chapters/linux_as_a_job.html.md",
+    "kind": "chapter",
+    "title": "لینوکس به عنوان شغل",
+    "chapter": "زندگی حرفه‌ای",
+    "order": "40",
+    "chars": 6828,
+    "words": 1406,
+    "headings": [
+      {
+        "level": 2,
+        "title": "مدیریت سیستم"
+      },
+      {
+        "level": 2,
+        "title": "پشتیبانی سیستم"
+      },
+      {
+        "level": 2,
+        "title": "فروش سیستم عامل"
+      },
+      {
+        "level": 2,
+        "title": "برنامه‌نویسی روی لینوکس"
+      },
+      {
+        "level": 2,
+        "title": "آموزش"
+      },
+      {
+        "level": 2,
+        "title": "نویسندگی"
+      },
+      {
+        "level": 2,
+        "title": "لینوکس به عنوان ارزش افزوده در مشاغل دیگر"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/chapters/linux_is_not_windows.html.md",
+    "kind": "chapter",
+    "title": "لینوکس ویندوز نیست",
+    "chapter": "اصول و مقدمات",
+    "order": "7",
+    "chars": 31184,
+    "words": 6483,
+    "headings": [
+      {
+        "level": 2,
+        "title": "مشکل ۱: لینوکس دقیقا ویندوز نیست"
+      },
+      {
+        "level": 2,
+        "title": "مشکل ۲: لینوکس <i>خیلی</i> با ویندوز فرق دارد"
+      },
+      {
+        "level": 2,
+        "title": "مشکل سوم: شوک فرهنگی"
+      },
+      {
+        "level": 3,
+        "title": "زیرمشکل ۳ الف: فرهنگی که از قبل وجود دارد"
+      },
+      {
+        "level": 3,
+        "title": "زیرمشکل ۳ ب : جدید در مقابل قدیم"
+      },
+      {
+        "level": 2,
+        "title": "مشکل چهار: طراحی شده برای طراح"
+      },
+      {
+        "level": 2,
+        "title": "مشکل ۵: افسانه کاربرپسندی"
+      },
+      {
+        "level": 3,
+        "title": "زیرمشکل ۵ الف: آشنا، مورد پسند است"
+      },
+      {
+        "level": 3,
+        "title": "زیرمشکل ۵ ب: کاربرپسند، غیرکارا است"
+      },
+      {
+        "level": 2,
+        "title": "مشکل ۶: تقلید در برابر همگرایی"
+      },
+      {
+        "level": 2,
+        "title": "مشکل ۷: جریان نرم‌افزار آزاد و بازمتن یا همان FOSS"
+      }
+    ],
+    "fence_markers": 2,
+    "tables": 0,
+    "images": [
+      "/images/Apple_Macintosh_Desktop.png",
+      "/images/X-Window-System.png",
+      "/images/compizshot.png",
+      "/images/extra_wheel.jpg",
+      "/images/tux.png",
+      "/images/windows.png"
+    ],
+    "links": [
+      "http://en.wikipedia.org/wiki/NeXTSTEP",
+      "http://linux.oneandoneis2.org/LNW.htm",
+      "http://www.gnu.org/home.fa.html",
+      "http://www.google.com/search?client=safari&amp;rls=en-us&amp;q=site:jadi.net+لینوکس&amp;ie=UTF-8&amp;oe=UTF-8",
+      "http://www.reactos.com",
+      "http://xwinman.org/"
+    ]
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/chapters/linux_philosophy.html.md",
+    "kind": "chapter",
+    "title": "فلسفه آزادی نرم‌افزار",
+    "chapter": "اصول و مقدمات",
+    "order": "1",
+    "chars": 4434,
+    "words": 892,
+    "headings": [
+      {
+        "level": 2,
+        "title": "تعریف"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/chapters/migration_from_windows.html.md",
+    "kind": "chapter",
+    "title": "مهاجرت از ویندوز به لینوکس",
+    "chapter": "لینوکس روزمره",
+    "order": "19.5",
+    "chars": 81,
+    "words": 15,
+    "headings": [],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/chapters/proxy_on_command_line.html.md",
+    "kind": "chapter",
+    "title": "استفاده از پروکسی در خط فرمان",
+    "chapter": "مباحث پیشرفته",
+    "order": "24",
+    "chars": 1436,
+    "words": 279,
+    "headings": [
+      {
+        "level": 1,
+        "title": "export HTTP_PROXY=http://proxy:port"
+      },
+      {
+        "level": 1,
+        "title": "export HTTPS_PROXY=http://proxy:port"
+      },
+      {
+        "level": 1,
+        "title": "apt-get install zim"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": [
+      "http://cyletech.blogspot.de/2013/06/blog-post_8.html"
+    ]
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/chapters/resume.html.md",
+    "kind": "chapter",
+    "title": "رزومه",
+    "chapter": "زندگی حرفه‌ای",
+    "order": "42.4",
+    "chars": 7688,
+    "words": 1606,
+    "headings": [
+      {
+        "level": 2,
+        "title": "اطلاعات بی‌ربط ننویسید"
+      },
+      {
+        "level": 2,
+        "title": "آپدیت کنید"
+      },
+      {
+        "level": 2,
+        "title": "فقط لینک ندهید"
+      },
+      {
+        "level": 2,
+        "title": "خلاصه و خوانا بنویسید"
+      },
+      {
+        "level": 2,
+        "title": "سطح مهارت‌هات را صادقانه بیان کنید"
+      },
+      {
+        "level": 2,
+        "title": "نقش خودتان در بخش‌های مختلف را شرح دهید"
+      },
+      {
+        "level": 2,
+        "title": "ساده و بدون غلط بنویسید"
+      },
+      {
+        "level": 2,
+        "title": "در رزومه هکر نباشید"
+      },
+      {
+        "level": 2,
+        "title": "مرتبط بنویسید"
+      },
+      {
+        "level": 2,
+        "title": "کمی شخصی باشید"
+      },
+      {
+        "level": 2,
+        "title": "شروع کنید"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/chapters/trying_linux_with_a_live_distro.html.md",
+    "kind": "chapter",
+    "title": "استفاده از لینوکس با دیسک زنده",
+    "chapter": "لینوکس روزمره",
+    "order": "14",
+    "chars": 4106,
+    "words": 870,
+    "headings": [],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/chapters/what_is_distribution.html.md",
+    "kind": "chapter",
+    "title": "مفهوم توزیع و منابع",
+    "chapter": "لینوکس روزمره",
+    "order": "10",
+    "chars": 3631,
+    "words": 768,
+    "headings": [
+      {
+        "level": 2,
+        "title": "توزیع"
+      },
+      {
+        "level": 2,
+        "title": "مدیریت بسته"
+      },
+      {
+        "level": 2,
+        "title": "فلسفه توزیع"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [
+      "/images/distro_sample.jpg"
+    ],
+    "links": []
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/chapters/where_do_we_use_linux.html.md",
+    "kind": "chapter",
+    "title": "کاربردهای لینوکس",
+    "chapter": "اصول و مقدمات",
+    "order": "6",
+    "chars": 4675,
+    "words": 931,
+    "headings": [
+      {
+        "level": 2,
+        "title": "سرور"
+      },
+      {
+        "level": 2,
+        "title": "سیستم‌های درون‌ساخت"
+      },
+      {
+        "level": 2,
+        "title": "دسکتاپ"
+      },
+      {
+        "level": 2,
+        "title": "کمک به جامعه‌ی بشری و ساختن یک دنیای بهتر"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [
+      "/images/android_phone.jpg",
+      "/images/olpc1.png",
+      "/images/olpc2.jpg",
+      "/images/olpc3.jpg",
+      "/images/olpc4.jpg"
+    ],
+    "links": [
+      "http://www.laptop.org"
+    ]
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/chapters/which_arch_32bits_vs_64bit.html.md",
+    "kind": "chapter",
+    "title": "معماری های لینوکس",
+    "chapter": "لینوکس روزمره",
+    "order": "11",
+    "chars": 6052,
+    "words": 1276,
+    "headings": [
+      {
+        "level": 2,
+        "title": "جریان چیست؟"
+      },
+      {
+        "level": 2,
+        "title": "مقایسه"
+      },
+      {
+        "level": 3,
+        "title": "سرعت"
+      },
+      {
+        "level": 3,
+        "title": "حافظه"
+      },
+      {
+        "level": 3,
+        "title": "سازگاری"
+      },
+      {
+        "level": 3,
+        "title": "و حرف نهایی"
+      },
+      {
+        "level": 3,
+        "title": "نکات"
+      }
+    ],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": [
+      "https://help.ubuntu.com/community/32bit_and_64bit"
+    ]
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/chapters/which_distro_is_best_for_you.html.md",
+    "kind": "chapter",
+    "title": "انتخاب دسکتاپ و توزیع",
+    "chapter": "لینوکس روزمره",
+    "order": "13",
+    "chars": 3957,
+    "words": 831,
+    "headings": [],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": []
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/chapters/which_programming_language.html.md",
+    "kind": "chapter",
+    "title": "راهنمای انتخاب زبان برنامه نویسی",
+    "chapter": "زندگی حرفه‌ای",
+    "order": "44",
+    "chars": 6658,
+    "words": 1398,
+    "headings": [],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [
+      "/images/what_programming_lang_to_study.png"
+    ],
+    "links": [
+      "http://jadi.net/2008/05/%D8%A2%DB%8C%D8%A7-%D9%85%D9%88%D9%81%D9%82%DB%8C%D8%AA-%D8%B2%D8%A8%D8%A7%D9%86%E2%80%8C%D9%87%D8%A7%DB%8C-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87%E2%80%8C%D9%86%D9%88%DB%8C%D8%B3%DB%8C-%D8%A8%D8%A7/",
+      "http://jadi.net/2008/09/chegoone-barname-nevis-besham/",
+      "http://jadi.net/2010/12/%D9%85%D8%AD%D8%A8%D9%88%D8%A8%D8%AA%D8%B1%DB%8C%D9%86-%D8%B2%D8%A8%D8%A7%D9%86%D9%87%D8%A7%DB%8C-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%86%D9%88%DB%8C%D8%B3%DB%8C/",
+      "http://jadi.net/2011/12/%da%86%d8%b7%d9%88%d8%b1%db%8c-%d8%a7%d8%b3%da%a9%d8%b1%db%8c%d9%be%d8%aa-%d9%86%d9%88%db%8c%d8%b3%db%8c-%d8%a8%d8%b4-%db%8c%d8%a7-%d9%87%d8%b1-%da%86%db%8c%d8%b2-%d8%af%db%8c%da%af%d9%87-%db%8c%d8%a7/",
+      "http://jadi.net/2013/12/kodoom-zaboone-barname-nevisi-behtare/",
+      "http://sadeq.ir"
+    ]
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/chapters/whygnulinux.html.md",
+    "kind": "chapter",
+    "title": "چرا گنو/لینوکس",
+    "chapter": "اصول و مقدمات",
+    "order": "3",
+    "chars": 3208,
+    "words": 636,
+    "headings": [],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [
+      "/images/linux_distributions.jpg"
+    ],
+    "links": []
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/download.html.md",
+    "kind": "page",
+    "title": "دریافت کتاب",
+    "chapter": null,
+    "order": null,
+    "chars": 508,
+    "words": 106,
+    "headings": [],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": [
+      "/all.html",
+      "http://jadi.ir/support"
+    ]
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/index.html.md",
+    "kind": "index",
+    "title": "index.html",
+    "chapter": "advanced",
+    "order": "1",
+    "chars": 774,
+    "words": 170,
+    "headings": [],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": [
+      "/about.html",
+      "/support.html"
+    ]
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/support.html.md",
+    "kind": "page",
+    "title": "support.html",
+    "chapter": "advanced",
+    "order": "1",
+    "chars": 488,
+    "words": 105,
+    "headings": [],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": [
+      "/about.html",
+      "http://jadi.ir/support-donate/",
+      "http://jadi.net"
+    ]
+  },
+  {
+    "repo": "linuxandlife",
+    "path": "linuxandlife/src/documents/tnx_for_support.html.md",
+    "kind": "page",
+    "title": "tnx_for_support.html",
+    "chapter": null,
+    "order": null,
+    "chars": 30,
+    "words": 6,
+    "headings": [],
+    "fence_markers": 0,
+    "tables": 0,
+    "images": [],
+    "links": []
+  }
+]

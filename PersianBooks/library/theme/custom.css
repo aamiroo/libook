@@ -1,0 +1,514 @@
+/* ===================================================================
+   Dance with Linux — RTL Persian theme for mdBook
+   Redesigned for a warmer, more modern, "friendly tutorial" feel.
+   =================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&family=Fira+Code:wght@400;500;600&display=swap');
+
+:root {
+    --dwl-accent: #1fae6e;
+    --dwl-accent-dark: #0e7a4c;
+    --dwl-accent-light: #57d99a;
+    --dwl-accent-soft: #eafbf3;
+    --dwl-amber: #f5a524;
+    --dwl-amber-soft: #fff6e5;
+    --dwl-bg-soft: #f5faf7;
+    --dwl-border: #dfeee6;
+    --dwl-ink: #16241d;
+    --dwl-ink-soft: #4c5f56;
+    --dwl-card-shadow: 0 2px 10px rgba(16, 60, 40, 0.08);
+    --dwl-card-shadow-hover: 0 10px 24px rgba(16, 60, 40, 0.14);
+    --dwl-radius: 12px;
+}
+
+/* Dark (navy) theme palette override */
+.navy {
+    --dwl-accent: #35d68f;
+    --dwl-accent-dark: #29b478;
+    --dwl-accent-light: #7fe9b9;
+    --dwl-accent-soft: rgba(53, 214, 143, 0.10);
+    --dwl-amber: #ffc35c;
+    --dwl-amber-soft: rgba(255, 195, 92, 0.10);
+    --dwl-bg-soft: #131c2f;
+    --dwl-border: #27354d;
+    --dwl-ink: #dce7e0;
+    --dwl-ink-soft: #9fb3c8;
+    --dwl-card-shadow: 0 2px 10px rgba(0, 0, 0, 0.28);
+    --dwl-card-shadow-hover: 0 10px 26px rgba(0, 0, 0, 0.4);
+}
+
+/* ---------- Base direction & typography ---------- */
+
+html, body {
+    direction: rtl;
+    scroll-behavior: smooth;
+}
+
+.content, #sidebar, .page-wrapper {
+    direction: rtl;
+    text-align: right;
+}
+
+.content main {
+    font-family: 'Vazirmatn', Tahoma, 'Segoe UI', sans-serif;
+    font-size: 1.08rem;
+    line-height: 2.05;
+    color: var(--dwl-ink);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Vazirmatn', Tahoma, sans-serif;
+    font-weight: 700;
+    text-align: right;
+    line-height: 1.6;
+    scroll-margin-top: 1.5em;
+}
+
+h1 {
+    font-weight: 800;
+    font-size: 2.1rem;
+    background: linear-gradient(90deg, var(--dwl-accent-dark), var(--dwl-accent));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    border-bottom: 3px solid var(--dwl-accent);
+    padding-bottom: 0.5em;
+    margin-bottom: 0.9em;
+    display: inline-block;
+}
+
+h2 {
+    font-size: 1.5rem;
+    border-right: 5px solid var(--dwl-accent);
+    padding-right: 0.6em;
+    margin-top: 2.2em;
+    margin-bottom: 0.7em;
+}
+
+h3 {
+    font-size: 1.2rem;
+    color: var(--dwl-accent-dark);
+    margin-top: 1.6em;
+}
+
+.navy h3 { color: var(--dwl-accent-light); }
+
+p { margin: 1em 0; }
+
+a { color: var(--dwl-accent-dark); text-decoration: none; border-bottom: 1px solid transparent; transition: border-color .15s ease, color .15s ease; }
+a:hover { border-bottom-color: currentColor; }
+.navy a { color: var(--dwl-accent-light); }
+
+hr { border: none; border-top: 2px dashed var(--dwl-border); margin: 2.4em 0; }
+
+/* ---------- Code: keep LTR + monospace regardless of surrounding RTL ---------- */
+
+code, pre, pre code, .hljs, kbd, samp {
+    direction: ltr;
+    text-align: left;
+    unicode-bidi: isolate;
+    font-family: 'Fira Code', 'Consolas', 'Courier New', monospace;
+}
+
+pre {
+    position: relative;
+    border-radius: var(--dwl-radius);
+    border: 1px solid var(--dwl-border);
+    box-shadow: var(--dwl-card-shadow);
+    padding-top: 2.1em !important;
+    background: #0f1c17 !important;
+}
+
+pre::before {
+    content: "";
+    position: absolute;
+    top: 0.7em; left: 1em;
+    width: 0.65em; height: 0.65em;
+    border-radius: 50%;
+    background: #ef5350;
+    box-shadow: 1.2em 0 0 #ffca28, 2.4em 0 0 #66bb6a;
+    opacity: 0.85;
+}
+
+pre code, pre .hljs {
+    background: transparent !important;
+    color: #d8f3e4;
+}
+
+pre > .buttons {
+    top: 0.55em;
+}
+
+pre > .buttons button {
+    color: var(--dwl-ink-soft);
+    background: rgba(255,255,255,0.06);
+    border-radius: 6px;
+}
+pre > .buttons button:hover { color: var(--dwl-accent-light); background: rgba(255,255,255,0.14); }
+
+:not(pre) > code {
+    background: var(--dwl-bg-soft);
+    border: 1px solid var(--dwl-border);
+    border-radius: 4px;
+    padding: 0.15em 0.45em;
+    unicode-bidi: isolate;
+    color: var(--dwl-accent-dark);
+}
+.navy :not(pre) > code { color: var(--dwl-accent-light); }
+
+/* ---------- Sidebar / nav ---------- */
+
+.sidebar-scrollbox {
+    direction: rtl;
+    text-align: right;
+    font-family: 'Vazirmatn', Tahoma, sans-serif;
+    padding-top: 0.5em;
+}
+
+.sidebar-scrollbox ol { padding-right: 1.1em; padding-left: 0; }
+
+.chapter li.chapter-item { direction: rtl; }
+
+.chapter li.chapter-item a,
+.chapter li.chapter-item .toggle {
+    border-radius: 8px;
+    transition: background .12s ease, color .12s ease, transform .12s ease;
+    padding: 0.28em 0.6em;
+}
+
+.chapter li.chapter-item a:hover {
+    background: var(--dwl-accent-soft);
+    color: var(--dwl-accent-dark);
+    transform: translateX(-2px);
+}
+.navy .chapter li.chapter-item a:hover { color: var(--dwl-accent-light); }
+
+.chapter li.chapter-item a.active {
+    background: var(--dwl-accent);
+    color: #fff !important;
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(31, 174, 110, 0.35);
+}
+
+.chapter > li.part-title,
+.sidebar-scrollbox > .chapter > li:not(.chapter-item):not(.spacer) {
+    font-weight: 800;
+    color: var(--dwl-accent-dark);
+    background: var(--dwl-accent-soft);
+    border-radius: 8px;
+    padding: 0.5em 0.7em;
+    margin: 0.9em 0 0.3em 0;
+}
+.navy .chapter > li.part-title { color: var(--dwl-accent-light); }
+
+.sidebar { border-left: none; border-right: 1px solid var(--dwl-border); }
+
+.nav-chapters {
+    direction: ltr; /* keep prev/next arrows intuitive */
+}
+
+.nav-chapters .nav-chapter {
+    font-family: 'Vazirmatn', Tahoma, sans-serif;
+    border-radius: var(--dwl-radius);
+    border: 1px solid var(--dwl-border);
+    box-shadow: var(--dwl-card-shadow);
+    transition: box-shadow .15s ease, transform .15s ease;
+}
+.nav-chapters .nav-chapter:hover {
+    box-shadow: var(--dwl-card-shadow-hover);
+    transform: translateY(-2px);
+    background: var(--dwl-accent-soft);
+}
+
+/* ---------- Lists ---------- */
+
+.content ul, .content ol {
+    padding-right: 1.6em;
+    padding-left: 0;
+    margin: 0.8em 0;
+}
+
+.content li { margin: 0.4em 0; }
+.content li::marker { color: var(--dwl-accent); font-weight: 700; }
+
+/* ---------- Blockquotes (author asides / jokes) ---------- */
+
+blockquote {
+    position: relative;
+    border-right: 4px solid var(--dwl-accent);
+    border-left: none;
+    background: var(--dwl-bg-soft);
+    padding: 0.9em 1.3em 0.9em 1.1em;
+    margin: 1.4em 0;
+    border-radius: 0 var(--dwl-radius) var(--dwl-radius) 0;
+    color: var(--dwl-ink-soft);
+}
+
+blockquote p { margin: 0.4em 0; }
+
+/* ---------- Callout boxes (optional: <div class="tip|note|warning">) ---------- */
+
+.tip, .note, .warning, .example {
+    border-radius: var(--dwl-radius);
+    padding: 1em 1.3em;
+    margin: 1.5em 0;
+    border: 1px solid var(--dwl-border);
+    box-shadow: var(--dwl-card-shadow);
+}
+.tip { background: var(--dwl-accent-soft); border-color: var(--dwl-accent-light); }
+.warning { background: var(--dwl-amber-soft); border-color: var(--dwl-amber); }
+.note { background: var(--dwl-bg-soft); }
+.tip::before { content: "💡 نکته"; display: block; font-weight: 700; color: var(--dwl-accent-dark); margin-bottom: .4em; }
+.warning::before { content: "⚠️ مراقب باش"; display: block; font-weight: 700; color: #a56a00; margin-bottom: .4em; }
+.note::before { content: "📌 یادداشت"; display: block; font-weight: 700; color: var(--dwl-ink-soft); margin-bottom: .4em; }
+
+/* ---------- Images: card-style figure grid ---------- */
+
+.figure-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1em;
+    margin: 1.8em 0;
+    justify-content: flex-start;
+}
+
+.figure-row p { margin: 0; flex: 1 1 320px; max-width: 100%; }
+
+.figure-row img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--dwl-radius);
+    border: 1px solid var(--dwl-border);
+    box-shadow: var(--dwl-card-shadow);
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.figure-row img:hover {
+    transform: scale(1.02);
+    box-shadow: var(--dwl-card-shadow-hover);
+}
+
+/* ---------- Tables ---------- */
+
+table {
+    direction: rtl;
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.4em 0;
+    border-radius: var(--dwl-radius);
+    overflow: hidden;
+    box-shadow: var(--dwl-card-shadow);
+}
+
+table th, table td {
+    border: 1px solid var(--dwl-border);
+    padding: 0.6em 0.9em;
+    text-align: right;
+}
+
+table th {
+    background: var(--dwl-accent);
+    color: #fff;
+    font-weight: 700;
+}
+
+table tr:nth-child(even) td { background: var(--dwl-bg-soft); }
+
+table code, table :not(pre) > code {
+    white-space: nowrap;
+}
+
+/* ---------- Print styles ---------- */
+
+@media print {
+    #sidebar, #menu-bar, .nav-chapters, #dwl-top-btn, #dwl-progress { display: none !important; }
+    .content main { font-size: 11pt; line-height: 1.6; color: #000; }
+    .book-hero { background: none !important; color: #000 !important; border: 2px solid #000; }
+    .book-hero h1 { color: #000 !important; -webkit-text-fill-color: #000 !important; }
+    .chapter-card { break-inside: avoid; border: 1px solid #999; }
+    pre { border: 1px solid #999; background: #f5f5f5 !important; }
+    pre code, pre .hljs { color: #000 !important; }
+    a { color: #000; }
+}
+
+/* ---------- Hero (front page / part intro) ---------- */
+
+.book-hero {
+    background: linear-gradient(135deg, var(--dwl-accent-dark), var(--dwl-accent) 60%, var(--dwl-accent-light));
+    color: #fff;
+    border-radius: 18px;
+    padding: 2.2em 2em;
+    margin: 0 0 2em 0;
+    box-shadow: var(--dwl-card-shadow-hover);
+}
+
+.book-hero h1 {
+    background: none;
+    -webkit-text-fill-color: initial;
+    color: #fff;
+    border-bottom: none;
+    margin-bottom: 0.3em;
+    padding-bottom: 0;
+}
+
+.book-hero p { color: rgba(255,255,255,0.94); margin: 0.5em 0; }
+
+.book-hero .hero-badges { display: flex; flex-wrap: wrap; gap: 0.5em; margin-top: 1em; }
+
+.badge {
+    display: inline-block;
+    background: rgba(255,255,255,0.18);
+    border: 1px solid rgba(255,255,255,0.35);
+    color: #fff;
+    border-radius: 999px;
+    padding: 0.3em 0.9em;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.hero-cta {
+    display: inline-block;
+    margin-top: 1.1em;
+    background: #fff;
+    color: var(--dwl-accent-dark) !important;
+    font-weight: 700;
+    padding: 0.6em 1.4em;
+    border-radius: 999px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.18);
+    transition: transform .15s ease, box-shadow .15s ease;
+}
+.hero-cta:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0,0,0,0.24); border-bottom: none; }
+
+/* ---------- Chapter card grid (used on part index pages) ---------- */
+
+.chapter-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 1em;
+    margin: 1.6em 0 2em 0;
+}
+
+.chapter-card {
+    display: flex;
+    align-items: center;
+    gap: 0.7em;
+    background: var(--dwl-bg-soft);
+    border: 1px solid var(--dwl-border);
+    border-radius: var(--dwl-radius);
+    padding: 0.9em 1.1em;
+    color: var(--dwl-ink) !important;
+    font-weight: 600;
+    box-shadow: var(--dwl-card-shadow);
+    transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+}
+
+.chapter-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--dwl-card-shadow-hover);
+    border-color: var(--dwl-accent);
+    border-bottom: none;
+}
+
+.chapter-card .num {
+    flex: 0 0 auto;
+    width: 1.8em; height: 1.8em;
+    border-radius: 50%;
+    background: var(--dwl-accent);
+    color: #fff;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 0.7rem;
+    font-weight: 800;
+}
+
+/* ---------- Part index pages ---------- */
+
+main h1:first-child { color: var(--dwl-accent-dark); }
+.book-hero h1:first-child { -webkit-text-fill-color: #fff; color: #fff; }
+
+/* ---------- Search box ---------- */
+
+#searchbar {
+    direction: rtl;
+    text-align: right;
+    font-family: 'Vazirmatn', Tahoma, sans-serif;
+    border-radius: 999px;
+}
+
+mark { background: var(--dwl-amber-soft); color: var(--dwl-accent-dark); border-radius: 3px; }
+
+/* ---------- Menu bar polish ---------- */
+
+#menu-bar { box-shadow: 0 1px 4px rgba(0,0,0,0.06); }
+.navy #menu-bar { box-shadow: 0 1px 6px rgba(0,0,0,0.3); }
+#menu-bar i, #menu-bar .icon-button i { color: var(--dwl-accent-dark); }
+.navy #menu-bar i, .navy #menu-bar .icon-button i { color: var(--dwl-accent-light); }
+
+/* ---------- Reading progress bar (paired with custom.js) ---------- */
+
+#dwl-progress {
+    position: fixed;
+    top: 0; right: 0; left: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--dwl-accent-dark), var(--dwl-accent-light));
+    width: 0%;
+    z-index: 9999;
+    transition: width .08s linear;
+}
+
+/* ---------- Back-to-top button ---------- */
+
+#dwl-top-btn {
+    position: fixed;
+    bottom: 1.6em;
+    left: 1.6em;
+    width: 2.8em; height: 2.8em;
+    border-radius: 50%;
+    background: var(--dwl-accent);
+    color: #fff;
+    border: none;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.22);
+    cursor: pointer;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    z-index: 9998;
+    transition: transform .15s ease, opacity .15s ease;
+}
+#dwl-top-btn:hover { transform: translateY(-3px); }
+
+/* ---------- Scrollbar ---------- */
+
+.sidebar-scrollbox::-webkit-scrollbar, .content::-webkit-scrollbar { width: 9px; }
+.sidebar-scrollbox::-webkit-scrollbar-thumb { background: var(--dwl-border); border-radius: 8px; }
+.sidebar-scrollbox::-webkit-scrollbar-thumb:hover { background: var(--dwl-accent); }
+
+/* ---------- Page transition ---------- */
+
+.page-wrapper .page {
+    animation: dwl-fade-in .28s ease;
+}
+@keyframes dwl-fade-in {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------- Accessibility: focus states ---------- */
+
+a:focus-visible, button:focus-visible, .chapter-card:focus-visible {
+    outline: 2px solid var(--dwl-accent);
+    outline-offset: 2px;
+    border-radius: 4px;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 600px) {
+    .figure-row p { flex: 1 1 100%; }
+    .content main { font-size: 1rem; line-height: 1.9; }
+    .book-hero { padding: 1.5em 1.2em; border-radius: 14px; }
+    h1 { font-size: 1.6rem; }
+    #dwl-top-btn { left: 1em; bottom: 1em; }
+    .chapter-grid { grid-template-columns: 1fr; }
+}

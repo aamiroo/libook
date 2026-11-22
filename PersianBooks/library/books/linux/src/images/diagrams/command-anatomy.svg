@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 250" font-family="Consolas, monospace">
+  <defs>
+    <style>
+      .txt { font-size: 28px; font-weight: bold; }
+      .cmd { fill: #0e7a4c; }
+      .opt { fill: #a56a00; }
+      .arg { fill: #0e7a4c; }
+      .plain { fill: #16241d; }
+      .tag { font-size: 14px; font-family: Vazirmatn, sans-serif; font-weight: bold; }
+      .dot { r: 5; }
+    </style>
+  </defs>
+
+  <text class="txt" x="30" y="60" xml:space="preserve"><tspan class="cmd">tar</tspan><tspan class="plain">  </tspan><tspan class="opt">-cvf</tspan><tspan class="plain">  </tspan><tspan class="arg">backup.tar</tspan><tspan class="plain">  </tspan><tspan class="arg">/home/sahar</tspan></text>
+
+  <circle class="dot" cx="40" cy="120" fill="#0e7a4c"/>
+  <text class="tag" x="60" y="125" fill="#16241d">دستور (command) — چه کاری انجام بده</text>
+
+  <circle class="dot" cx="40" cy="155" fill="#a56a00"/>
+  <text class="tag" x="60" y="160" fill="#16241d">آپشن (option) — چطور انجامش بده</text>
+
+  <circle class="dot" cx="40" cy="190" fill="#0e7a4c"/>
+  <text class="tag" x="60" y="195" fill="#16241d">آرگمان (argument) — روی چه چیزی انجامش بده</text>
+
+  <text class="tag" x="350" y="230" font-size="13" text-anchor="middle" fill="#4c5f56">فاصله (space) مرز بین هرکدام از این بخش‌هاست</text>
+</svg>

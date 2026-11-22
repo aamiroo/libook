@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>خوانندهٔ کتاب</title>
+  <link rel="stylesheet" href="../assets/app.css">
+</head>
+<body>
+  <header class="site-header">
+    <div>
+      <h1 id="book-title">خوانندهٔ کتاب</h1>
+      <p class="tagline" id="book-subtitle"></p>
+    </div>
+    <a href="../catalog/index.html">← بازگشت به فهرست کتاب‌ها</a>
+  </header>
+
+  <main class="container">
+    <div class="reader-toolbar">
+      <label for="book-select">کتاب:</label>
+      <select id="book-select"></select>
+      <button id="open-direct" type="button">باز کردن در برگهٔ جداگانه</button>
+    </div>
+    <div class="reader-layout">
+      <nav class="sidebar" aria-label="فهرست فصل‌ها">
+        <h2>فهرست فصل‌ها</h2>
+        <div id="toc"></div>
+      </nav>
+      <iframe id="reader" class="reader-frame" title="متن کتاب"></iframe>
+    </div>
+  </main>
+
+  <script src="../catalog/books.js"></script>
+  <script src="toc.js"></script>
+  <script>
+    const catalog = window.PERSIAN_BOOKS;
+    const tocs = window.PERSIAN_TOC;
+    const params = new URLSearchParams(location.search);
+    const select = document.getElementById('book-select');
+    const frame = document.getElementById('reader');
+    const toc = document.getElementById('toc');
+
+    select.innerHTML = catalog.books.map(b =>
+      `<option value="${b.id}">${b.title}</option>`).join('');
+
+    function bookUrl(book, file = '') {
+      const base = '../..' + '/' + book.path + '/' + (book.output || 'book') + '/';
+      return base + file;
+    }
+
+    function renderToc(nodes) {
+      if (!nodes || !nodes.length) return '<p class="notice">فهرستی یافت نشد.</p>';
+      const item = n => {
+        const href = n.file ? `href="#" data-file="${n.file}"` : '';
+        const kids = n.children && n.children.length
+          ? `<ul class="children">${n.children.map(item).join('')}</ul>` : '';
+        return `<li><a ${href}>${n.title}</a>${kids}</li>`;
+      };
+      return `<ul>${nodes.map(item).join('')}</ul>`;
+    }
+
+    function load(id, file = 'index.html') {
+      const book = catalog.books.find(b => b.id === id) || catalog.books[0];
+      if (!book) return;
+      select.value = book.id;
+      document.getElementById('book-title').textContent = book.title;
+      document.getElementById('book-subtitle').textContent = book.subtitle || '';
+      frame.src = bookUrl(book, file);
+      document.getElementById('open-direct').onclick = () => window.open(frame.src, '_blank');
+      history.replaceState(null, '', `?book=${encodeURIComponent(book.id)}${file !== 'index.html' ? '&chapter=' + encodeURIComponent(file) : ''}`);
+      toc.innerHTML = renderToc(tocs[book.id]);
+      toc.querySelectorAll('a[data-file]').forEach(a => {
+        a.addEventListener('click', e => {
+          e.preventDefault();
+          load(book.id, a.dataset.file);
+        });
+      });
+    }
+
+    select.addEventListener('change', e => load(e.target.value));
+    load(params.get('book') || catalog.books[0]?.id, params.get('chapter') || 'index.html');
+  </script>
+</body>
+</html>

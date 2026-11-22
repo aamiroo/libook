@@ -1,0 +1,1514 @@
+[
+  {
+    "a": "gnulinux_intro/src/part1/نگاه-کمی-فنیتر-به-سیستمعامل.md",
+    "b": "linuxandlife/src/documents/chapters/linux_is_not_windows.html.md",
+    "score": 0.287,
+    "shared_terms": [
+      "رابط",
+      "ویندوز",
+      "نرم",
+      "افزار",
+      "عامل",
+      "افزارهای",
+      "گرافیکی",
+      "شرکت",
+      "کنند",
+      "درایورها",
+      "لینوکس",
+      "پشت"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/نگاه-کمی-فنیتر-به-سیستمعامل.md",
+    "b": "linuxandlife/src/documents/chapters/what_is_distribution.html.md",
+    "score": 0.2795,
+    "shared_terms": [
+      "توزیع",
+      "فلسفه",
+      "بعضی",
+      "مدیریت",
+      "بسته",
+      "کامپایل",
+      "نرم",
+      "گرافیکی",
+      "عامل",
+      "افزار",
+      "لینوکس",
+      "سیستم"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/وقتی-از-آزادی-حرف-میزنیم-دقیقا-از-چی-حرف-میزنیم.md",
+    "b": "linuxandlife/src/documents/chapters/gnulinuxhistory.html.md",
+    "score": 0.2756,
+    "shared_terms": [
+      "گنو",
+      "افزارهای",
+      "لینوس",
+      "نرم",
+      "استالمن",
+      "یونیکس",
+      "آزاد",
+      "افزار",
+      "بود",
+      "تکه",
+      "مردم",
+      "ریچارد"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/Fedora.md",
+    "b": "linuxandlife/src/documents/chapters/what_is_distribution.html.md",
+    "score": 0.2698,
+    "shared_terms": [
+      "توزیع",
+      "بسته",
+      "گرافیکی",
+      "انتخاب",
+      "نصب",
+      "مدیریت",
+      "مبتنی",
+      "بعضی",
+      "لینوکس",
+      "کنند",
+      "اند",
+      "نرم"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/داستان-شکلگیر-ی-لینوکس.md",
+    "b": "linuxandlife/src/documents/chapters/gnulinuxhistory.html.md",
+    "score": 0.2675,
+    "shared_terms": [
+      "یونیکس",
+      "دهه",
+      "نرم",
+      "مردم",
+      "استالمن",
+      "افزار",
+      "گنو",
+      "عامل",
+      "ریچارد",
+      "بود",
+      "سیستم",
+      "سال"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/Fedora.md",
+    "b": "linuxandlife/src/documents/chapters/trying_linux_with_a_live_distro.html.md",
+    "score": 0.265,
+    "shared_terms": [
+      "توزیع",
+      "گرافیکی",
+      "بود",
+      "بوت",
+      "تست",
+      "نصب",
+      "نسخه",
+      "عامل",
+      "سال",
+      "لینوکس",
+      "روی",
+      "دی"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/وقتی-از-آزادی-حرف-میزنیم-دقیقا-از-چی-حرف-میزنیم.md",
+    "b": "linuxandlife/src/documents/chapters/linux_is_not_windows.html.md",
+    "score": 0.2628,
+    "shared_terms": [
+      "نرم",
+      "افزار",
+      "پشتیبانی",
+      "افزارهای",
+      "مردم",
+      "بود",
+      "آزاد",
+      "آدم",
+      "پول",
+      "گنو",
+      "برنامه",
+      "عامل"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/Fedora.md",
+    "b": "linuxandlife/src/documents/chapters/linux_is_not_windows.html.md",
+    "score": 0.2605,
+    "shared_terms": [
+      "گرافیکی",
+      "ویندوز",
+      "توزیع",
+      "نرم",
+      "کنند",
+      "بسیاری",
+      "بود",
+      "دنیای",
+      "رابط",
+      "لینوکس",
+      "عامل",
+      "اند"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/نگاه-کمی-فنیتر-به-سیستمعامل.md",
+    "b": "linuxandlife/src/documents/chapters/where_do_we_use_linux.html.md",
+    "score": 0.2571,
+    "shared_terms": [
+      "توزیع",
+      "عامل",
+      "طیف",
+      "رابط",
+      "سیستم",
+      "لینوکس",
+      "وسیعی",
+      "لینوکسی",
+      "ویندوز",
+      "ساخت",
+      "فتوشاپ",
+      "درون"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/نصب-لینوکس.md",
+    "b": "linuxandlife/src/documents/chapters/linux_as_a_job.html.md",
+    "score": 0.2551,
+    "shared_terms": [
+      "مهندس",
+      "ویندوز",
+      "لینوکس",
+      "بیاورد",
+      "نصب",
+      "بریزید",
+      "شرکت",
+      "رود",
+      "سیستم",
+      "مستقیم",
+      "متخصص",
+      "مستقیما"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/Fedora.md",
+    "b": "linuxandlife/src/documents/chapters/linux_as_a_job.html.md",
+    "score": 0.2525,
+    "shared_terms": [
+      "درآمد",
+      "توزیع",
+      "شرکت",
+      "لینوکس",
+      "سرور",
+      "فروش",
+      "مشاغل",
+      "کارهای",
+      "مدیریت",
+      "رایگان",
+      "نصب",
+      "روی"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/Fedora.md",
+    "b": "linuxandlife/src/documents/chapters/where_do_we_use_linux.html.md",
+    "score": 0.2495,
+    "shared_terms": [
+      "توزیع",
+      "fedora",
+      "دسکتاپ",
+      "درصد",
+      "سرور",
+      "لینوکس",
+      "عامل",
+      "اندروید",
+      "گاهی",
+      "دنیای",
+      "آخرین",
+      "توزیعی"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/نگاه-کمی-فنیتر-به-سیستمعامل.md",
+    "b": "linuxandlife/src/documents/chapters/trying_linux_with_a_live_distro.html.md",
+    "score": 0.2481,
+    "shared_terms": [
+      "توزیع",
+      "دیسک",
+      "عامل",
+      "سیستم",
+      "گرافیکی",
+      "بوت",
+      "لینوکس",
+      "هارد",
+      "افزارها",
+      "حافظه",
+      "سخت",
+      "نصب"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/نگاه-کمی-فنیتر-به-سیستمعامل.md",
+    "b": "linuxandlife/src/documents/chapters/linux_as_a_job.html.md",
+    "score": 0.242,
+    "shared_terms": [
+      "شرکت",
+      "توزیع",
+      "لینوکسی",
+      "سیستم",
+      "لینوکس",
+      "عامل",
+      "مدیریت",
+      "کنترل",
+      "ویندوز",
+      "نویسی",
+      "نرم",
+      "برنامه"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/نگاه-کمی-فنیتر-به-سیستمعامل.md",
+    "b": "linuxandlife/src/documents/chapters/being_hacker.html.md",
+    "score": 0.2413,
+    "shared_terms": [
+      "حافظه",
+      "مدیریت",
+      "ویندوز",
+      "بسیاری",
+      "نرم",
+      "نویسی",
+      "افزار",
+      "عامل",
+      "قدرت",
+      "خواهم",
+      "خودتان",
+      "چگونه"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/وقتی-از-آزادی-حرف-میزنیم-دقیقا-از-چی-حرف-میزنیم.md",
+    "b": "linuxandlife/src/documents/chapters/linux_philosophy.html.md",
+    "score": 0.2384,
+    "shared_terms": [
+      "آزادی",
+      "افزارهای",
+      "نرم",
+      "آزاد",
+      "افزار",
+      "gpl",
+      "لفت",
+      "کپی",
+      "استالمن",
+      "مجوز",
+      "متن",
+      "برنامه"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/Fedora.md",
+    "b": "linuxandlife/src/documents/chapters/gnulinuxhistory.html.md",
+    "score": 0.2364,
+    "shared_terms": [
+      "بسیاری",
+      "بود",
+      "سال",
+      "نرم",
+      "os",
+      "محبوب",
+      "افزارها",
+      "کامپیوترهای",
+      "عامل",
+      "بودند",
+      "کردند",
+      "سیستم"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/نگاه-کمی-فنیتر-به-سیستمعامل.md",
+    "b": "linuxandlife/src/documents/chapters/gnulinuxhistory.html.md",
+    "score": 0.2352,
+    "shared_terms": [
+      "افزارهای",
+      "نرم",
+      "عامل",
+      "افزار",
+      "لینوس",
+      "سیستم",
+      "افزارها",
+      "کاربران",
+      "گنو",
+      "سخت",
+      "لینوکس",
+      "ویژگی"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/Fedora.md",
+    "b": "linuxandlife/src/documents/chapters/which_distro_is_best_for_you.html.md",
+    "score": 0.2341,
+    "shared_terms": [
+      "توزیع",
+      "انتخاب",
+      "توزیعی",
+      "لینوکس",
+      "نشوید",
+      "نصب",
+      "محیط",
+      "کار",
+      "حال",
+      "را",
+      "شبیه",
+      "چیزی"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/داستان-شکلگیر-ی-لینوکس.md",
+    "b": "linuxandlife/src/documents/chapters/linux_is_not_windows.html.md",
+    "score": 0.2307,
+    "shared_terms": [
+      "افزار",
+      "نرم",
+      "مردم",
+      "یونیکس",
+      "عامل",
+      "آدم",
+      "برنامه",
+      "مایکروسافت",
+      "هکرها",
+      "من",
+      "کلمه",
+      "کشف"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/خودآزمون-فصل-اول.md",
+    "b": "linuxandlife/src/documents/chapters/linux_philosophy.html.md",
+    "score": 0.23,
+    "shared_terms": [
+      "آزادی",
+      "کپی",
+      "نرم",
+      "افزار",
+      "لفت",
+      "free",
+      "آزاد",
+      "توزیع",
+      "رایگان",
+      "تغییر",
+      "مطالعه",
+      "قیمت"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/وقتی-از-آزادی-حرف-میزنیم-دقیقا-از-چی-حرف-میزنیم.md",
+    "b": "linuxandlife/src/documents/chapters/linux_as_a_job.html.md",
+    "score": 0.2278,
+    "shared_terms": [
+      "گنو",
+      "پول",
+      "پشتیبانی",
+      "شرکت",
+      "آزاد",
+      "برنامه",
+      "هزینه",
+      "نرم",
+      "ده",
+      "لینوکس",
+      "شانس",
+      "سیستم"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/Fedora.md",
+    "b": "linuxandlife/src/documents/chapters/being_hacker.html.md",
+    "score": 0.2262,
+    "shared_terms": [
+      "بسیاری",
+      "linux",
+      "پایه",
+      "شخصی",
+      "مهارت",
+      "گسترده",
+      "مدیریت",
+      "توانید",
+      "توزیع",
+      "بود",
+      "بر",
+      "خواهید"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/نگاه-کمی-فنیتر-به-سیستمعامل.md",
+    "b": "linuxandlife/src/documents/chapters/directory_structure.html.md",
+    "score": 0.225,
+    "shared_terms": [
+      "ابزارهای",
+      "کاربران",
+      "سیستم",
+      "پروسه",
+      "دانستن",
+      "دیسک",
+      "برنامه",
+      "بوت",
+      "کنند",
+      "های",
+      "لینوکس",
+      "دسترسی"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/وقتی-از-آزادی-حرف-میزنیم-دقیقا-از-چی-حرف-میزنیم.md",
+    "b": "linuxandlife/src/documents/chapters/being_hacker.html.md",
+    "score": 0.2245,
+    "shared_terms": [
+      "مردم",
+      "نرم",
+      "افزار",
+      "یونیکس",
+      "هکرها",
+      "بود",
+      "زمینه",
+      "برنامه",
+      "آزاد",
+      "پیدا",
+      "فکر",
+      "پشتیبانی"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/وقتی-از-آزادی-حرف-میزنیم-دقیقا-از-چی-حرف-میزنیم.md",
+    "b": "linuxandlife/src/documents/chapters/concentrate.html.md",
+    "score": 0.2236,
+    "shared_terms": [
+      "رو",
+      "اون",
+      "کنه",
+      "کنن",
+      "دیگه",
+      "باشه",
+      "بدن",
+      "آدم",
+      "اینه",
+      "ما",
+      "شه",
+      "بود"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/نگاه-کمی-فنیتر-به-سیستمعامل.md",
+    "b": "linuxandlife/src/documents/chapters/which_distro_is_best_for_you.html.md",
+    "score": 0.2233,
+    "shared_terms": [
+      "توزیع",
+      "لینوکس",
+      "توزیعی",
+      "خیلی",
+      "سخت",
+      "باشید",
+      "چیست",
+      "را",
+      "تخصصی",
+      "مدیریت",
+      "های",
+      "کار"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part3/چجور-ی-یک-shell-scriptرا-اجرا-میکنند.md",
+    "b": "linuxandlife/src/documents/chapters/directory_structure.html.md",
+    "score": 0.221,
+    "shared_terms": [
+      "دایرکتوری",
+      "root",
+      "زیرشاخه",
+      "مسیر",
+      "متصل",
+      "فایل",
+      "شاخه",
+      "ذخیره",
+      "یونیکس",
+      "قرار",
+      "سیستم",
+      "درختی"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/وقتی-از-آزادی-حرف-میزنیم-دقیقا-از-چی-حرف-میزنیم.md",
+    "b": "linuxandlife/src/documents/chapters/which_programming_language.html.md",
+    "score": 0.2199,
+    "shared_terms": [
+      "رو",
+      "داره",
+      "دیگه",
+      "اینه",
+      "اون",
+      "توی",
+      "برنامه",
+      "نویسی",
+      "باشه",
+      "کنه",
+      "خیلی",
+      "پول"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/داستان-شکلگیر-ی-لینوکس.md",
+    "b": "linuxandlife/src/documents/chapters/being_hacker.html.md",
+    "score": 0.2158,
+    "shared_terms": [
+      "هکرها",
+      "یونیکس",
+      "مردم",
+      "جایگزین",
+      "bsd",
+      "افزار",
+      "برنامه",
+      "من",
+      "بنابراین",
+      "نرم",
+      "مشکلات",
+      "مایکروسافت"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/نقش-نت-اسکیپ-در-مهم-کردن-لینوکس.md",
+    "b": "linuxandlife/src/documents/chapters/linux_is_not_windows.html.md",
+    "score": 0.2155,
+    "shared_terms": [
+      "افزار",
+      "نرم",
+      "مایکروسافت",
+      "آدم",
+      "بازار",
+      "آزاد",
+      "تجاری",
+      "مردم",
+      "پول",
+      "من",
+      "اپن",
+      "رسید"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part2/1چککردن-PATH.md",
+    "b": "linuxandlife/src/documents/chapters/commandline_advanced.html.md",
+    "score": 0.2149,
+    "shared_terms": [
+      "پیشرفته",
+      "دستورات",
+      "تر",
+      "ها"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/نگاه-کمی-فنیتر-به-سیستمعامل.md",
+    "b": "linuxandlife/src/documents/chapters/choosing_your_path.html.md",
+    "score": 0.2142,
+    "shared_terms": [
+      "عامل",
+      "شبکه",
+      "هستیم",
+      "ابزارهای",
+      "کنند",
+      "ما",
+      "سیستم",
+      "پایه",
+      "را",
+      "نویسی",
+      "شاید",
+      "ولی"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/Fedora.md",
+    "b": "linuxandlife/src/documents/chapters/whygnulinux.html.md",
+    "score": 0.2138,
+    "shared_terms": [
+      "توزیع",
+      "امنیت",
+      "انتخاب",
+      "عامل",
+      "لینوکس",
+      "رایگان",
+      "گسترده",
+      "ویژگی",
+      "دنیای",
+      "سیستم",
+      "زیادی",
+      "linux"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/Fedora.md",
+    "b": "linuxandlife/src/documents/chapters/which_arch_32bits_vs_64bit.html.md",
+    "score": 0.2132,
+    "shared_terms": [
+      "توزیع",
+      "linux",
+      "نصب",
+      "تست",
+      "۱۶",
+      "کارهای",
+      "نسخه",
+      "عامل",
+      "سیستم",
+      "دارید",
+      "دانلود",
+      "انتخاب"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/Fedora.md",
+    "b": "linuxandlife/src/documents/chapters/choosing_your_path.html.md",
+    "score": 0.2122,
+    "shared_terms": [
+      "امنیت",
+      "پایه",
+      "سال",
+      "کنند",
+      "بود",
+      "سرور",
+      "عامل",
+      "دنیای",
+      "خواهید",
+      "توانسته",
+      "را",
+      "هستیم"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/خودآزمون-فصل-اول.md",
+    "b": "linuxandlife/src/documents/chapters/what_is_distribution.html.md",
+    "score": 0.2116,
+    "shared_terms": [
+      "توزیع",
+      "نرم",
+      "افزار",
+      "آزادی",
+      "لینوکس",
+      "گنو",
+      "اصرار",
+      "بسته",
+      "بعضی",
+      "شرکت",
+      "چیست",
+      "را"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part2/آپشنها-options.md",
+    "b": "linuxandlife/src/documents/chapters/directory_structure.html.md",
+    "score": 0.2113,
+    "shared_terms": [
+      "دایرکتوری",
+      "تک",
+      "فایل",
+      "اطلاعاتی",
+      "برنامه",
+      "ls",
+      "نشان",
+      "شوند",
+      "تنظیمات",
+      "ذخیره",
+      "معمولا",
+      "دارند"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/داستان-شکلگیر-ی-لینوکس.md",
+    "b": "linuxandlife/src/documents/chapters/concentrate.html.md",
+    "score": 0.2112,
+    "shared_terms": [
+      "رو",
+      "کنه",
+      "دیگه",
+      "اون",
+      "کنن",
+      "شه",
+      "من",
+      "لازمه",
+      "آدم",
+      "ما",
+      "بتونه",
+      "خواد"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/نگاه-کمی-فنیتر-به-سیستمعامل.md",
+    "b": "linuxandlife/src/documents/chapters/linux_philosophy.html.md",
+    "score": 0.2097,
+    "shared_terms": [
+      "افزارهای",
+      "نرم",
+      "توزیع",
+      "افزار",
+      "افزارها",
+      "آزادی",
+      "شدند",
+      "کاربران",
+      "ایجاد",
+      "رایگان",
+      "تغییر",
+      "هرکس"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/نصب-لینوکس-روی-virtual-box.md",
+    "b": "linuxandlife/src/documents/chapters/which_arch_32bits_vs_64bit.html.md",
+    "score": 0.2094,
+    "shared_terms": [
+      "حافظه",
+      "نصب",
+      "گزینه",
+      "رم",
+      "دانلود",
+      "گیگابایت",
+      "انتخاب",
+      "اوبونتو",
+      "دارید",
+      "دیسک",
+      "سیستم",
+      "بروید"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/نصب-لینوکس.md",
+    "b": "linuxandlife/src/documents/chapters/what_is_distribution.html.md",
+    "score": 0.2093,
+    "shared_terms": [
+      "نصب",
+      "لینوکس",
+      "انتخاب",
+      "خواهید",
+      "نرم",
+      "روند",
+      "کنید",
+      "افزار",
+      "بوت",
+      "سیستم",
+      "را",
+      "شرکت"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/نگاه-کمی-فنیتر-به-سیستمعامل.md",
+    "b": "linuxandlife/src/documents/chapters/which_arch_32bits_vs_64bit.html.md",
+    "score": 0.2084,
+    "shared_terms": [
+      "حافظه",
+      "توزیع",
+      "رم",
+      "عامل",
+      "سیستم",
+      "کرنل",
+      "کامپیوتر",
+      "نصب",
+      "های",
+      "کنند",
+      "برنامه",
+      "بگویم"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/نگاه-کمی-فنیتر-به-سیستمعامل.md",
+    "b": "linuxandlife/src/documents/chapters/get_help.html.md",
+    "score": 0.2055,
+    "shared_terms": [
+      "افزارهای",
+      "ویندوز",
+      "توزیع",
+      "نرم",
+      "توانید",
+      "شما",
+      "را",
+      "ارائه",
+      "هزاران",
+      "پیام",
+      "بفهمید",
+      "باید"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/وقتی-از-آزادی-حرف-میزنیم-دقیقا-از-چی-حرف-میزنیم.md",
+    "b": "linuxandlife/src/documents/chapters/choosing_your_path.html.md",
+    "score": 0.2051,
+    "shared_terms": [
+      "آدم",
+      "فکر",
+      "بود",
+      "ما",
+      "نکرده",
+      "عامل",
+      "کردم",
+      "ولی",
+      "خیلی",
+      "برنامه",
+      "سال",
+      "مستقل"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/نگاه-کمی-فنیتر-به-سیستمعامل.md",
+    "b": "linuxandlife/src/documents/chapters/resume.html.md",
+    "score": 0.2048,
+    "shared_terms": [
+      "شرکت",
+      "آپدیت",
+      "مدیریت",
+      "خودتان",
+      "بخش",
+      "ارائه",
+      "اشاره",
+      "نویسی",
+      "نرم",
+      "را",
+      "کنار",
+      "باشید"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/جایی-که-لینوکس-ترکوند.md",
+    "b": "linuxandlife/src/documents/chapters/linux_as_a_job.html.md",
+    "score": 0.2044,
+    "shared_terms": [
+      "وب",
+      "توزیع",
+      "شرکت",
+      "لینوکس",
+      "بازار",
+      "آشنا",
+      "مشارکت",
+      "پول",
+      "هزینه",
+      "بهتر",
+      "عامل",
+      "سرورها"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/نقش-نت-اسکیپ-در-مهم-کردن-لینوکس.md",
+    "b": "linuxandlife/src/documents/chapters/which_programming_language.html.md",
+    "score": 0.202,
+    "shared_terms": [
+      "نت",
+      "رو",
+      "دیگه",
+      "بازار",
+      "کد",
+      "باشه",
+      "تونه",
+      "اون",
+      "کنه",
+      "توی",
+      "پول",
+      "ممکنه"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/نصب-لینوکس.md",
+    "b": "linuxandlife/src/documents/chapters/linux_is_not_windows.html.md",
+    "score": 0.2019,
+    "shared_terms": [
+      "ویندوز",
+      "نصب",
+      "نرم",
+      "لینوکس",
+      "افزار",
+      "خواهید",
+      "باشید",
+      "روند",
+      "بوت",
+      "انتخاب",
+      "شرکت",
+      "کنید"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part2/چگونه-به-یک-shellدسترسی-داشته-باشیم.md",
+    "b": "linuxandlife/src/documents/chapters/linux_is_not_windows.html.md",
+    "score": 0.2003,
+    "shared_terms": [
+      "گرافیکی",
+      "انواع",
+      "فایرفاکس",
+      "شان",
+      "نرم",
+      "دارند",
+      "لینوکس",
+      "وسیله",
+      "پنجره",
+      "اصولا",
+      "دارد",
+      "ندارد"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/وقتی-از-آزادی-حرف-میزنیم-دقیقا-از-چی-حرف-میزنیم.md",
+    "b": "linuxandlife/src/documents/chapters/how_to_learn_x.html.md",
+    "score": 0.1995,
+    "shared_terms": [
+      "رو",
+      "اون",
+      "کنه",
+      "تونم",
+      "اینه",
+      "باشه",
+      "کنن",
+      "روش",
+      "کرنل",
+      "تونن",
+      "داره",
+      "توش"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/نقش-نت-اسکیپ-در-مهم-کردن-لینوکس.md",
+    "b": "linuxandlife/src/documents/chapters/being_hacker.html.md",
+    "score": 0.1973,
+    "shared_terms": [
+      "هکر",
+      "مقاله",
+      "اریک",
+      "ریموند",
+      "کد",
+      "مایکروسافت",
+      "مردم",
+      "قادر",
+      "انتشار",
+      "من",
+      "افزار",
+      "منتشر"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/نگاه-کمی-فنیتر-به-سیستمعامل.md",
+    "b": "linuxandlife/src/documents/chapters/whygnulinux.html.md",
+    "score": 0.1968,
+    "shared_terms": [
+      "توزیع",
+      "عامل",
+      "ویژگی",
+      "ارائه",
+      "افزارهای",
+      "سیستم",
+      "لینوکس",
+      "کاربران",
+      "رایگان",
+      "نرم",
+      "های",
+      "طور"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part2/چگونه-به-یک-shellدسترسی-داشته-باشیم.md",
+    "b": "linuxandlife/src/documents/chapters/trying_linux_with_a_live_distro.html.md",
+    "score": 0.1963,
+    "shared_terms": [
+      "گرافیکی",
+      "محیط",
+      "سازگاری",
+      "سیستم",
+      "لینوکس",
+      "پایان",
+      "شد",
+      "کامپیوتر",
+      "را",
+      "دسکتاپ",
+      "شما",
+      "دارد"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part2/آپشنها-options.md",
+    "b": "linuxandlife/src/documents/chapters/common_shell_commands.html.md",
+    "score": 0.1958,
+    "shared_terms": [
+      "ls",
+      "تاریخ",
+      "خط",
+      "معنای",
+      "دایرکتوری",
+      "نقطه",
+      "فایل",
+      "less",
+      "نشان",
+      "دستور",
+      "دهد",
+      "فعلی"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/خودآزمون-فصل-اول.md",
+    "b": "linuxandlife/src/documents/chapters/linux_is_not_windows.html.md",
+    "score": 0.1956,
+    "shared_terms": [
+      "افزار",
+      "نرم",
+      "کپی",
+      "لینوکس",
+      "تجاری",
+      "آزاد",
+      "دقیقا",
+      "توزیع",
+      "جواب",
+      "بودن",
+      "شرکت",
+      "پول"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part2/چگونه-به-یک-shellدسترسی-داشته-باشیم.md",
+    "b": "linuxandlife/src/documents/chapters/what_is_distribution.html.md",
+    "score": 0.1956,
+    "shared_terms": [
+      "گرافیکی",
+      "اوبونتو",
+      "کامپایل",
+      "لینوکس",
+      "دارند",
+      "مثل",
+      "شما",
+      "محیط",
+      "مختلفی",
+      "سیستم",
+      "نرم",
+      "که"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/Fedora.md",
+    "b": "linuxandlife/src/documents/chapters/directory_structure.html.md",
+    "score": 0.1941,
+    "shared_terms": [
+      "بسیاری",
+      "ذخیره",
+      "شخصی",
+      "گرافیکی",
+      "بوت",
+      "هستند",
+      "سیستم",
+      "حال",
+      "بر",
+      "اند",
+      "کنند",
+      "نصب"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/وقتی-از-آزادی-حرف-میزنیم-دقیقا-از-چی-حرف-میزنیم.md",
+    "b": "linuxandlife/src/documents/chapters/where_do_we_use_linux.html.md",
+    "score": 0.1936,
+    "shared_terms": [
+      "پشتیبانی",
+      "برنامه",
+      "عامل",
+      "خاطر",
+      "استالمن",
+      "لینوکس",
+      "سیستم",
+      "نهاد",
+      "هدف",
+      "پروژه",
+      "افزارهای",
+      "توروالدز"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/خودآزمون-فصل-اول.md",
+    "b": "linuxandlife/src/documents/chapters/where_do_we_use_linux.html.md",
+    "score": 0.1935,
+    "shared_terms": [
+      "توزیع",
+      "لینوکس",
+      "وب",
+      "پشتیبانی",
+      "مانده",
+      "سیستم",
+      "دقیقا",
+      "افزارها",
+      "fedora",
+      "نسخه",
+      "به",
+      "های"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/نقش-نت-اسکیپ-در-مهم-کردن-لینوکس.md",
+    "b": "linuxandlife/src/documents/chapters/linux_philosophy.html.md",
+    "score": 0.1934,
+    "shared_terms": [
+      "آزاد",
+      "نرم",
+      "افزار",
+      "توزیع",
+      "سرمایه",
+      "free",
+      "مجدد",
+      "تک",
+      "قیمت",
+      "برنامه",
+      "آزادی",
+      "رایگان"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/نصب-لینوکس.md",
+    "b": "linuxandlife/src/documents/chapters/whygnulinux.html.md",
+    "score": 0.1926,
+    "shared_terms": [
+      "لینوکس",
+      "مسئله",
+      "انتخاب",
+      "ویندوز",
+      "سیستم",
+      "سازی",
+      "دارد",
+      "پشتیبانی",
+      "رایگان",
+      "باشید",
+      "است",
+      "های"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/داستان-شکلگیر-ی-لینوکس.md",
+    "b": "linuxandlife/src/documents/chapters/how_to_learn_x.html.md",
+    "score": 0.1911,
+    "shared_terms": [
+      "اون",
+      "رو",
+      "لازمه",
+      "کنه",
+      "کنن",
+      "من",
+      "دیگه",
+      "کنم",
+      "بشن",
+      "کشف",
+      "باشه",
+      "روش"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/وقتی-از-آزادی-حرف-میزنیم-دقیقا-از-چی-حرف-میزنیم.md",
+    "b": "linuxandlife/src/documents/chapters/what_is_distribution.html.md",
+    "score": 0.1905,
+    "shared_terms": [
+      "گنو",
+      "آزادی",
+      "نرم",
+      "افزار",
+      "برنامه",
+      "بسته",
+      "لینوکس",
+      "عامل",
+      "خیلی",
+      "سیستم",
+      "فلسفه",
+      "شرکت"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/داستان-شکلگیر-ی-لینوکس.md",
+    "b": "linuxandlife/src/documents/chapters/where_do_we_use_linux.html.md",
+    "score": 0.1903,
+    "shared_terms": [
+      "عامل",
+      "برنامه",
+      "سیستم",
+      "ساخت",
+      "ملحق",
+      "یونیکس",
+      "جایگزین",
+      "استالمن",
+      "معنوی",
+      "پروژه",
+      "افزارها",
+      "عنوان"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part2/کامند-cp.md",
+    "b": "linuxandlife/src/documents/chapters/directory_structure.html.md",
+    "score": 0.1894,
+    "shared_terms": [
+      "دایرکتوری",
+      "home",
+      "کپی",
+      "فایل",
+      "فایلی",
+      "cp",
+      "شود",
+      "چیزهایی",
+      "را",
+      "می",
+      "کردن",
+      "در"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/نصب-لینوکس.md",
+    "b": "linuxandlife/src/documents/chapters/where_do_we_use_linux.html.md",
+    "score": 0.1887,
+    "shared_terms": [
+      "درون",
+      "آموزش",
+      "ویندوز",
+      "لینوکس",
+      "نصب",
+      "سیستم",
+      "رود",
+      "برنامه",
+      "روی",
+      "حال",
+      "های",
+      "باشید"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/Fedora.md",
+    "b": "linuxandlife/src/documents/chapters/get_help.html.md",
+    "score": 0.1882,
+    "shared_terms": [
+      "توزیع",
+      "linux",
+      "ویندوز",
+      "توانید",
+      "هستند",
+      "کسانی",
+      "کنید",
+      "نرم",
+      "خواهید",
+      "را",
+      "سرور",
+      "می"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/نصب-لینوکس.md",
+    "b": "linuxandlife/src/documents/chapters/trying_linux_with_a_live_distro.html.md",
+    "score": 0.1869,
+    "shared_terms": [
+      "بوت",
+      "نصب",
+      "لینوکس",
+      "سیستم",
+      "کنید",
+      "ویندوز",
+      "روشن",
+      "روی",
+      "را",
+      "حال",
+      "باشید",
+      "آماده"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/وقتی-از-آزادی-حرف-میزنیم-دقیقا-از-چی-حرف-میزنیم.md",
+    "b": "linuxandlife/src/documents/chapters/is_internet_a_place_to_earn_money.html.md",
+    "score": 0.1867,
+    "shared_terms": [
+      "رو",
+      "کنن",
+      "دارن",
+      "پول",
+      "تونم",
+      "آدم",
+      "کنه",
+      "کم",
+      "دیگه",
+      "توی",
+      "اینه",
+      "شون"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/نقش-نت-اسکیپ-در-مهم-کردن-لینوکس.md",
+    "b": "linuxandlife/src/documents/chapters/gnulinuxhistory.html.md",
+    "score": 0.1865,
+    "shared_terms": [
+      "آزاد",
+      "نرم",
+      "افزار",
+      "کد",
+      "لینوس",
+      "مردم",
+      "بود",
+      "منتشر",
+      "استالمن",
+      "پروژه",
+      "استاندارد",
+      "او"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part2/شروع-کار-با-دسکتاپ.md",
+    "b": "linuxandlife/src/documents/chapters/trying_linux_with_a_live_distro.html.md",
+    "score": 0.1854,
+    "shared_terms": [
+      "سیستم",
+      "گفت",
+      "دسکتاپ",
+      "لینوکس",
+      "را",
+      "عنوان",
+      "های",
+      "استفاده",
+      "می",
+      "به",
+      "دسترسی",
+      "کند"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/وقتی-از-آزادی-حرف-میزنیم-دقیقا-از-چی-حرف-میزنیم.md",
+    "b": "linuxandlife/src/documents/chapters/trying_linux_with_a_live_distro.html.md",
+    "score": 0.1849,
+    "shared_terms": [
+      "بود",
+      "عامل",
+      "نسخه",
+      "سیستم",
+      "سال",
+      "شد",
+      "لینوکس",
+      "تمام",
+      "برنامه",
+      "کم",
+      "استفاده",
+      "افزارها"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/خودآزمون-فصل-اول.md",
+    "b": "linuxandlife/src/documents/chapters/linux_as_a_job.html.md",
+    "score": 0.1848,
+    "shared_terms": [
+      "توزیع",
+      "لینوکس",
+      "شرکت",
+      "رایگان",
+      "گنو",
+      "پول",
+      "آزاد",
+      "نرم",
+      "نویس",
+      "افزار",
+      "قیمت",
+      "بودن"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/داستان-شکلگیر-ی-لینوکس.md",
+    "b": "linuxandlife/src/documents/chapters/which_programming_language.html.md",
+    "score": 0.1843,
+    "shared_terms": [
+      "رو",
+      "دیگه",
+      "چیه",
+      "برنامه",
+      "اون",
+      "کنه",
+      "توی",
+      "ما",
+      "پروژه",
+      "نوشتن",
+      "آدم",
+      "کد"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part2/شروع-کار-با-دسکتاپ.md",
+    "b": "linuxandlife/src/documents/chapters/linux_is_not_windows.html.md",
+    "score": 0.1843,
+    "shared_terms": [
+      "کاربر",
+      "کنی",
+      "کاربری",
+      "آدم",
+      "آیکون",
+      "بحث",
+      "سیستم",
+      "چرا",
+      "لینوکس",
+      "را",
+      "کنند",
+      "دارد"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/داستان-شکلگیر-ی-لینوکس.md",
+    "b": "linuxandlife/src/documents/chapters/linux_philosophy.html.md",
+    "score": 0.1836,
+    "shared_terms": [
+      "نرم",
+      "افزار",
+      "استالمن",
+      "حقوق",
+      "معنوی",
+      "نامه",
+      "آزاد",
+      "برنامه",
+      "رایگان",
+      "اجازه",
+      "ریچارد",
+      "دیگران"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/نصب-لینوکس-روی-virtual-box.md",
+    "b": "linuxandlife/src/documents/chapters/trying_linux_with_a_live_distro.html.md",
+    "score": 0.1836,
+    "shared_terms": [
+      "دیسک",
+      "هارد",
+      "نصب",
+      "iso",
+      "disk",
+      "حافظه",
+      "روی",
+      "سیستم",
+      "جدید",
+      "را",
+      "دانلود",
+      "لینوکس"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/نقش-نت-اسکیپ-در-مهم-کردن-لینوکس.md",
+    "b": "linuxandlife/src/documents/chapters/concentrate.html.md",
+    "score": 0.1834,
+    "shared_terms": [
+      "کنن",
+      "دیگه",
+      "رو",
+      "باشه",
+      "کنه",
+      "اون",
+      "آدم",
+      "من",
+      "تونه",
+      "شه",
+      "سرمایه",
+      "ما"
+    ]
+  },
+  {
+    "a": "gnulinux_intro/src/part1/وقتی-از-آزادی-حرف-میزنیم-دقیقا-از-چی-حرف-میزنیم.md",
+    "b": "linuxandlife/src/documents/chapters/is_there_a_good_company.html.md",
+    "score": 0.1833,
+    "shared_terms": [
+      "رو",
+      "اون",
+      "شرکت",
+      "کنن",
+      "کنه",
+      "دارن",
+      "توش",
+      "باشه",
+      "داره",
+      "توی",
+      "خیلی",
+      "قدر"
+    ]
+  }
+]

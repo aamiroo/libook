@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>کتابخانه دیجیتال فارسی</title>
+  <link rel="stylesheet" href="../assets/app.css">
+</head>
+<body>
+  <header class="site-header">
+    <div>
+      <h1>کتابخانه دیجیتال فارسی</h1>
+      <p class="tagline">کتاب‌های آزاد و مفید، یکجا و قابل جستجو</p>
+    </div>
+    <a href="../reader/index.html?book=linux">خوانندهٔ کتاب</a>
+  </header>
+
+  <main class="container">
+    <label for="book-search">جستجو در فهرست کتاب‌ها</label>
+    <input id="book-search" class="search-box" type="search" placeholder="نام کتاب، موضوع یا توضیح…">
+    <div id="books" class="card-grid"></div>
+    <p id="empty" class="notice" hidden>کتابی با این عبارت پیدا نشد.</p>
+  </main>
+
+  <script src="books.js"></script>
+  <script>
+    const data = window.PERSIAN_BOOKS;
+    const box = document.getElementById('books');
+    const input = document.getElementById('book-search');
+    const empty = document.getElementById('empty');
+
+    function render(query = '') {
+      const q = query.trim().toLowerCase();
+      const books = data.books.filter(b =>
+        !q || [b.title, b.subtitle, b.description, ...(b.topics || [])]
+          .join(' ').toLowerCase().includes(q)
+      );
+      box.innerHTML = '';
+      empty.hidden = books.length > 0;
+      for (const b of books) {
+        const card = document.createElement('article');
+        card.className = 'card';
+        card.innerHTML = `
+          <h2>${b.title}</h2>
+          ${b.subtitle ? `<p><strong>${b.subtitle}</strong></p>` : ''}
+          <p>${b.description || ''}</p>
+          <div class="tags">${(b.topics || []).map(t => `<span class="tag">${t}</span>`).join('')}</div>
+          <a class="button" href="../reader/index.html?book=${encodeURIComponent(b.id)}">خواندن کتاب</a>`;
+        box.appendChild(card);
+      }
+    }
+
+    input.addEventListener('input', e => render(e.target.value));
+    render();
+  </script>
+</body>
+</html>

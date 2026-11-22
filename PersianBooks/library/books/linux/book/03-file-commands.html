@@ -1,0 +1,828 @@
+<!DOCTYPE HTML>
+<html lang="fa" class="light sidebar-visible" dir="rtl">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>دستورهای کار با فایلها - لینوکس و زندگی</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="نسخه‌ای یکپارچه و تدوین‌شده بر پایهٔ دو منبع فارسی دربارهٔ فلسفه، تاریخ، نصب، خط فرمان و اسکریپت‌نویسی گنو/لینوکس">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="favicon-83997058.svg">
+        <link rel="stylesheet" href="css/variables-8adf115d.css">
+        <link rel="stylesheet" href="css/general-e96d0476.css">
+        <link rel="stylesheet" href="css/chrome-d279d366.css">
+        <link rel="stylesheet" href="css/print-9e4910d8.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+        <link rel="stylesheet" href="theme/custom-30666d0e.css">
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "";
+            const default_light_theme = "light";
+            const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "searchindex-7cebe6e4.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="toc-e2b5faa2.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('light')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">لینوکس و زندگی</h1>
+
+                    <div class="right-buttons">
+                        <a href="print.html" title="Print this book" aria-label="Print this book">
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <h1 id="دستورهای-کار-با-فایلها"><a class="header" href="#دستورهای-کار-با-فایلها">دستورهای کار با فایلها</a></h1>
+<p>مرجع کامل فرمانهایی که برای کار با فایلها و دایرکتوریها به کار میروند.</p>
+<div class="note">
+<p>دربارهٔ چگونگی نوشتن متغیرهای محیطی و تنظیم آن‌ها، در فرصتی جداگانه بحث خواهیم کرد؛ چون نوشتنشان خودش کمی به برنامه‌نویسی و چند کامند دیگر نیاز دارد.</p>
+</div>
+
+<p>پیش از این، در بین مثال‌ها به چند کامند پایه‌ای اشاره شد، مثل <code>ls</code>. در این بخش سعی می‌کنیم چند کامند دیگر را هم معرفی کنیم. همهٔ این کامندها حکم جعبه‌ابزاری را دارند که باعث می‌شوند کارهایتان را سریع‌تر و راحت‌تر انجام بدهید.</p>
+<p>قبل از این‌که بحث را شروع کنیم، خوب است اشاره کنیم که در بخش «پیداکردن اطلاعات در مورد کامندها» به‌خوبی توضیح دادیم چگونه می‌توانیم کارکرد یک کامند را بفهمیم، و همچنین آپشن‌ها و آرگمان‌هایی که هر کامند می‌تواند بگیرد را چگونه استخراج کنیم؛ برای همین خوب است نیم‌نگاهی به آن بخش بیندازید.</p>
+<p>با کامند <code>mkdir</code> (مخفف make directory) می‌توان یک فولدر یا دایرکتوری ساخت. اول باید به این دستور یک آدرس بدهیم؛ دایرکتوری بالادست آن آدرس باید از قبل وجود داشته باشد. مثلاً می‌توانیم بنویسیم:</p>
+<pre><code class="language-bash">mkdir /home/sahar/Desktop/fun
+</code></pre>
+<div class="tip">
+<p>یعنی خونه‌دار می‌شیم؟ 😄</p>
+</div>
+
+<p>یعنی توقع دارد شما مسیر تا <code>Desktop</code> را از قبل داشته باشید، و خودش فقط همان قسمت آخر (<code>fun</code>) را می‌سازد. برای این‌که بفهمیم واقعاً ساخته شده یا نه، می‌توانیم از دایرکتوری جاری، دستور <code>ls</code> بگیریم:</p>
+<pre><code class="language-bash">ls -l
+</code></pre>
+<p>به‌محض لیست گرفتن، می‌بینید فولدری به اسم <code>fun</code> ساخته شده است.</p>
+<div class="tip">
+<p>اگه به‌جای <code>sahar</code> بنویسیم <code>ashpazkhoone</code> چی می‌شه؟</p>
+</div>
+
+<p>ارور می‌دهد؛ چون این دستور توقع دارد مسیر تا همان‌جایی که می‌خواهید دایرکتوری جدید را بسازید از قبل وجود داشته باشد. یعنی باید یک مسیر معتبر بدهید تا <code>mkdir</code> بتواند آخرین قسمتش را بسازد.</p>
+<h2 id="آپشن--p-در-mkdir"><a class="header" href="#آپشن--p-در-mkdir">آپشن -p در mkdir</a></h2>
+<p>اگر بخواهیم چند دایرکتوری تو در تو را با هم بسازیم — مثلاً توی <code>hal</code>، یک <code>ashpazkhune</code> بسازیم و توی <code>ashpazkhune</code> هم یک <code>hamoom</code> — از آپشن <code>-p</code> استفاده می‌کنیم:</p>
+<pre><code class="language-bash">mkdir -p /home/sahar/Desktop/hal/ashpazkhune/hamoom
+</code></pre>
+<p>حالا اگر از دایرکتوری <code>Desktop</code> لیست بگیریم (<code>ls</code>)، می‌بینیم که اول <code>hal</code> ساخته شده، داخل <code>hal</code> هم <code>ashpazkhune</code>، و داخل <code>ashpazkhune</code> هم <code>hamoom</code>. اگر از <code>hal</code> هم <code>ls</code> بگیریم:</p>
+<pre><code class="language-bash">ls hal
+</code></pre>
+<p><code>ashpazkhune</code> را نشان می‌دهد؛ و اگر از <code>ashpazkhune</code> هم <code>ls</code> بگیریم:</p>
+<pre><code class="language-bash">ls hal/ashpazkhune
+</code></pre>
+<p><code>hamoom</code> را نشان می‌دهد.</p>
+<div class="note">
+<p>اگر <code>tree</code> را هم تایپ کنید (بدون هیچ آرگمانی)، فایل‌های تو در تو را به‌صورت درختی نشان می‌دهد — این‌جوری کل ساختار را از نمای بالاتر می‌بینید.</p>
+</div>
+
+<h2 id="ساخت-چند-دایرکتوری-با-هم"><a class="header" href="#ساخت-چند-دایرکتوری-با-هم">ساخت چند دایرکتوری با هم</a></h2>
+<p>برای این‌که چند دایرکتوری را با هم، توی یک خط کامند بسازیم، کافی‌ست بین اسم‌ها فاصله (space) بگذاریم:</p>
+<pre><code class="language-bash">mkdir 1 2 3 4 5
+</code></pre>
+<p>در این صورت، پنج فولدر در دایرکتوری جاری‌تان (اینجا Desktop) ساخته می‌شود.</p>
+<div class="tip">
+<p>با چی می‌فهمیم توی کدوم دایرکتوری‌ایم؟</p>
+</div>
+
+<p>با تایپ <code>pwd</code> می‌فهمید در چه دایرکتوری‌ای هستید. این کامند، مثل بسیاری از کامندهای دیگر، تا وقتی به ارور و مشکلی نخورد، هیچ خروجی‌ای نشان نمی‌دهد — آرام کار خودش را می‌کند و دستوری که به آن داده‌اید را به‌خوبی اجرا می‌کند. در این مثال، کافی‌ست به دایرکتوری جاری‌تان (اینجا <code>Desktop</code>) بروید تا ببینید ۵ فولدر به اسم‌های ۱ تا ۵ ساخته شده‌اند؛ یا با <code>ls</code> از همان‌جا بگیرید تا مطمئن شوید کارش را انجام داده.</p>
+<p>با اضافه‌کردن آپشن <code>-v</code> (مخفف verbose، به معنی پرحرف)، می‌توانید خروجی را همان لحظه روی صفحه ببینید — یعنی به شما پیام می‌دهد که چه چیزی ساخته:</p>
+<pre><code class="language-bash">mkdir -v man na manam
+</code></pre>
+<p>همان‌طور که در تصویر می‌بینید، به شما اطلاع می‌دهد که سه فولدر به اسم‌های «man»، «na» و «manam» ساخته شده است.</p>
+<div class="figure-row">
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="images/p136-046.png" alt="دایرکتوری fun ساخته‌شده روی دسکتاپ"><span class="img-wrapper"><img src="images/p136-046.png" alt="دایرکتوری fun ساخته‌شده روی دسکتاپ"></span></label></p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="images/p137-047.png" alt="اجرای دستور mkdir و ls -l در ترمینال"><span class="img-wrapper"><img src="images/p137-047.png" alt="اجرای دستور mkdir و ls -l در ترمینال"></span></label></p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="images/p138-048.png" alt="ساخت زیردایرکتوری‌های تودرتو با mkdir"><span class="img-wrapper"><img src="images/p138-048.png" alt="ساخت زیردایرکتوری‌های تودرتو با mkdir"></span></label></p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="images/p140-049.png" alt="بررسی ساختار دایرکتوری‌ها با ls"><span class="img-wrapper"><img src="images/p140-049.png" alt="بررسی ساختار دایرکتوری‌ها با ls"></span></label></p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="images/p141-050.png" alt="نمایش ساختار درختی دایرکتوری‌ها با tree"><span class="img-wrapper"><img src="images/p141-050.png" alt="نمایش ساختار درختی دایرکتوری‌ها با tree"></span></label></p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="images/p142-051.png" alt="ساخت چند دایرکتوری هم‌زمان با mkdir"><span class="img-wrapper"><img src="images/p142-051.png" alt="ساخت چند دایرکتوری هم‌زمان با mkdir"></span></label></p>
+</div>
+
+<p>برای پاک‌کردن یک دایرکتوری خالی، از کامند <code>rmdir</code> استفاده می‌کنیم. مثلاً برای پاک‌کردن دایرکتوری‌ای به اسم <code>man</code>:</p>
+<pre><code class="language-bash">rmdir man
+</code></pre>
+<p>اگر دوباره همین دستور را بزنیم، ارور می‌دهد که همچین دایرکتوری‌ای وجود ندارد که بخواهیم پاکش کنیم. این کامند هم کامند ساکتی است؛ برای این‌که پیغامی نشان بدهد که «پاک کردم»، آپشن <code>-v</code> (که قبلاً هم گفته شد) را کنارش می‌آوریم:</p>
+<pre><code class="language-bash">rmdir -v man
+</code></pre>
+<p>اگر از دایرکتوری جاری <code>ls</code> بگیریم، می‌بینیم که دایرکتوری پاک شده است.</p>
+<div class="note">
+<p>فرق فایل با دایرکتوری این‌جاست: دایرکتوری چیزی نیست که مستقیماً روی هارد دیسک وجود داشته باشد و محتوایی (content) داشته باشد؛ دایرکتوری فقط یک ورودی در ساختار درختی فایل‌سیستم است. برای همین «پاک‌کردنش» یعنی حذف‌کردنش از همین ساختار درختی، نه پاک‌کردن یک محتوا.</p>
+</div>
+
+<p>اگر یک دایرکتوری پر باشد (یعنی داخلش چیزی وجود داشته باشد)، نمی‌توان آن را با <code>rmdir</code> پاک کرد. برای دیدن ساختار دایرکتوری‌ها می‌توانیم از کامند <code>tree</code> کمک بگیریم:</p>
+<pre><code class="language-bash">tree
+</code></pre>
+<p>فرض کنید در خروجی <code>tree</code> می‌بینیم که داخل دایرکتوری <code>1</code>، دایرکتوری <code>2</code> وجود دارد، داخل <code>2</code> هم دایرکتوری <code>3</code> هست، و داخل <code>3</code> هم دایرکتوری <code>4</code>. اگر بخواهیم <code>1</code> را پاک کنیم:</p>
+<pre><code class="language-bash">rmdir 1
+</code></pre>
+<p>ارور می‌دهد، چون دایرکتوری <code>1</code> پر است (چیزهای دیگری داخلش هست).</p>
+<div class="tip">
+<p>پس <code>rmdir</code> فقط دایرکتوری خالی را پاک می‌کند؛ زورش به دایرکتوری پر نمی‌رسد. برای پاک‌کردن دایرکتوری‌های پر، باید سراغ دستور دیگری برویم که در ادامه می‌بینیم.</p>
+</div>
+
+<div class="figure-row">
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="images/p145-052.png" alt="اجرای دستور rmdir برای پاک‌کردن دایرکتوری خالی"><span class="img-wrapper"><img src="images/p145-052.png" alt="اجرای دستور rmdir برای پاک‌کردن دایرکتوری خالی"></span></label></p>
+</div>
+
+<p>برای ساختن یک فایل خالی، چند راه مختلف وجود دارد.</p>
+<p>یکی از راه‌ها این است که «هیچی» را ریدایرکت کنیم به یک فایل، مثلاً <code>khali.txt</code>؛ این‌جوری یک فایل خالی به همین اسم ساخته می‌شود:</p>
+<pre><code class="language-bash">&gt; khali.txt
+</code></pre>
+<p>راه دیگر، استفاده از دستور <code>touch</code> است:</p>
+<pre><code class="language-bash">touch khali.txt
+</code></pre>
+<div class="tip">
+<p>کار اصلی <code>touch</code> این است که آخرین زمانی که یک فایل تغییر (modify) کرده را به‌روز می‌کند.</p>
+</div>
+
+<p>دستور <code>touch</code> به ازای هر فایلی که ذخیره می‌کنید، یک‌سری اطلاعات اضافه هم نگه می‌دارد؛ مثل زمان ایجاد فایل، آخرین زمان تغییرش، و صاحب فایل. به این اطلاعات، <strong>meta data</strong> می‌گویند.</p>
+<div class="tip">
+<p>اگه بگیم <code>touch</code> برای یه فایلی که وجود نداره اجرا بشه، چرا اون فایل ساخته می‌شه؟ نه که قرار بود فقط زمان تغییرش رو آپدیت کنه؟</p>
+</div>
+
+<p>پاسخش ساده است: <code>touch</code> در رودربایستی گیر می‌کند! وقتی می‌گوییم «meta dataهای فایل <code>dance</code> را اصلاح کن»، <code>touch</code> می‌گردد دنبال فایلی به اسم <code>dance</code>، پیدایش نمی‌کند — یعنی این فایل اصلاً وجود ندارد — پس به‌جای این‌که دست خالی برگردد، خودش آن را می‌سازد!</p>
+<div class="figure-row">
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="images/p149-053.png" alt="ساخت فایل خالی با touch و ریدایرکت"><span class="img-wrapper"><img src="images/p149-053.png" alt="ساخت فایل خالی با touch و ریدایرکت"></span></label></p>
+</div>
+
+<p>جدا از <code>rmdir</code>، کامند دیگری هم داریم به اسم <code>rm</code>. این کامند فایل پاک می‌کند، اما برخلاف <code>rmdir</code>، در برابر حذف یک دایرکتوری (به‌تنهایی) عاجز است. مثلاً برای پاک‌کردن یک فایل:</p>
+<pre><code class="language-bash">rm example.txt
+</code></pre>
+<p>این کامند نمی‌تواند «دایرکتوری» را پاک کند؛ منظور از پاک‌کردن یک دایرکتوری این است که هم تمام محتویات داخلش پاک شود، و هم خود دایرکتوری. فرض کنید در دایرکتوری جاری، یک فولدر ساخته‌ایم به اسم <code>Dance</code>؛ اگر بخواهیم با دستور <code>rm</code> این دایرکتوری را پاک کنیم:</p>
+<pre><code class="language-bash">rm Dance
+</code></pre>
+<p>ارور می‌دهد که <code>Dance</code> یک دایرکتوری است و نمی‌تواند آن را پاک کند. برای پاک‌کردن دایرکتوری <code>Dance</code> با استفاده از <code>rm</code>، باید از آپشن <code>-r</code> این دستور کمک بگیریم؛ این آپشن باعث می‌شود <code>rm</code> اول محتویات داخل <code>Dance</code> را پاک کند و بعد خود دایرکتوری را هم حذف کند:</p>
+<pre><code class="language-bash">rm -r Dance
+</code></pre>
+<div class="tip">
+<p>دستور <code>rm</code> هم مثل خیلی از کامندهای دیگر، ساکت است؛ برای این‌که پیغامی نشان بدهد، از <code>-v</code> هم کمکش می‌گیریم. برای همین می‌نویسیم <code>-rv</code>.</p>
+</div>
+
+<p>مثلاً اگر سه‌تا فایل بسازیم — یکی به اسم <code>dance</code>، یکی <code>with</code>، و یکی <code>linux</code> — و بخواهیم هرسه را با هم پاک کنیم و یک پیغام هم نشانمان بدهد، می‌نویسیم:</p>
+<pre><code class="language-bash">rm -v dance with linux
+</code></pre>
+<div class="note">
+<p>علامت <code>*</code> همهٔ فایل‌های داخل دایرکتوری جاری (دایرکتوری‌ای که در آن هستید) را انتخاب می‌کند؛ مثلاً <code>rm -v *</code> همهٔ فایل‌های دایرکتوری فعلی را پاک می‌کند. با این علامت خیلی مراقب باشید، چون این کار برگشت‌پذیر نیست!</p>
+</div>
+
+<div class="figure-row">
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="images/p150-054.png" alt="اجرای دستور rm برای پاک‌کردن فایل"><span class="img-wrapper"><img src="images/p150-054.png" alt="اجرای دستور rm برای پاک‌کردن فایل"></span></label></p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="images/p151-055.png" alt="اجرای دستور rm -r برای پاک‌کردن دایرکتوری"><span class="img-wrapper"><img src="images/p151-055.png" alt="اجرای دستور rm -r برای پاک‌کردن دایرکتوری"></span></label></p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="images/p152-056.png" alt="پاک‌کردن چند فایل هم‌زمان با rm -v"><span class="img-wrapper"><img src="images/p152-056.png" alt="پاک‌کردن چند فایل هم‌زمان با rm -v"></span></label></p>
+</div>
+
+<p>کامند <code>cp</code> دستوری است که برای کپی‌کردن فایل‌ها استفاده می‌شود؛ با آن می‌توان یک یا چند فایل را در یک فولدر کپی کرد. فرض کنید فایلی به اسم <code>dance</code> که روی دسکتاپ هست را می‌خواهیم در دایرکتوری home کپی کنیم:</p>
+<pre><code class="language-bash">cp /home/sahar/Desktop/dance /home/sahar
+</code></pre>
+<p>یعنی بعد از <code>cp</code>، اول آدرس جایی که فایل در آن است را می‌دهیم، بعد یک space، و بعد جایی که می‌خواهیم فایل در آنجا کپی شود.</p>
+<p>حالا فرض کنید در دایرکتوری home هستیم و می‌خواهیم از روی دسکتاپ، فایلی به اسم <code>with</code> را همین‌جا (در دایرکتوری جاری) کپی کنیم. برای این کار، اول آدرس <code>with</code> را می‌دهیم، بعد یک فاصله، و به‌جای این‌که آدرس کامل دایرکتوری جاری (<code>home</code>) را بدهیم، یک نقطه (<code>.</code>) می‌گذاریم:</p>
+<pre><code class="language-bash">cp /home/sahar/Desktop/with .
+</code></pre>
+<p>یعنی برای دستور <code>cp</code>، نیازی نیست آدرس کامل دایرکتوری جاری را بدهید؛ کافی است یک نقطه به‌جایش بگذارید.</p>
+<h2 id="مشکل-cp-با-دایرکتوریها"><a class="header" href="#مشکل-cp-با-دایرکتوریها">مشکل cp با دایرکتوری‌ها</a></h2>
+<p><code>cp</code> به‌طور معمول فایل را کپی می‌کند، اما دایرکتوری را نه. اگر بخواهید مستقیم یک دایرکتوری را کپی کنید، ارور می‌دهد؛ چون کپی‌کردن برای یک فایل معنا دارد — یک فایل داریم که محتوایی داخلش هست و می‌توانیم آن محتوا را جابه‌جا کنیم؛ اما دایرکتوری خودش محتوایی مستقل ندارد، صرفاً در ساختار درختی فایل‌سیستم یک اسم است.</p>
+<p>با این حال، وقتی به‌طور عادی حرف از «کپی‌کردن یک دایرکتوری» می‌زنیم، یعنی توقع داریم یک دایرکتوری جدید با همین اسم ساخته شود و تمام محتویات دایرکتوری اصلی هم داخلش کپی شود. برای این کار، آپشن <code>-r</code> (recursive) را کنار <code>cp</code> می‌آوریم:</p>
+<pre><code class="language-bash">cp -r Desktop /home/sahar/backup
+</code></pre>
+<p>اگر آپشن <code>-v</code> را هم اضافه کنیم (<code>cp -rv</code>)، پیغامی نشان داده می‌شود که چه چیزهایی در کجا کپی شده‌اند.</p>
+<div class="warning">
+<p>اگر فایلی که دارید جابه‌جا می‌کنید از قبل در مقصد وجود داشته باشد، آن فایل overwrite می‌شود؛ یعنی پاک می‌شود و فایل جدید جایگزینش می‌شود. برای این‌که این اتفاق نیفتد، از آپشن <code>-b</code> استفاده کنید؛ با این آپشن، حتی اگر فایلی با همین اسم از قبل در مقصد باشد، اسم نسخهٔ قبلی عوض می‌شود و فایل جدید هم کنارش کپی می‌شود — این‌جوری هر دو نسخه را خواهید داشت.</p>
+</div>
+
+<div class="figure-row">
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="images/p153-057.png" alt="اجرای دستور cp برای کپی‌کردن فایل"><span class="img-wrapper"><img src="images/p153-057.png" alt="اجرای دستور cp برای کپی‌کردن فایل"></span></label></p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="images/p154-058.png" alt="کپی‌کردن فایل با تغییر اسم مقصد"><span class="img-wrapper"><img src="images/p154-058.png" alt="کپی‌کردن فایل با تغییر اسم مقصد"></span></label></p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="images/p155-059.png" alt="کپی‌کردن یک دایرکتوری با آپشن -r"><span class="img-wrapper"><img src="images/p155-059.png" alt="کپی‌کردن یک دایرکتوری با آپشن -r"></span></label></p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="images/p156-060.png" alt="کپی‌چندین فایل هم‌زمان با cp"><span class="img-wrapper"><img src="images/p156-060.png" alt="کپی‌چندین فایل هم‌زمان با cp"></span></label></p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="images/p157-061.png" alt="بررسی نتیجهٔ کپی با ls"><span class="img-wrapper"><img src="images/p157-061.png" alt="بررسی نتیجهٔ کپی با ls"></span></label></p>
+</div>
+
+<p>کامند <code>mv</code> (مخفف move) برای دو کار استفاده می‌شود: <strong>جابه‌جایی</strong> فایل یا دایرکتوری از یک مکان به مکان دیگر، و <strong>تغییر اسم</strong> یک فایل یا دایرکتوری. در واقع در لینوکس، «تغییر اسم» چیزی نیست جز جابه‌جایی یک فایل از اسم قدیمی‌اش به اسم جدید، در همان دایرکتوری؛ برای همین هر دو کار با یک کامند انجام می‌شود.</p>
+<h2 id="تغییر-اسم-یک-فایل"><a class="header" href="#تغییر-اسم-یک-فایل">تغییر اسم یک فایل</a></h2>
+<pre><code class="language-bash">mv old.txt new.txt
+</code></pre>
+<p>با این دستور، فایل <code>old.txt</code> به <code>new.txt</code> تغییر نام پیدا می‌کند (البته اگر هر دو در یک دایرکتوری باشند).</p>
+<h2 id="جابهجایی-یک-فایل-به-دایرکتوری-دیگر"><a class="header" href="#جابهجایی-یک-فایل-به-دایرکتوری-دیگر">جابه‌جایی یک فایل به دایرکتوری دیگر</a></h2>
+<pre><code class="language-bash">mv note.txt /home/sahar/Desktop
+</code></pre>
+<p>با این دستور، فایل <code>note.txt</code> از دایرکتوری جاری به دایرکتوری <code>Desktop</code> منتقل می‌شود؛ اسمش هم تغییر نمی‌کند.</p>
+<h2 id="جابهجایی-همراه-با-تغییر-اسم"><a class="header" href="#جابهجایی-همراه-با-تغییر-اسم">جابه‌جایی همراه با تغییر اسم</a></h2>
+<pre><code class="language-bash">mv note.txt /home/sahar/Desktop/new-note.txt
+</code></pre>
+<p>اینجا هم فایل جابه‌جا می‌شود و هم اسمش عوض می‌شود.</p>
+<div class="tip">
+<p>دستور <code>mv</code> هم مثل <code>rm</code> و <code>cp</code>، آپشن <code>-v</code> (verbose) دارد تا بعد از انجام کار، یک پیغام تأیید نشان بدهد؛ و آپشن <code>-i</code> هم دارد که اگر مقصد از قبل فایلی با همان اسم داشته باشد، قبل از overwrite کردن از شما تأیید می‌گیرد.</p>
+</div>
+
+<pre><code class="language-bash">mv -iv note.txt /home/sahar/Desktop
+</code></pre>
+<div class="note">
+<p>برخلاف <code>cp</code>، برای جابه‌جایی دایرکتوری‌ها با <code>mv</code> نیازی به آپشن <code>-r</code> نیست؛ <code>mv</code> همیشه کل دایرکتوری (با هر چیزی که داخلش هست) را یک‌جا جابه‌جا می‌کند.</p>
+</div>
+
+<p>همانطور که <a href="./03-shell-and-terminal.html">گفتیم</a>، خط فرمان لینوکس به شما اجازه می‌دهد دستوراتی را از صفحه کلید اجرا کنید و به فایل‌ها دسترسی داشته باشید. تعداد دستورات لینوکس بسیار زیاد است و هر دستور هم تنظیمات بسیار متنوعی دارد اما آن چیزهایی که معمولا استفاده می‌شوند را می‌شود در یکی دو درس گنجاند. فراموش نکنید که همانطور که در درس قبل خوانده‌اید، استفاده از خط فرمان چیزی است شبیه به بالا زدن کاپوت ماشین که هم به ما قدرت بیشتری در درک ساز و کار خودرو می‌دهد و هم ممکن است باعث خراب کردن موتور شود. اما شجاع باشید و به خودتان یادآوری کنید که انسان با تلاش و احیانا اشتباه کردن چیز یاد می گیرد و دنیای لینوکس دنیایی بسیار مهربان است و پر از آدم‌هایی که دوست دارند اشتباهات شما را با خوشحالی اصلاح کنند. این دنیا و اشتباه کردن در آن می‌تواند دریچه‌ای باشد برای درک اینکه بدون اشتباه کردن نمی‌شود چیزی را یاد گرفت پس همیشه یادتان نگه‌دارید که اگر کسی در مورد شما اشتباهی انجام داد،‌ یعنی دارد تلاش می‌کند در مورد شما چیزی یاد بگیرد.</p>
+<p>حالا بگذارید نگاهی به معمول‌ترین دستورات خط فرمان بیندازیم.</p>
+<h2 id="ls-برای-دیدن-فهرست-دایرکتوریها-و-فایلها"><a class="header" href="#ls-برای-دیدن-فهرست-دایرکتوریها-و-فایلها">ls برای دیدن فهرست دایرکتوری‌ها و فایل‌ها</a></h2>
+<p>در هر جایی که باشید، با زدن دستور ls می توانید ببینید چه فایل‌ها و دایرکتوری‌هایی در آنجا وجود دارد. برای مثال:</p>
+<pre><code class="language-bash">
+jadi@wonderland:~$ ls
+1.txt  digits  donot.read.me  empty  mystery  project
+</code></pre>
+
+<p>همانطور که می‌بینید خواندن این خروجی کمی سخت است و اطلاعات چندانی هم منتقل نمی‌کند. پس بهتر است از سوییچ‌ها استفاده کنیم. سوییچ‌های دستورات لینوکس معمولا بعد از - یا – نوشته می‌شوند. مثلا برای دیدن خروجی طولانی‌ (long) باید از سوییچ l استفاده کنم:</p>
+<pre><code class="language-bash">
+jadi@wonderland:~$ ls -l
+total 20
+-rw-rw-r-- 1 jadi jadi   64 Jul  6 15:50 1.txt
+-rw-rw-r-- 1 jadi jadi   21 Jul  6 15:50 digits
+-rw-rw-r-- 1 jadi jadi   17 Jul  6 15:50 donot.read.me
+-rw-rw-r-- 1 jadi jadi    0 Jul  6 15:50 empty
+drwxrwxr-x 2 jadi jadi 4096 Jul  6 15:51 mystery
+drwxrwxr-x 2 jadi jadi 4096 Jul  6 15:51 project
+</code></pre>
+
+<p>حالا اطلاعات بیشتری در مورد هر فایل و دایرکتوری پیدا می‌کنیم. مثلا حجم هر فایل، تاریخ ساخته شدن آن و مالک و دسترسی‌ها (در این مورد بعدا بیشتر توضیح خواهیم داد). همچنین حرف d در اول خط نمایشگر این است که این خط مربوط به یک دایرکتوری است. ترکیب سوییچی بسیار مرسوم در گرفتن دایرکتوری ltrh است؛ l برای نمایش طولانی، h برای نمایش آدم‌وار (اول کلمه human که باعث می‌شود مثلا به جای حجم 4096 با عبارت آدم‌وار 4k روبرو شویم) و tr برای تنظیم بر اساس «معکوس زمان» یا همان time reversed که جدیدترین فایل‌ها را پایین نمایش می‌دهد. چرا این دستور مهم است؟ چون می‌تواند به شکلی آدم‌وار به شما بگوید که آخرین فایل‌هایی که در یک دایرکتوری تغییر کرده‌اند چه بوده‌اند. مثلا در بسیاری از مواقع برای کشف اینکه آیا لاگی تغییر کرده یا نه از چنین دستوری استفاده می‌کنیم:</p>
+<pre><code class="language-bash">
+jadi@wonderland:~$ ls -ltrh /var/log
+total 1.5M
+drwxr-xr-x 2 root      root 4.0K Apr 12 09:03 dist-upgrade
+-rw-rw---- 1 root      utmp    0 Apr 17 01:32 btmp
+-rw-r----- 1 root      adm    59 Apr 17 01:32 dmesg.1.gz
+-rw-r--r-- 1 root      root  61K Apr 17 01:33 bootstrap.log
+drwxr-xr-x 2 root      root 4.0K Jul  5 09:16 fsck
+drwxr-xr-x 2 root      root 4.0K Jul  5 09:17 apt
+drwxr-xr-x 3 root      root 4.0K Jul  5 09:32 installer
+drwxr-xr-x 2 landscape root 4.0K Jul  5 09:32 landscape
+-rw-r----- 1 root      adm   86K Jul  5 09:32 dmesg.0
+-rw-r--r-- 1 root      root  32K Jul  5 09:53 faillog
+-rw-r--r-- 1 root      root  20K Jul  5 10:01 alternatives.log
+drwxr-xr-x 2 root      root 4.0K Jul  5 11:10 upstart
+-rw-r--r-- 1 root      root 236K Jul  5 11:10 udev
+-rw-r----- 1 root      adm   86K Jul  5 11:10 dmesg
+-rw-r--r-- 1 root      root  179 Jul  5 11:10 boot.log
+-rw-r--r-- 1 root      root  12K Jul  5 17:17 aptitude
+drwxr-xr-x 2 root      root 4.0K Jul  6 06:42 unattended-upgrades
+-rw-r----- 1 syslog    adm  256K Jul  6 06:42 kern.log
+-rw-r--r-- 1 root      root 375K Jul  6 06:43 dpkg.log
+-rw-rw-r-- 1 root      utmp  14K Jul  6 15:47 wtmp
+-rw-rw-r-- 1 root      utmp 286K Jul  6 15:47 lastlog
+-rw-r----- 1 syslog    adm   16K Jul  6 15:49 auth.log
+-rw-r----- 1 syslog    adm  271K Jul  6 15:56 syslog
+</code></pre>
+
+<p class="bg-info">
+<strong>توجه.</strong> سوییچ‌ها را در طول زمان حفظ خواهید شد! نگران نباشید.
+</p>
+
+## pwd برای دیدن مسیر جاری
+<p>دستوری بسیار ساده که به شما می‌گوید در کجای جهان ایستاده‌اید:</p>
+<pre><code class="language-bash">
+jadi@wonderland:/tmp$ pwd
+/tmp
+</code></pre>
+
+<p>اکثر توزیع‌ها از جمله اوبونتویی که در این درس استفاده شده، در خط فرمان مسیری که در آن هستید را به شما نشان می‌دهند اما دستور pwd هم راه حل خوبی است برای اینکه به شما بگوید در حال حاضر در کدام دایرکتوری هستید. در لینوکس شما با دستوراتی مانند cd که چند لحظه دیگر آن را خواهیم دید می‌توانید در دایرکتوری ها حرکت کنید و pwd مانند یک جی.پی.اس. عالی در هر لحظه می‌تواند جای شما را به شما گزارش دهد. همانطور که <a href="./03-filesystem-and-paths.html">قبلا هم گفته بودم</a> تمام فایل‌های لینوکس در یک ساختار درختی از دایرکتوری‌ها چیده شده‌اند و شما در هر لحظه در یکی از این شاخه‌ها ایستاده‌اید. یادتان هست که شاخه‌ها از / که به آن روت می گفتیم شروع می شوند و تا هر کجایی که شما دایرکتوری‌های تو در تو بسازید ادامه پیدا می‌کنند.</p>
+<h2 id="cd-برای-حرکت-در-دایرکتوری-ها"><a class="header" href="#cd-برای-حرکت-در-دایرکتوری-ها">cd برای حرکت در دایرکتوری ها</a></h2>
+<p>در بخش <a href="./03-filesystem-and-paths.html">ساختار فایل‌های لینوکس</a> یادگرفتیم که در لینوکس همه فایل‌ها در یک ساختار درختی از دایرکتوری‌ها قرار دارند که از دایرکتوری ریشه که آن را با / نشان می‌دهیم شروع شده و به سمت پایین ادامه می‌یابد. برای حرکت در این دایرکتوری‌ها از دستور cd که مخفف change directory است استفاده می‌کنیم. در جلوی این دستور باید مسیر جایی که می‌خواهیم به آنجا برویم را مشخص کنیم:</p>
+<pre><code class="language-bash">
+jadi@wonderland:~$ cd /
+jadi@wonderland:/$ 
+</code></pre>
+
+<p>همانطور که می‌بینید کاربر در ابتدا در خانه خود بوده (که همیشه آن را با ~ نمایش می‌دهیم) و با زدن / در جلوی دستور سی دی، به دایرکتوری ریشه رفته است. در مرحله بعد این امکان را داریم که وارد یکی دیگر از دایرکتوری‌ها شویم:</p>
+<pre><code class="language-bash">
+jadi@wonderland:/$ cd log
+-bash: cd: log: No such file or directory
+jadi@wonderland:/$ cd var
+jadi@wonderland:/var$ cd log
+jadi@wonderland:/var/log$ ls
+alternatives.log  aptitude  boot.log       btmp          dmesg    dmesg.1.gz  faillog  installer  landscape  syslog  unattended-upgrades  wtmp
+apt               auth.log  bootstrap.log  dist-upgrade  dmesg.0  dpkg.log    fsck     kern.log   lastlog    udev    upstart
+jadi@wonderland:/var/log$ cd apt
+jadi@wonderland:/var/log/apt$ ls
+history.log  term.log
+jadi@wonderland:/var/log/apt$ 
+</code></pre>
+
+<p>همانطور که می بینید اول تلاش کردیم به دایرکتوری log وارد شویم و سیستم پاسخ داده که <em>چنین فایل یا دایرکتوری‌ای موجود نیست</em>. سپس ابتدا به دایرکتوری var رفته‌ایم و بعد با گرفتن ls، وارد دایرکتوری apt شده‌ایم و از آنجا ls گرفته‌ایم. این امکان از ابتدا موجود بود که با دستور <code>cd log/var/apt</code> وارد همان دایرکتوری شویم.</p>
+<p class="bg-info"><strong>تفاوت مسیرهای محلی و مسیرهای کامل.</strong>
+در صورتی که در ابتدای هر مسیری / بگذاریم، داریم به دستور مورد نظر می‌گوییم که مسیر فایل را از دایرکتوری ریشه مشخص کرده‌ایم. مثلا در هرجایی از سیستم که باشیم می‌توانیم با موفقیت دستور <code>cd /var/log/apt</code> را اجرا کنیم. اما اگر ابتدای مسیردهی خود را با / آغاز نکنیم، مشغول دادن مسیرهای محلی هستیم یعنی با دستور <code>cd var/log/apt</code> به سیستم فرمان داده‌ایم که *در همین جایی که هستم دنبال دایرکتوری var بگرد و داخل آن به دایرکتوری log برو و در نهایت به apt وارد بشو*. این دستور در یک سیستم لینوکس معمول که دایرکتوری های اضافی در آن ایجاد نکرده باشیم، فقط از مسیر ریشه کار خواهد کرد چون فقط اگر در ریشه ایستاده باشیم، زیر پایمان یک دایرکتوری var وجود دارد.
+</p>
+
+<p>درک شاخه‌بندی و جایی که ایستاده‌اید و مسیرهای محلی و مطلق در ابتدا کمی پیچیده است ولی در زندگی روزمره به سرعت آن را یاد خواهید گرفت. این نکته را هم در یاد داشته باشید که هر دایرکتوری حاوی دو <em>فایل مجازی</em> خاص هم هست: نقطه و دو نقطه. فایل نقطه به معنای <em>همین دایرکتوری</em> بوده و فایل <em>دو نقطه</em> به معنی یک دایرکتوری بالاتر است. منطقی است که زدن سی دی دو نقطه، باعث یک پله بالارفتن در درخت دایرکتوری‌ها شود:</p>
+<pre><code class="language-bash">
+jadi@wonderland:/var/log/apt$ cd ..
+jadi@wonderland:/var/log$ 
+</code></pre>
+
+<p>و <strong>آخرین نکته</strong>‌! در لینوکس هرچقدر هم که نوشیده باشید، رسیدن به خانه ساده است. زدن یک cd خالی، شما را از هر کجا به خانه‌تان خواهد رساند:</p>
+<pre><code class="language-bash">
+jadi@wonderland:/var/log$ cd
+jadi@wonderland:~$ pwd
+/home/jadi
+</code></pre>
+
+<p>و این دستور معادل <code>~ cd</code> است چون ~ برای هر کاربر به معنی <em>دایرکتوری خانه من</em> است.</p>
+<h2 id="cp-برای-کپی-کردن-فایلها"><a class="header" href="#cp-برای-کپی-کردن-فایلها">cp برای کپی کردن فایل‌ها</a></h2>
+<p>با دستور cp که مخفف کپی است، می‌توانید کپی جدیدی از فایل‌های موجود در سیستم تهیه کنید. دستور کلی به این شکل است:</p>
+<pre><code class="language-bash">
+cp file1 file2
+</code></pre>
+
+<p>که باعث کپی شدن فایل اول به اسم فایل دوم می‌شود (در نهایت دو نسخه از فایل خواهید داشت). دقت کنید که مانند تمام دستورات دیگر، فایل‌ها می‌توانند با نام مسیر همراه شوند:</p>
+<pre><code class="language-bash">
+jadi@wonderland:~$ ls
+1.txt  digits  donot.read.me  empty  mystery  project
+jadi@wonderland:~$ cp 1.txt 2.txt
+jadi@wonderland:~$ ls
+1.txt  2.txt  digits  donot.read.me  empty  mystery  project
+jadi@wonderland:~$ 
+</code></pre>
+
+<p>می‌بینید که یک کپی از فایل ۱ گرفته‌ایم. همینکار را می‌شود با دادن مسیر نیز انجام داد:</p>
+<pre><code class="language-bash">
+jadi@wonderland:~$ ls
+1.txt  2.txt  digits  donot.read.me  empty  mystery  project
+jadi@wonderland:~$ ls mystery/
+jadi@wonderland:~$ cp 1.txt mystery/
+jadi@wonderland:~$ ls mystery/
+1.txt
+</code></pre>
+
+<p>توجه کنید که چطور با زدن مسیر مورد نظر در جلوی دستور لیست، لیست فایل‌های درون آن دایرکتوری را بررسی کرده‌ایم.</p>
+<h2 id="rm-برای-حذف-فایلها"><a class="header" href="#rm-برای-حذف-فایلها">rm برای حذف فایل‌ها</a></h2>
+<p>دستور rm که خلاصه remove است، فایل‌ها را حذف می‌کند، ساده و سر راست و خطرناک!</p>
+<pre><code class="language-bash">
+jadi@wonderland:~$ ls
+1.txt  2.txt  digits  donot.read.me  empty  mystery  project
+jadi@wonderland:~$ rm 2.txt 
+jadi@wonderland:~$ ls
+1.txt  digits  donot.read.me  empty  mystery  project
+</code></pre>
+
+<p>مشخص است که زدن دستوری مانند <code>* rm</code> کل فایل‌های دایرکتوری موجود را حذف کرد. سوییچ مرسوم این دستور r- است که باعث می‌شود فایل‌ها به شکل recursive یا بازگشتی حذف شوند که در دنیای کامپیوتر به معنای <em>این جا و همه دایرکتوری‌های توی اینجا</em> است. در بررسی این دستور کمی احتیاط کنید ولی نگران هم نباشید و در زندگی هم فراموش نکنید که چیزهایی هست که بهتر است حذف شوند. یک rm ساده روی فایل‌هایی که آن‌ها را نمی‌خواهید می‌تواند فرصت‌های جدیدی برایتان فراهم کند.</p>
+<h2 id="mv-برای-تغییر-نام-یا-مسیر-فایلها"><a class="header" href="#mv-برای-تغییر-نام-یا-مسیر-فایلها">mv برای تغییر نام یا مسیر فایل‌ها</a></h2>
+<p>این دستور که خلاصه move است، می‌تواند تقریبا مانند کپی، فایلی را از یک نام یا مسیر به نام یا مسیر دیگر <em>انتقال</em> دهد. این دستور بر خلاف دستور کپی، فایل‌ اول را حذف و فایل دوم را ایجاد می‌کند.</p>
+<pre><code class="language-bash">
+jadi@wonderland:~$ ls
+1.txt  digits  donot.read.me  empty  mystery  project
+jadi@wonderland:~$ mv 1.txt 2.txt
+jadi@wonderland:~$ ls
+2.txt  digits  donot.read.me  empty  mystery  project
+</code></pre>
+
+<h2 id="touch-برای-ایجاد-یا-آپدیت-تاریخ-یک-فایل"><a class="header" href="#touch-برای-ایجاد-یا-آپدیت-تاریخ-یک-فایل">touch برای ایجاد یا آپدیت تاریخ یک فایل</a></h2>
+<p>این دستور در ساده‌ترین حالت یک نام فایل در جلوی خودش می‌گیرد و</p>
+<ul>
+<li>اگر فایلی به این اسم موجود نباشد، یک فایل خالی به آن نام می سازد</li>
+<li>اگر فایل از قبل موجود باشد، تاریخ آپدیت آن را به تاریخ حال آپدیت می‌کند</li>
+</ul>
+<p>با اینکه این دستور در این لحظه چندان مفید به نظر نمی رسد، از تعداد دفعاتی که در آینده آن را استفاده می‌کنید تعجب خواهید کرد.</p>
+<pre><code class="language-bash">
+jadi@wonderland:~$ ls -ltrh
+total 20K
+-rw-rw-r-- 1 jadi jadi   64 Jul  6 15:50 2.txt
+-rw-rw-r-- 1 jadi jadi    0 Jul  6 15:50 empty
+-rw-rw-r-- 1 jadi jadi   17 Jul  6 15:50 donot.read.me
+-rw-rw-r-- 1 jadi jadi   21 Jul  6 15:50 digits
+drwxrwxr-x 2 jadi jadi 4.0K Jul  6 15:51 project
+drwxrwxr-x 2 jadi jadi 4.0K Jul  6 16:44 mystery
+jadi@wonderland:~$ touch newfile
+jadi@wonderland:~$ ls
+2.txt  digits  donot.read.me  empty  mystery  newfile  project
+jadi@wonderland:~$ touch 2.txt 
+jadi@wonderland:~$ ls -ltrh
+total 20K
+-rw-rw-r-- 1 jadi jadi    0 Jul  6 15:50 empty
+-rw-rw-r-- 1 jadi jadi   17 Jul  6 15:50 donot.read.me
+-rw-rw-r-- 1 jadi jadi   21 Jul  6 15:50 digits
+drwxrwxr-x 2 jadi jadi 4.0K Jul  6 15:51 project
+drwxrwxr-x 2 jadi jadi 4.0K Jul  6 16:44 mystery
+-rw-rw-r-- 1 jadi jadi    0 Jul  6 16:52 newfile
+-rw-rw-r-- 1 jadi jadi   64 Jul  6 16:52 2.txt
+jadi@wonderland:~$ 
+</code></pre>
+
+<h2 id="mkdir"><a class="header" href="#mkdir">mkdir</a></h2>
+<p>با این دستور می‌توانید یک دایرکتوری بسازید:</p>
+<pre><code class="language-bash">
+jadi@wonderland:~$ ls
+1.txt  digits  donot.read.me  empty  mystery  project
+jadi@wonderland:~$ mkdir newdir
+jadi@wonderland:~$ ls
+1.txt  digits  donot.read.me  empty  mystery  newdir  project
+jadi@wonderland:~$ mkdir newdir/newer
+jadi@wonderland:~$ ls newdir/ -ltrh
+total 4.0K
+drwxrwxr-x 2 jadi jadi 4.0K Jul  6 16:54 newer
+</code></pre>
+
+<h2 id="rmdir"><a class="header" href="#rmdir">rmdir</a></h2>
+<p>این دستور یک دایرکتوری خالی را پاک می‌کند. مهم است که پیش از پاک کردن یک دایرکتوری <abbr title="یادتان هست؟ با دستور rm">فایل ‌های درون آن را پاک کرده باشید</abbr>.</p>
+<pre><code class="language-bash">
+jadi@wonderland:~$ ls 
+1.txt  digits  donot.read.me  empty  mystery  newdir  project
+jadi@wonderland:~$ touch newdir/newfile
+jadi@wonderland:~$ ls newdir/
+newer  newfile
+jadi@wonderland:~$ rmdir newdir/newer
+jadi@wonderland:~$ ls newdir/
+newfile
+jadi@wonderland:~$ rmdir newdir/
+rmdir: failed to remove ‘newdir/’: Directory not empty
+jadi@wonderland:~$ rm newdir/newfile 
+jadi@wonderland:~$ ls newdir/
+jadi@wonderland:~$ rmdir newdir/
+jadi@wonderland:~$ ls
+1.txt  digits  donot.read.me  empty  mystery  project
+</code></pre>
+
+<h2 id="cat-برای-نمایش-محتویات-یک-فایل-متنی"><a class="header" href="#cat-برای-نمایش-محتویات-یک-فایل-متنی">cat برای نمایش محتویات یک فایل متنی</a></h2>
+<p>دستور کت می‌توانید محتویات یک فایل متنی را نمایش دهد:</p>
+<pre><code class="language-bash">
+jadi@wonderland:~$ ls 
+1.txt  digits  donot.read.me  empty  mystery  project
+jadi@wonderland:~$ cat digits 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+
+jadi@wonderland:~$ cat 1.txt 
+This is a normal text file
+it has 3 lines
+this is the last line
+</code></pre>
+
+<h2 id="less-برای-بررسی-محتویات-فایلهای-متنی"><a class="header" href="#less-برای-بررسی-محتویات-فایلهای-متنی">less برای بررسی محتویات فایل‌های متنی</a></h2>
+<p>این دستور برای دیدن محتوای یک فایل متنی استفاده می‌شود. با زدن less filename محتویات فایل به نمایش درمی‌آیند و شما می توانید با زدن کلیدهای بالا و پایین خط به خط در آن حرکت کنید یا با زدن space یک صفحه به جلو بروید. برای خروج از برنامه less کافی است کلید q را فشار دهید و در صورتی که نیاز داشتید چیزی را در بین متن جستجو کنید، بعد از زدن یک / متن مورد جستجو را تایپ کرده، انتر را فشار دهید. زدن اسلش مجدد متن مورد جستجو را دوباره در بخش‌های جلوتر متن سرچ خواهید کرد و اگر خواستید از جایی که هستید رو به عقب جستجو کنید، کافی است دوباره ? را تایپ کنید و انتر بزنید. این را هم بگویم که رفتن به سر یک خط مشخص از طریق تایپ کردن شماره خط و بعد فشار دادن کلید g ممکن و است در نهایت G (gبزرگ) هم شماره به آخرین متن باز شده خط می‌برد.</p>
+<p>گیج شدن ممنوع ! به همین سادگی:</p>
+<ul>
+<li>/ و بعد یک متن ، آن متن را جستجو می‌کند</li>
+<li>? رو به عقب جستجو می‌کند</li>
+<li>بالا پایین و اسپیس در متن جلو عقب می‌رود</li>
+<li>شماره خط و g به آن خط خاص می‌رود</li>
+<li>G به آخرین خط می‌رود</li>
+<li>و q که اول quit است از لس خارج می‌شود.</li>
+</ul>
+<p class="bg-warning">بعضی کاربران قدیمی سیستم عامل فسیل شده <abbr title="سیستم عامل دیسک که اولین سیستم عامل مایکروسافت برای کامپیوترهای پی سی بود">داس</abbr>  که بعدا به لینوکس مهاجرت کرده‌اند، بنا به عادت داسی قدیم خود از دستور more به جای less استفاده می‌کنند! هرگز اینکار را نکنید. less بسیار قدرتمند از more بوده و با اینکه دستور more هم در لینوکس وجود دارد ولی استفاده از آن به معنی عدم آشنایی شما با دستور بهتر less است. بدون جنگ با کسانی که از more استفاده می کنند، به راحتی از less استفاده کنید و فراموش نکنید که less is more than more!</p>
+
+<h2 id="wc-برای-گرفتن-آمار-یک-متن"><a class="header" href="#wc-برای-گرفتن-آمار-یک-متن">wc برای گرفتن آمار یک متن</a></h2>
+<p>دستور wc اسمش را از توالت نگرفته! wc مخفف word count یا شماره کلمات است. در صورت دادن یک فایل به عنوان آرگومان، این دستور به شما می‌گوید که این فایل حاوی چند کاراکتر، چند کلمه و چند خط است:</p>
+<pre><code class="language-bash">
+jadi@wonderland:~$ wc ilovelist.txt 
+ 8  9 48 ilovelist.txt
+</code></pre>
+
+<p>مشاهده می‌کنیم که فایل ilovelist.txt حاوی ۸ خط، ۹ کلمه و ۴۸ کاراکتر است. سوییچ بسیار رایج این دستور l- بوده که از line گرفته شده و تنها می‌گوید فایل ورودی، چند خط دارد:</p>
+<pre><code class="language-bash">
+jadi@wonderland:~$ cat digits.txt 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+jadi@wonderland:~$ wc -l digits.txt 
+10 digits.txt
+</code></pre>
+
+<h2 id="grep-برای-جستجوی-متن"><a class="header" href="#grep-برای-جستجوی-متن">grep برای جستجوی متن</a></h2>
+<p>با این دستور بسیار پرکاربرد، می‌توانیم در یک یا چند فایل به دنبال خطوطی بگردیم که حاوی عبارت خاصی هستند. برای مثال اول به محتویات این فایل نگاه کنید:</p>
+<pre><code class="language-bash">
+jadi@wonderland:~$ cat sites 
+linux   linuxbook.ir
+jadi    jadi.net
+jadi    twitter.com/jadi
+google  google.com
+mail    gmail.com
+github  github.com
+github  github.io
+</code></pre>
+
+<p>حالا برای پیدا کردن تمام خطوطی که در آن کلمه jadi آمده می‌زنیم:</p>
+<pre><code class="language-bash">
+jadi@wonderland:~$ grep jadi sites 
+jadi    jadi.net
+jadi    twitter.com/jadi
+jadi@wonderland:~$ 
+</code></pre>
+
+<p>یا به دنبال تمام سایت‌هایی می گردیم که روی دامنه‌های دات کام هستند:</p>
+<pre><code class="language-bash">
+jadi@wonderland:~$ grep com sites 
+jadi    twitter.com/jadi
+google  google.com
+mail    gmail.com
+github  github.com
+</code></pre>
+
+<p>لازم به تکرار است که مانند هر دستور دیگر لینوکس، استفاده از * به جای نام فایل به معنای <em>در تمام فایل‌های دایرکتوری جاری</em> است پس با دستور زیر می‌توان در تمام <abbr title="فراموش که نکرده‌اید؟ هر کاربر با علامت ~ به دایرکتوری خانه‌اش اشاره می‌کند">دایرکتوری خانه جادی</abbr>، به دنبال خطوطی گشت که linux در آن‌ها آمده:</p>
+<pre><code class="language-bash">
+jadi@wonderland:~$ grep -r linux ~
+/home/jadi/ilovelist.txt:linux
+/home/jadi/sites:linux  linuxbook.ir
+</code></pre>
+
+<h2 id="sudo-برای-اجرای-دستورات-با-دسترسی-روت"><a class="header" href="#sudo-برای-اجرای-دستورات-با-دسترسی-روت">sudo برای اجرای دستورات با دسترسی روت</a></h2>
+<p>این دستور به شما اجازه می‌دهد که با وارد کردن <em>پسورد خودتان</em> دستوری را با دسترسی روت یعنی بالاترین سطح دسترسی یک سیستم لینوکسی، اجرا کنید. در سیستم‌هایی مانند اوبونتو که به شکل پیش فرض کاربر روت اجازه داخل شدن به سیستم را ندارد، sudo روشی است برای کارهایی که نیازمند دسترسی بالاتر هستند. برای مثال با دستور زیر می‌توانید برنامه jcal را نصب کنید:</p>
+<pre><code class="language-bash">
+jadi@wonderland:~$ sudo apt-get install jcal
+[sudo] password for jadi: 
+...
+...
+Reading package lists... Done
+Building dependency tree       
+Reading state information... Done
+The following extra packages will be installed:
+  libjalali0
+The following NEW packages will be installed:
+  jcal libjalali0
+0 upgraded, 2 newly installed, 0 to remove and 0 not upgraded.
+Need to get 32.4 kB of archives.
+After this operation, 129 kB of additional disk space will be used.
+Do you want to continue? [Y/n] 
+Get:1 http://us.archive.ubuntu.com/ubuntu/ trusty/universe libjalali0 amd64 0.4.1-2 [13.2 kB]
+...
+Setting up jcal (0.4.1-2) ...
+Processing triggers for libc-bin (2.19-0ubuntu6) ...
+</code></pre>
+
+<p>کاملا واضح است که در همه سیستم‌ها همه کاربرها به این دستور دسترسی ندارند و زدن sudo ممکن است است به آن‌ها اخطار بدهد که آن‌ها اجازه ارتقاء دسترسی خود به روت را ندارند و این عمل مجرمانه آن‌ها به مدیر سیستم گزارش خواهد شد. اگر چنین اتفاقی برای شما افتاد نگران نباشید چون هیچ ‌وقت هیچ کس به این گزارش‌ها توجهی نمی‌کند.</p>
+<h2 id="passwd"><a class="header" href="#passwd">passwd</a></h2>
+<p>با پرسیدن پسورد فعلی، پسورد شما را تغییر می‌دهد.</p>
+<pre><code class="language-bash">
+jadi@wonderland:~$ passwd
+Changing password for jadi.
+(current) UNIX password: 
+Enter new UNIX password: 
+Retype new UNIX password: 
+passwd: password updated successfully
+</code></pre>
+
+<p>توجه کنید که در حین وارد کردن کلمه عبور قدیم و بعد کلمه عبور جدید، هیچ چیزی روی صفحه نمایش داده نمی‌شود تا کسی که ممکن است از بالای شانه شما در حال نگاه کردن به مانیتور باشد، متوجه پسورد شما و حتی طول آن هم نشود.</p>
+<p class="bg-warning">در بعضی سیستم‌ها ممکن است حداقلی اجباری برای طول یا پیچیدگی پسورد در نظر گرفته شده باشد و اگر پسوردی کوتاهتر وارد کنید، پذیرفته نشود. همیشه پیام‌های سیستم را با دقت بخوانید تا متوجه موفقیت آمیز بودن یا خطای احتمالی کارهای خود بشوید.</p>
+
+<h2 id="دستورات-عمومی"><a class="header" href="#دستورات-عمومی">دستورات عمومی</a></h2>
+<h2 id="clear"><a class="header" href="#clear">clear</a></h2>
+<p>یکی از ساده‌ترین دستورات: صفحه را پاک می‌کند تا محیط کار شما خلوت و تمیز شود.</p>
+<h2 id="date"><a class="header" href="#date">date</a></h2>
+<p>در ساده‌ترین شکل، تاریخ فعلی سیستم را نشان می‌دهد.</p>
+<pre><code class="language-bash">
+jadi@wonderland:~$ date
+Sun Jul  6 17:17:39 IRDT 2014
+</code></pre>
+
+<h2 id="locate"><a class="header" href="#locate">locate</a></h2>
+<p>این دستور جای یک فایل را به شما نشان می‌دهد. فرض کنید می دانید در سیستم فایلی به اسم do.md وجود دارد ولی نمی‌دانیم کجاست، دستور locate می توانید مکان آن را نشان دهد:</p>
+<pre><code class="language-bash">
+jadi@wonderland:~$ locate do.md
+/home/jadi/w/fun/do.md
+/var/lib/dpkg/info/sudo.md5sums
+</code></pre>
+
+<p>دقت کنید که یک فایل دیگر هم که حاوی این عبارت بوده پیدا شده.</p>
+<p>به خاطر پرهزینه بودن گشتن تمام فایل‌های سیستم، دستور locate به شکل زنده و در زمان واقعی روی دیسک جستجو نمی‌کند بلکه هر بیست و چهار ساعت یکبار با دستوری به نام updatedb فهرستی از همه فایل‌های سیستم می‌سازد و موقع اجرای دستور locate فقط به این بانک اطلاعاتی نگاه می‌کند. به عبارت دیگر در صورتی که فایلی به تازگی ایجاد شده باشد در خروجی‌های locate دیده نخواهد شد و اگر فایلی را از سیستم پاک کنید، تا بیست و چهار ساعت هنوز در خروجی دستور locate دیده می‌شود. برای به روز رسانی بانک اطلاعاتی می‌توانید به شکل دستی و با دسترسی روت دستور updatedb را اجرا کنید (مثلا با <code>sudo updatedb</code>).</p>
+<h2 id="cal"><a class="header" href="#cal">cal</a></h2>
+<p>این برنامه می‌توانید یک تقویم زیبا را نشان دهد. در صورتی که بدون هیچ سوییچی از آن استفاده کنید، تقویم ماه جاری را نشان خواهد داد:</p>
+<pre><code class="language-bash">
+jadi@wonderland:~$ cal
+     July 2014        
+Su Mo Tu We Th Fr Sa  
+       1  2  3  4  5  
+ 6  7  8  9 10 11 12  
+13 14 15 16 17 18 19  
+20 21 22 23 24 25 26  
+27 28 29 30 31     
+</code></pre>
+
+<p>ولی برای برنامه ریزی می‌توانید با دادن سوییچ 3- از برنامه درخواست کرد که تقویم ماه‌های قبل و بعد را هم نشان بدهد:</p>
+<pre><code class="language-bash">
+jadi@wonderland:~$ cal -3
+     June 2014             July 2014            August 2014       
+Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  
+ 1  2  3  4  5  6  7         1  2  3  4  5                  1  2  
+ 8  9 10 11 12 13 14   6  7  8  9 10 11 12   3  4  5  6  7  8  9  
+15 16 17 18 19 20 21  13 14 15 16 17 18 19  10 11 12 13 14 15 16  
+22 23 24 25 26 27 28  20 21 22 23 24 25 26  17 18 19 20 21 22 23  
+29 30                 27 28 29 30 31        24 25 26 27 28 29 30  
+                                            31                 
+</code></pre>
+
+<p>و از این هم جالب‌تر، چیزی مانند <code>cal 1979</code> است که تقویم سال ۱۹۷۹ را نمایش می‌دهد.</p>
+<p class="bg-info">با نصب برنامه jcal، تمام این قابلیت‌ها را در تقویم جلالی ایران خواهید داشت و مثلا من می‌توانم با زدن دستور jcal 1356 کشف کنم که روز تولدم چند شنبه بوده است.</p>
+
+<h2 id="history"><a class="header" href="#history">history</a></h2>
+<p>هزار دستوری که سابقا در سیستم اجرا شده‌اند را نشان می‌دهد.</p>
+<h2 id="عملیات-مرتبط-با-کاربر"><a class="header" href="#عملیات-مرتبط-با-کاربر">عملیات مرتبط با کاربر</a></h2>
+<h2 id="man"><a class="header" href="#man">man</a></h2>
+<p>این دستور مهمترین دستور لینوکس است! مخفف manual بوده و با کمک آن می‌توانید راهنمای دستورات دیگر را مطالعه کنید. برای مثال وارد کردن دستور man ls راهنمای کامل دستور ls را به شما نشان می‌دهد. خواندن این راهنماها در اوایل کار کمی دشوار است اما با کمی تلاش می‌توانید آن‌ها را بفهمید، به محض درک شیوه خواندن صفحات man (که باکلاس‌ترها به آن‌ man page می‌گویند) دیگر نیازی به هیچ راهنمایی نخواهید داشت - حداقل در سطح این کتاب.</p>
+<hr>
+<p>اینجا سری اول از دستورات خط فرمان را تمام می‌کنیم. در درس بعدی می‌توانید دستورهای پیشرفته تر مانند دستورهای مرتبط با شبکه را ببینید و کشف کنید که چطور این دستورات ریز که هر کدام یک کار را به خوبی انجام می‌دهند، می‌توانند مثل لگو با هم ترکیب شوند تا ابزارهای جادویی خلق کنند.</p>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="03-help-and-discovery.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            </a>
+
+                            <a rel="next prefetch" href="03-metacharacters-and-io.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="03-help-and-discovery.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    </a>
+
+                    <a rel="next prefetch" href="03-metacharacters-and-io.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                    </a>
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="elasticlunr-ef4e11c1.min.js"></script>
+        <script src="mark-09e88c2c.min.js"></script>
+        <script src="searcher-09f2665d.js"></script>
+
+        <script src="clipboard-1626706a.min.js"></script>
+        <script src="highlight-abc7f01d.js"></script>
+        <script src="book-609e4cb8.js"></script>
+
+        <!-- Custom JS scripts -->
+        <script src="theme/custom-efbe7aa8.js"></script>
+
+
+
+    </div>
+    </body>
+</html>

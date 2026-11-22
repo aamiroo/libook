@@ -1,0 +1,67 @@
+{
+  "chapters": 36,
+  "section_indexes": 6,
+  "source_documents": 117,
+  "source_documents_on_disk": 116,
+  "unmapped_source_documents": [],
+  "images_copied": 100,
+  "review_markers": 20,
+  "issues": [
+    {
+      "type": "missing_image",
+      "source": "A:src/part1/داستان-شکلگیر-ی-لینوکس.md",
+      "target": "../images/p020-006.png"
+    },
+    {
+      "type": "missing_image",
+      "source": "A:src/part1/شخصیتهای-اصلی.md",
+      "target": "../images/p013-005.png"
+    },
+    {
+      "type": "corrupt_image",
+      "source": "B:src/documents/chapters/linux_is_not_windows.html.md",
+      "target": "/images/compizshot.png"
+    },
+    {
+      "type": "missing_image",
+      "source": "A:src/part2/شروع-کار-با-دسکتاپ.md",
+      "target": "../images/p069-017.png"
+    },
+    {
+      "type": "missing_image",
+      "source": "A:src/part3/ورودیها-و-خروجیها.md",
+      "target": "../images/p197-076.png"
+    },
+    {
+      "type": "missing_image",
+      "source": "A:src/part3/ورودیها-و-خروجیها.md",
+      "target": "../images/p198-077.png"
+    },
+    {
+      "type": "corrupt_image",
+      "source": "B:src/documents/chapters/datacenter.html.md",
+      "target": "/images/datacenter.work.jpg"
+    }
+  ],
+  "editorial_revision": {
+    "source_append_behavior_disabled": true,
+    "reading_chapters_have_inline_source_footers": false,
+    "source_attribution_location": "PersianBooks/library/books/linux/src/92-source-attribution.md",
+    "rewritten_chapters": [
+      "00-preface.md",
+      "01-freedom-and-philosophy.md",
+      "01-distributions.md",
+      "01-why-and-where-linux.md",
+      "02-install-overview.md"
+    ],
+    "source_level_validation": {
+      "markdown_files": 44,
+      "summary_entries": 43,
+      "local_links_checked": 165,
+      "local_images_checked": 96,
+      "balanced_code_fence_pairs": 113,
+      "errors": 0
+    },
+    "mdbook_build": "pending: mdbook executable was not available during this editorial revision"
+  }
+}
