@@ -1,62 +1,117 @@
 #!/usr/bin/env python3
-"""Generate static JS catalog data and per-book TOCs from books.json.
-
-Static JS files keep the catalog usable from a plain file:// open, no server.
-"""
+"""Generate the mdBook-based library home, catalog and book detail pages."""
 from __future__ import annotations
 
+import html
 import json
 import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-LINK = re.compile(r"^\s*(\s*)-\s+\[([^\]]+)\]\(([^)]+)\)\s*$")
+CATALOG_SRC = ROOT / "catalog" / "src"
 
 
-def parse_toc(summary: Path) -> list[dict]:
-    if not summary.exists():
-        return []
-    roots: list[dict] = []
-    stack: list[tuple[int, list[dict]]] = [(-1, roots)]
-    for line in summary.read_text(encoding="utf-8").splitlines():
-        m = LINK.match(line)
-        if not m:
-            continue
-        indent = len(m.group(1).replace("\t", "    ")) // 2
-        title, file = m.group(2).strip(), m.group(3).strip()
-        if file.startswith(("http://", "https://", "#")):
-            continue
-        file = re.sub(r"\.md$", ".html", file)
-        while stack and stack[-1][0] >= indent:
-            stack.pop()
-        siblings = stack[-1][1] if stack else roots
-        entry = {"title": title, "file": file, "children": []}
-        siblings.append(entry)
-        stack.append((indent, entry["children"]))
-    return roots
+def esc(value: object) -> str:
+    return html.escape(str(value or ""), quote=True)
+
+
+def book_cover(book: dict, detail: bool = False) -> str:
+    cover = book.get("cover")
+    if cover:
+        # Cover paths are relative to the book's source directory and copied to the generated catalog.
+        src = esc(("../" if detail else "") + str(cover).lstrip("./"))
+        return f'<img src="{src}" alt="جلد {esc(book["title"])}">'
+    return '<span aria-hidden="true">کتاب</span>'
+
+
+def render_card(book: dict) -> str:
+    bid = esc(book["id"])
+    title = esc(book["title"])
+    subtitle = esc(book.get("subtitle", ""))
+    description = esc(book.get("description", ""))
+    topics = "".join(f'<span class="book-topic">{esc(topic)}</span>' for topic in book.get("topics", []))
+    status = "<span class=\"book-topic\">در دست انتشار</span>" if book.get("status") == "draft" else ""
+    return f'''<article class="book-card" data-book-card>
+  <a class="book-card__cover" href="books/{bid}.html" aria-label="مشاهدهٔ {title}">{book_cover(book)}</a>
+  <h2><a href="books/{bid}.html">{title}</a></h2>
+  {f'<p class="book-card__subtitle">{subtitle}</p>' if subtitle else ''}
+  <p class="book-card__description">{description}</p>
+  <div class="book-card__topics">{topics}{status}</div>
+  <a class="book-card__action" href="books/{bid}.html">مشاهدهٔ کتاب <span aria-hidden="true">←</span></a>
+</article>'''
+
+
+def render_detail(book: dict) -> str:
+    bid = esc(book["id"])
+    title = esc(book["title"])
+    subtitle = esc(book.get("subtitle", ""))
+    description = esc(book.get("description", ""))
+    authors = "، ".join(book.get("authors", [])) or "ثبت نشده"
+    language = esc(book.get("language", "fa"))
+    topics = "".join(f'<span class="book-topic">{esc(topic)}</span>' for topic in book.get("topics", []))
+    status = "در دست انتشار" if book.get("status") == "draft" else "منتشرشده"
+    return f'''<div class="book-detail">
+  <div class="book-detail__cover">{book_cover(book, detail=True)}</div>
+  <div>
+    {f'<p class="book-card__subtitle">{subtitle}</p>' if subtitle else ''}
+    <p>{description}</p>
+    <p class="book-detail__meta">نویسنده: {esc(authors)} · زبان: {language} · وضعیت: {status}</p>
+    <div class="book-detail__topics">{topics}</div>
+    <div class="book-detail__actions">
+      <a class="library-primary-link" href="{bid}/index.html">شروع مطالعه <span aria-hidden="true">←</span></a>
+      <a class="library-secondary-link" href="../catalog.html">بازگشت به فهرست کتاب‌ها</a>
+    </div>
+  </div>
+</div>
+
+## دربارهٔ کتاب
+
+{description}
+
+## ساختار کتاب
+
+فهرست فصل‌ها و بخش‌های این کتاب در محیط مطالعهٔ آن در دسترس است. با انتخاب «شروع مطالعه» وارد نسخهٔ ساخته‌شده با mdBook می‌شوید.
+'''
 
 
 def main() -> None:
     data = json.loads((ROOT / "library" / "books.json").read_text(encoding="utf-8"))
-    catalog = {"library": data["library"], "books": data["books"]}
-    (ROOT / "frontend" / "catalog").mkdir(parents=True, exist_ok=True)
-    (ROOT / "frontend" / "catalog" / "books.js").write_text(
-        "window.PERSIAN_BOOKS = " + json.dumps(catalog, ensure_ascii=False, indent=2) + ";\n",
-        encoding="utf-8",
-    )
-    tocs = {}
-    for book in data["books"]:
-        toc = parse_toc(ROOT / book["path"] / "src" / "SUMMARY.md")
-        tocs[book["id"]] = toc
-        target = ROOT / "frontend" / "catalog" / "toc" / f"{book['id']}.json"
-        target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_text(json.dumps(toc, ensure_ascii=False, indent=2), encoding="utf-8")
-    (ROOT / "frontend" / "reader").mkdir(parents=True, exist_ok=True)
-    (ROOT / "frontend" / "reader" / "toc.js").write_text(
-        "window.PERSIAN_TOC = " + json.dumps(tocs, ensure_ascii=False, indent=2) + ";\n",
-        encoding="utf-8",
-    )
-    print(f"catalog data for {len(data['books'])} book(s) written")
+    books = data.get("books", [])
+    CATALOG_SRC.mkdir(parents=True, exist_ok=True)
+    (CATALOG_SRC / "books").mkdir(parents=True, exist_ok=True)
+
+    summary = ["# Summary", "", "- [صفحهٔ اصلی](README.md)", "- [فهرست کتاب‌ها](catalog.md)"]
+    for book in books:
+        bid = book["id"]
+        if not re.fullmatch(r"[a-z0-9][a-z0-9_-]*", bid):
+            raise SystemExit(f"invalid book id: {bid!r}; use lowercase ASCII letters, digits, _ or -")
+        summary.append(f"  - [{book['title']}] (books/{bid}.md)".replace("] (", "]("))
+        (CATALOG_SRC / "books" / f"{bid}.md").write_text(
+            f"# {book['title']}\n\n" + render_detail(book), encoding="utf-8"
+        )
+    (CATALOG_SRC / "SUMMARY.md").write_text("\n".join(summary) + "\n", encoding="utf-8")
+
+    cards = "\n".join(render_card(book) for book in books)
+    catalog = f'''# فهرست کتاب‌ها
+
+<p class="catalog-intro">کتاب موردنظرت را جست‌وجو کن یا شیوهٔ نمایش فهرست را تغییر بده.</p>
+
+<div class="catalog-toolbar">
+  <input class="catalog-search" type="search" placeholder="جست‌وجو در عنوان، توضیحات و موضوع‌ها…" aria-label="جست‌وجو در کتاب‌ها" data-catalog-search>
+  <div class="catalog-view-toggle" role="group" aria-label="شیوهٔ نمایش کتاب‌ها">
+    <button type="button" data-view-mode="grid" aria-pressed="true">نمای شبکه‌ای</button>
+    <button type="button" data-view-mode="list" aria-pressed="false">نمای فهرستی</button>
+  </div>
+  <span class="catalog-count" data-catalog-count>{len(books)} کتاب</span>
+</div>
+
+<div class="book-grid" data-book-grid>
+{cards}
+</div>
+<p class="catalog-empty" data-catalog-empty hidden>کتابی با این عبارت پیدا نشد.</p>
+'''
+    (CATALOG_SRC / "catalog.md").write_text(catalog, encoding="utf-8")
+    print(f"generated mdBook catalog for {len(books)} book(s)")
 
 
 if __name__ == "__main__":

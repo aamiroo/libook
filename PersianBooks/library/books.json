@@ -27,7 +27,11 @@
       ],
       "path": "library/books/linux",
       "engine": "mdbook",
-      "output": "book"
+      "output": "book",
+      "authors": [
+        "Sahar Shaker",
+        "Jadi Jadi"
+      ]
     }
   ]
 }

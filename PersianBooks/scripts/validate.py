@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate source links, book builds, RTL config, catalog data and TOCs."""
+"""Validate mdBook sources, generated library pages and built output."""
 from __future__ import annotations
 
 import json
@@ -31,7 +31,7 @@ def check_book(book: dict) -> None:
     bid = book["id"]
     base = ROOT / book["path"]
     src = base / "src"
-    built = base / book.get("output", "book")
+    built = ROOT / "public" / "books" / bid
     toml = base / "book.toml"
     if not toml.exists():
         fail(f"[{bid}] missing book.toml")
@@ -41,6 +41,11 @@ def check_book(book: dict) -> None:
         fail(f"[{bid}] book.toml must set language=fa and text-direction=rtl")
     else:
         ok(f"[{bid}] mdBook RTL configuration")
+    if 'additional-css = ["theme/custom.css"]' not in cfg:
+        fail(f"[{bid}] does not use the shared reader theme")
+    else:
+        ok(f"[{bid}] shared reader theme configured")
+
     summary = src / "SUMMARY.md"
     if not summary.exists():
         fail(f"[{bid}] missing src/SUMMARY.md")
@@ -67,7 +72,7 @@ def check_book(book: dict) -> None:
         text = md.read_text(encoding="utf-8")
         if md.name not in {"SUMMARY.md", "92-source-attribution.md"}:
             if re.search(r"^> منبع:", text, re.M):
-                fail(f"[{bid}] inline source attribution remains in reading chapter: {md.name}")
+                fail(f"[{bid}] inline source attribution remains: {md.name}")
             if "chapter-grid" in text or "book-hero" in text:
                 fail(f"[{bid}] legacy source aggregator markup remains: {md.name}")
         for target in MD_IMG.findall(text) + HTML_SRC.findall(text):
@@ -85,10 +90,11 @@ def check_book(book: dict) -> None:
                 fail(f"[{bid}] broken link in {md.relative_to(src)}: {target}")
     ok(f"[{bid}] local links: {links} checked; images: {images} checked")
 
-    if not (built / "index.html").exists():
-        fail(f"[{bid}] build output missing: {(built / 'index.html').relative_to(ROOT)}")
+    built_index = built / "index.html"
+    if not built_index.exists():
+        fail(f"[{bid}] build output missing: {built_index.relative_to(ROOT)}")
     else:
-        html = (built / "index.html").read_text(encoding="utf-8", errors="replace")
+        html = built_index.read_text(encoding="utf-8", errors="replace")
         if 'dir="rtl"' not in html and "direction: rtl" not in html:
             fail(f"[{bid}] built HTML has no RTL marker")
         else:
@@ -97,63 +103,74 @@ def check_book(book: dict) -> None:
         if not search_indexes:
             fail(f"[{bid}] search index missing")
         else:
-            ok(f"[{bid}] search index present: {search_indexes[0].name}")
+            ok(f"[{bid}] search index present")
         built_images = 0
         for page in built.rglob("*.html"):
-            for src in HTML_SRC.findall(page.read_text(encoding="utf-8", errors="replace")):
-                if src.startswith(("http://", "https://", "//", "data:")):
+            for image_src in HTML_SRC.findall(page.read_text(encoding="utf-8", errors="replace")):
+                if image_src.startswith(("http://", "https://", "//", "data:")):
                     continue
                 built_images += 1
-                image = page.parent / src.lstrip("/")
+                image = page.parent / image_src.lstrip("/")
                 if not image.exists():
-                    fail(f"[{bid}] broken built image in {page.name}: {src}")
+                    fail(f"[{bid}] broken built image in {page.name}: {image_src}")
                     continue
                 head = image.read_bytes()[:512]
                 if not (head.startswith(IMAGE_MAGIC) or b"<svg" in head.lower()):
-                    fail(f"[{bid}] invalid built image in {page.name}: {src}")
+                    fail(f"[{bid}] invalid built image in {page.name}: {image_src}")
         ok(f"[{bid}] built images: {built_images} checked")
-
-    toc_file = ROOT / "frontend" / "catalog" / "toc" / f"{bid}.json"
-    if not toc_file.exists():
-        fail(f"[{bid}] catalog TOC missing")
-    else:
-        entries = json.loads(toc_file.read_text(encoding="utf-8"))
-
-        def walk(nodes: list[dict]) -> int:
-            count = 0
-            for node in nodes:
-                count += 1
-                html_file = built / node["file"]
-                if not html_file.exists():
-                    fail(f"[{bid}] TOC target missing: {node['file']}")
-                count += walk(node.get("children", []))
-            return count
-
-        ok(f"[{bid}] catalog TOC: {walk(entries)} entries checked")
 
 
 def main() -> int:
     data = json.loads((ROOT / "library" / "books.json").read_text(encoding="utf-8"))
-    ok(f"registry: {len(data['books'])} book(s)")
-    for book in data["books"]:
+    books = data.get("books", [])
+    ok(f"registry: {len(books)} book(s)")
+    for book in books:
         check_book(book)
 
-    books_js = ROOT / "frontend" / "catalog" / "books.js"
-    toc_js = ROOT / "frontend" / "reader" / "toc.js"
-    if not books_js.exists() or not toc_js.exists():
-        fail("generated catalog JS files missing; run scripts/prepare_catalog.py")
-    else:
-        ok("catalog and reader static data present")
-    for page in ("frontend/catalog/index.html", "frontend/reader/index.html", "index.html"):
-        if not (ROOT / page).exists():
-            fail(f"missing page: {page}")
-    ok("catalog, reader and library landing pages present")
+    catalog_toml = ROOT / "catalog" / "book.toml"
+    catalog_summary = ROOT / "catalog" / "src" / "SUMMARY.md"
+    catalog_md = ROOT / "catalog" / "src" / "catalog.md"
+    home_md = ROOT / "catalog" / "src" / "README.md"
+    for path in (catalog_toml, catalog_summary, catalog_md, home_md):
+        if not path.exists():
+            fail(f"missing mdBook library file: {path.relative_to(ROOT)}")
+    if all(path.exists() for path in (catalog_toml, catalog_summary, catalog_md, home_md)):
+        ok("library home and catalog are mdBook sources")
+        summary_text = catalog_summary.read_text(encoding="utf-8")
+        catalog_text = catalog_md.read_text(encoding="utf-8")
+        for book in books:
+            bid = book["id"]
+            detail = ROOT / "catalog" / "src" / "books" / f"{bid}.md"
+            if not detail.exists():
+                fail(f"catalog detail page missing: books/{bid}.md")
+            if f"books/{bid}.html" not in catalog_text:
+                fail(f"catalog card missing for {bid}")
+            if f"books/{bid}.md" not in summary_text:
+                fail(f"catalog navigation missing detail page for {bid}")
+        ok(f"catalog cards and detail pages: {len(books)} checked")
 
-    lines = ["# Validation results", "", "Status: " + ("PASS" if not errors else "FAIL"), "",
-             "## Checks", ""]
-    lines += [f"- {c}" for c in checks]
+    catalog_output = ROOT / "public" / "index.html"
+    if not catalog_output.exists():
+        fail("mdBook library output missing: public/index.html")
+    else:
+        page = catalog_output.read_text(encoding="utf-8", errors="replace")
+        if 'dir="rtl"' not in page and "direction: rtl" not in page:
+            fail("library output has no RTL marker")
+        else:
+            ok("library output has RTL marker")
+        for book in books:
+            detail_output = ROOT / "public" / "books" / f"{book['id']}.html"
+            reader_output = ROOT / "public" / "books" / book["id"] / "index.html"
+            if not detail_output.exists():
+                fail(f"built catalog detail missing: {detail_output.relative_to(ROOT)}")
+            if not reader_output.exists():
+                fail(f"built reader missing: {reader_output.relative_to(ROOT)}")
+        ok("built catalog detail and reader routes checked")
+
+    lines = ["# Validation results", "", "Status: " + ("PASS" if not errors else "FAIL"), "", "## Checks", ""]
+    lines += [f"- {item}" for item in checks]
     if errors:
-        lines += ["", "## Failures", ""] + [f"- {e}" for e in errors]
+        lines += ["", "## Failures", ""] + [f"- {item}" for item in errors]
     report = WORKSPACE / "analysis" / "VALIDATION.md"
     report.parent.mkdir(exist_ok=True)
     report.write_text("\n".join(lines) + "\n", encoding="utf-8")
