@@ -5,21 +5,45 @@ from __future__ import annotations
 import html
 import json
 import re
+import shutil
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG_SRC = ROOT / "catalog" / "src"
+CATALOG_COVERS = CATALOG_SRC / "covers"
 
 
 def esc(value: object) -> str:
     return html.escape(str(value or ""), quote=True)
 
 
+def cover_source(book: dict) -> Path | None:
+    cover = book.get("cover")
+    if not cover:
+        return None
+    cover = str(cover).lstrip("./")
+    base = ROOT / book["path"]
+    candidates = [base / cover, base / "src" / cover]
+    for candidate in candidates:
+        if candidate.exists() and candidate.is_file():
+            return candidate
+    return None
+
+
+def cover_catalog_path(book: dict) -> Path | None:
+    source = cover_source(book)
+    if source is None:
+        return None
+    safe_id = re.sub(r"[^a-z0-9_-]", "-", str(book.get("id", "book")).lower())
+    return CATALOG_COVERS / f"{safe_id}-{source.name}"
+
+
 def book_cover(book: dict, detail: bool = False) -> str:
     cover = book.get("cover")
     if cover:
-        # Cover paths are relative to the book's source directory and copied to the generated catalog.
-        src = esc(("../" if detail else "") + str(cover).lstrip("./"))
+        target = cover_catalog_path(book)
+        src_name = target.name if target else Path(str(cover)).name
+        src = esc(("../" if detail else "") + f"covers/{src_name}")
         return f'<img src="{src}" alt="جلد {esc(book["title"])}">'
     return '<span aria-hidden="true">کتاب</span>'
 
@@ -78,17 +102,35 @@ def main() -> None:
     data = json.loads((ROOT / "library" / "books.json").read_text(encoding="utf-8"))
     books = data.get("books", [])
     CATALOG_SRC.mkdir(parents=True, exist_ok=True)
-    (CATALOG_SRC / "books").mkdir(parents=True, exist_ok=True)
+    books_dir = CATALOG_SRC / "books"
+    books_dir.mkdir(parents=True, exist_ok=True)
+    CATALOG_COVERS.mkdir(parents=True, exist_ok=True)
 
+    expected_ids = {book.get("id") for book in books if isinstance(book.get("id"), str)}
+    for stale in books_dir.glob("*.md"):
+        if stale.stem not in expected_ids:
+            stale.unlink()
+
+    expected_covers: set[Path] = set()
     summary = ["# Summary", "", "- [صفحهٔ اصلی](README.md)", "- [فهرست کتاب‌ها](catalog.md)"]
     for book in books:
         bid = book["id"]
         if not re.fullmatch(r"[a-z0-9][a-z0-9_-]*", bid):
             raise SystemExit(f"invalid book id: {bid!r}; use lowercase ASCII letters, digits, _ or -")
+        if book.get("cover"):
+            source = cover_source(book)
+            target = cover_catalog_path(book)
+            if source is None or target is None:
+                raise SystemExit(f"cover not found for book {bid}: {book.get('cover')}")
+            shutil.copy2(source, target)
+            expected_covers.add(target)
         summary.append(f"  - [{book['title']}] (books/{bid}.md)".replace("] (", "]("))
-        (CATALOG_SRC / "books" / f"{bid}.md").write_text(
+        (books_dir / f"{bid}.md").write_text(
             f"# {book['title']}\n\n" + render_detail(book), encoding="utf-8"
         )
+    for stale in CATALOG_COVERS.iterdir():
+        if stale.is_file() and stale not in expected_covers:
+            stale.unlink()
     (CATALOG_SRC / "SUMMARY.md").write_text("\n".join(summary) + "\n", encoding="utf-8")
 
     cards = "\n".join(render_card(book) for book in books)

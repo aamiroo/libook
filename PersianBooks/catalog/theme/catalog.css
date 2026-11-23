@@ -23,7 +23,7 @@
   --lib-shadow: 0 8px 28px rgba(0,0,0,.16);
 }
 html, body { direction: rtl; background: var(--lib-bg); color: var(--lib-text); }
-.content, .page-wrapper, #sidebar { direction: rtl; text-align: right; }
+.content, .page-wrapper, #mdbook-sidebar, .sidebar { direction: rtl; text-align: right; }
 .content main {
   box-sizing: border-box;
   width: min(1180px, calc(100% - 3rem));
@@ -45,8 +45,8 @@ html, body { direction: rtl; background: var(--lib-bg); color: var(--lib-text); 
 .content main h2 { margin-top: 2.4rem; border-right: 3px solid var(--lib-accent); padding-right: .8rem; font-size: 1.35rem; }
 .content main a { color: var(--lib-accent-strong); }
 .navy .content main a { color: var(--lib-accent); }
-#sidebar { background: var(--lib-paper); border-left: 1px solid var(--lib-border); }
-#menu-bar { background: var(--lib-paper); border-bottom: 1px solid var(--lib-border); }
+#mdbook-sidebar, .sidebar { background: var(--lib-paper); border-left: 1px solid var(--lib-border); }
+#mdbook-menu-bar, .menu-bar { background: var(--lib-paper); border-bottom: 1px solid var(--lib-border); }
 .sidebar-scrollbox { font-family: 'Vazirmatn', Tahoma, sans-serif; line-height: 1.9; }
 .sidebar-scrollbox .chapter li a { border-radius: 7px; }
 .sidebar-scrollbox .chapter li a.active { background: var(--lib-accent-soft); color: var(--lib-accent-strong); font-weight: 700; box-shadow: inset -2px 0 var(--lib-accent); }

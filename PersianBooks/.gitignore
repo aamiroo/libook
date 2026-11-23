@@ -1,3 +1,8 @@
 /public/
 __pycache__/
 *.py[cod]
+/library/books/*/book/
+/catalog/theme/reader.css
+/catalog/theme/reader.js
+/library/books/*/theme/custom.css
+/library/books/*/theme/custom.js

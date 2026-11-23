@@ -123,7 +123,10 @@ def check_book(book: dict) -> None:
 def main() -> int:
     data = json.loads((ROOT / "library" / "books.json").read_text(encoding="utf-8"))
     books = data.get("books", [])
-    ok(f"registry: {len(books)} book(s)")
+    if len(books) < 1:
+        fail("registry: at least one book is required")
+    else:
+        ok(f"registry: {len(books)} book(s)")
     for book in books:
         check_book(book)
 
@@ -167,15 +170,34 @@ def main() -> int:
                 fail(f"built reader missing: {reader_output.relative_to(ROOT)}")
         ok("built catalog detail and reader routes checked")
 
+        reader_roots = { (ROOT / "public" / "books" / book["id"]).resolve() for book in books }
+        catalog_images = 0
+        for html_page in (ROOT / "public").rglob("*.html"):
+            resolved = html_page.resolve()
+            if any(root == resolved or root in resolved.parents for root in reader_roots):
+                continue
+            for image_src in HTML_SRC.findall(html_page.read_text(encoding="utf-8", errors="replace")):
+                if image_src.startswith(("http://", "https://", "//", "data:")):
+                    continue
+                catalog_images += 1
+                image = html_page.parent / image_src.lstrip("/")
+                if not image.exists():
+                    fail(f"broken catalog image in {html_page.relative_to(ROOT)}: {image_src}")
+                    continue
+                head = image.read_bytes()[:512]
+                if not (head.startswith(IMAGE_MAGIC) or b"<svg" in head.lower()):
+                    fail(f"invalid catalog image in {html_page.relative_to(ROOT)}: {image_src}")
+        ok(f"catalog built images: {catalog_images} checked")
+
     lines = ["# Validation results", "", "Status: " + ("PASS" if not errors else "FAIL"), "", "## Checks", ""]
     lines += [f"- {item}" for item in checks]
     if errors:
         lines += ["", "## Failures", ""] + [f"- {item}" for item in errors]
-    report = WORKSPACE / "analysis" / "VALIDATION.md"
-    report.parent.mkdir(exist_ok=True)
-    report.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    report = ROOT / "public" / "VALIDATION.md"
+    if report.parent.exists():
+        report.write_text("\n".join(lines) + "\n", encoding="utf-8")
+        print(f"report: {report}")
     print(f"validation {'PASS' if not errors else 'FAIL'}: {len(checks)} checks, {len(errors)} errors")
-    print(f"report: {report}")
     return 1 if errors else 0
 
 

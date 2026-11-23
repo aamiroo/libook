@@ -1,0 +1,7 @@
+[submodule "gnulinux_intro"]
+	path = gnulinux_intro
+	url = git@github.com:esmaeelE/gnulinux_intro.git
+
+[submodule "linuxandlife"]
+	path = linuxandlife
+	url = git@github.com:jadijadi/linuxandlife.git

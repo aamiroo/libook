@@ -21,6 +21,9 @@ mkdir -p public
 mdbook build catalog --dest-dir public
 
 # Each registered book remains an independent mdBook reader under the same site.
+BOOKS_RAW="$(python3 -c 'import json,sys; d=json.load(open("library/books.json")); books=d.get("books",[]);
+if not books: sys.exit("no books registered")
+for b in books: print(b["id"] + "\t" + b["path"])')"
 while IFS=$'\t' read -r id dir; do
   [ -n "$id" ] || continue
   echo "==> building book: $id ($dir)"
@@ -28,7 +31,7 @@ while IFS=$'\t' read -r id dir; do
   cp library/theme/custom.css "$dir/theme/custom.css"
   cp library/theme/custom.js "$dir/theme/custom.js"
   mdbook build "$dir" --dest-dir "$ROOT/public/books/$id"
-done < <(python3 -c 'import json; d=json.load(open("library/books.json")); [print(b["id"] + "\t" + b["path"]) for b in d["books"]]')
+done <<< "$BOOKS_RAW"
 
 python3 scripts/validate.py
 

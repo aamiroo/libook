@@ -39,7 +39,7 @@
 
 html { direction: rtl; scroll-behavior: smooth; }
 body { background: var(--reader-bg); color: var(--reader-text); }
-.content, #sidebar, .page-wrapper { direction: rtl; text-align: right; }
+.content, #mdbook-sidebar, .sidebar, .page-wrapper { direction: rtl; text-align: right; }
 
 /* Reading surface */
 .content main {
@@ -196,7 +196,7 @@ a:hover { color: var(--reader-accent); }
 .content main figcaption { color: var(--reader-muted); font-size: .88rem; text-align: center; }
 
 /* mdBook sidebar */
-#sidebar {
+#mdbook-sidebar, .sidebar {
   border-left: 1px solid var(--reader-border);
   background: var(--reader-paper);
   box-shadow: 4px 0 22px rgba(20, 40, 30, .025);
@@ -235,13 +235,13 @@ a:hover { color: var(--reader-accent); }
 }
 
 /* Top toolbar and chapter navigation */
-#menu-bar {
+#mdbook-menu-bar, .menu-bar {
   border-bottom: 1px solid var(--reader-border);
   background: var(--reader-paper);
   box-shadow: 0 2px 12px rgba(20, 40, 30, .035);
 }
-#menu-bar .icon-button { color: var(--reader-muted); }
-#menu-bar .icon-button:hover { color: var(--reader-accent-strong); }
+#mdbook-menu-bar .icon-button, .menu-bar .icon-button { color: var(--reader-muted); }
+#mdbook-menu-bar .icon-button:hover, .menu-bar .icon-button:hover { color: var(--reader-accent-strong); }
 .nav-chapters { direction: ltr; gap: .8rem; }
 .nav-chapters .nav-chapter {
   padding: .65rem .9rem;
@@ -255,14 +255,14 @@ a:hover { color: var(--reader-accent); }
 .nav-chapters .nav-chapter:hover { border-color: var(--reader-accent); background: var(--reader-accent-soft); text-decoration: none; }
 
 /* Search */
-#searchbar {
+#mdbook-searchbar, #searchbar {
   direction: rtl;
   border: 1px solid var(--reader-border);
   border-radius: 9px;
   background: var(--reader-bg);
   font-family: 'Vazirmatn', Tahoma, sans-serif;
 }
-#searchbar:focus { border-color: var(--reader-accent); }
+#mdbook-searchbar:focus, #searchbar:focus { border-color: var(--reader-accent); }
 mark { border-radius: 3px; background: #ffedb5; color: #5b4511; }
 
 /* Reading progress and back-to-top controls */
@@ -328,7 +328,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 @media print {
   body, .content main { background: #fff !important; color: #000 !important; }
   .content main { max-width: none; margin: 0; padding: 0; border: 0; box-shadow: none; }
-  #sidebar, #menu-bar, .nav-chapters, #dwl-progress, #dwl-top-btn { display: none !important; }
+  #mdbook-sidebar, .sidebar, #mdbook-menu-bar, .menu-bar, .nav-chapters, #dwl-progress, #dwl-top-btn { display: none !important; }
   .content main pre { white-space: pre-wrap; border: 1px solid #aaa; background: #f5f5f5 !important; box-shadow: none; }
   .content main pre code { color: #000 !important; }
   a { color: #000 !important; text-decoration: none; }
