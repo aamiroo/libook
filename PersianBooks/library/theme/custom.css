@@ -13,8 +13,9 @@
   --reader-text: #26332c;
   --reader-muted: #68766e;
   --reader-border: #e1e8e3;
-  --reader-code-bg: #111b18;
-  --reader-code-text: #e1eee7;
+  --reader-code-bg: #eef2ef;
+  --reader-code-text: #1f2d27;
+  --reader-code-border: #d7e2db;
   --reader-note: #f0f5f2;
   --reader-warning: #fff6e6;
   --reader-shadow: 0 8px 28px rgba(27, 49, 37, .055);
@@ -30,8 +31,9 @@
   --reader-text: #e0e8e4;
   --reader-muted: #a0b0aa;
   --reader-border: #2a3945;
-  --reader-code-bg: #0b1118;
-  --reader-code-text: #dcebe3;
+  --reader-code-bg: #24312d;
+  --reader-code-text: #dce8e1;
+  --reader-code-border: #355047;
   --reader-note: #1d2b35;
   --reader-warning: #352c1d;
   --reader-shadow: 0 8px 28px rgba(0, 0, 0, .16);
@@ -115,10 +117,10 @@ a:hover { color: var(--reader-accent); }
   overflow-x: auto;
   margin: 1.6rem 0;
   padding: 1.35rem 1.25rem !important;
-  border: 1px solid #263a32;
+  border: 1px solid var(--reader-code-border, #d7e2db);
   border-radius: 12px;
   background: var(--reader-code-bg) !important;
-  box-shadow: 0 8px 22px rgba(0, 0, 0, .10);
+  box-shadow: 0 2px 10px rgba(20, 40, 30, .04);
   line-height: 1.75;
   tab-size: 4;
 }
@@ -130,14 +132,21 @@ a:hover { color: var(--reader-accent); }
   font-size: .86rem;
   unicode-bidi: isolate;
 }
+.content main pre ::selection {
+  background: color-mix(in srgb, var(--reader-accent) 22%, transparent);
+  color: inherit;
+}
 .content main pre > .buttons { top: .55rem; right: .55rem; }
 .content main pre > .buttons button {
-  border: 1px solid rgba(255,255,255,.13);
+  border: 1px solid var(--reader-code-border, #d7e2db);
   border-radius: 7px;
-  background: rgba(255,255,255,.08);
-  color: #d6e5dc;
+  background: color-mix(in srgb, var(--reader-paper) 72%, transparent);
+  color: var(--reader-code-text);
 }
-.content main pre > .buttons button:hover { background: rgba(255,255,255,.16); }
+.content main pre > .buttons button:hover {
+  background: color-mix(in srgb, var(--reader-accent-soft) 85%, var(--reader-paper));
+  color: var(--reader-accent-strong);
+}
 
 /* Lists */
 .content main ul, .content main ol { padding-right: 1.65rem; padding-left: 0; }
