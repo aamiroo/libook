@@ -1,9 +1,9 @@
 [book]
-title = "مرجع سریع نحو پایتون"
+title = "The Python Quick Syntax Reference"
 authors = ["Gregory Walters"]
-description = "راهنمای فارسی و تدوین‌شده برای مرور نحو پایتون، متغیرها، عملگرها، رشته‌ها، ساختارهای داده، توابع، کتابخانه‌ها و کلاس‌ها"
-language = "fa"
-text-direction = "rtl"
+description = "The Python Quick Syntax Reference by Gregory Walters."
+language = "en"
+text-direction = "ltr"
 src = "src"
 
 [output.html]
@@ -11,23 +11,6 @@ default-theme = "light"
 preferred-dark-theme = "navy"
 additional-css = ["theme/custom.css"]
 additional-js = ["theme/custom.js"]
-mathjax-support = false
-no-section-label = false
-
-[output.html.fold]
-enable = true
-level = 1
-
-[output.html.playground]
-runnable = false
 
 [output.html.search]
 enable = true
-limit-results = 25
-teaser-word-count = 25
-use-boolean-and = true
-boost-title = 2
-boost-hierarchy = 1
-boost-paragraph = 1
-expand = true
-heading-split-level = 2

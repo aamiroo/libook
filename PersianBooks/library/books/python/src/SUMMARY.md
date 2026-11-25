@@ -1,14 +1,16 @@
-# فهرست
+# Summary
 
-- [پیشگفتار](./00-preface.md)
-- [فصل ۱: سلام پایتون](./01-hello-python.md)
-- [فصل ۲: متغیرها و نوع داده](./02-variables.md)
-- [فصل ۳: عملگرها](./03-operators.md)
-- [فصل ۴: رشته‌ها](./04-strings.md)
-- [فصل ۵: دستورهای شرطی و جریان کنترل](./05-control-flow.md)
-- [فصل ۶: ساختارهای داده](./06-data-structures.md)
-- [فصل ۷: واژه‌های کلیدی و نویسه‌های گریز](./07-keywords.md)
-- [فصل ۸: توابع](./08-functions.md)
-- [فصل ۹: کتابخانه‌ها و ماژول‌های استاندارد](./09-libraries.md)
-- [فصل ۱۰: کلاس‌ها و شیءها](./10-classes.md)
-- [منابع و نسبت‌دهی محتوا](./92-source-attribution.md)
+[Introduction](./README.md)
+
+- [Chapter 1: Hello Python](./chapter-01.md)
+- [Chapter 2: Variables](./chapter-02.md)
+- [Chapter 3: Operators](./chapter-03.md)
+- [Chapter 4: Strings](./chapter-04.md)
+- [Chapter 5: Conditional Statements](./chapter-05.md)
+- [Chapter 6: Data Structures](./chapter-06.md)
+- [Chapter 7: Keywords](./chapter-07.md)
+- [Chapter 8: Functions](./chapter-08.md)
+- [Chapter 9: Libraries](./chapter-09.md)
+- [Chapter 10: Classes](./chapter-10.md)
+
+[Source and attribution](./source-attribution.md)
