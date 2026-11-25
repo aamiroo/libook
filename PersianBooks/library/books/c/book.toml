@@ -1,0 +1,16 @@
+[book]
+title = "C Quick Syntax Reference"
+authors = ["Mikael Olsson"]
+description = "A condensed code and syntax reference for the C programming language."
+language = "en"
+text-direction = "ltr"
+src = "src"
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"
+additional-css = ["mdbook-admonish.css", "theme/custom.css"]
+additional-js = ["theme/custom.js"]
+
+[preprocessor.compat]
+command = "python3 scripts/mdbook-compat-preprocess.py"

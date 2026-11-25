@@ -2,7 +2,7 @@
   "version": 1,
   "library": {
     "title": "کتابخانه دیجیتال فارسی",
-    "description": "مجموعه‌ای از کتاب‌های فارسی در زمینهٔ فناوری و دانش عمومی.",
+    "description": "مجموعه‌ای از کتاب‌های فارسی و انگلیسی در زمینهٔ فناوری و دانش عمومی.",
     "language": "fa",
     "direction": "rtl"
   },
@@ -58,6 +58,31 @@
       "cover": "cover.jpg",
       "authors": [
         "Gregory Walters"
+      ]
+    },
+    {
+      "id": "c",
+      "title": "C Quick Syntax Reference",
+      "subtitle": "مرجع فشردهٔ نحو زبان C",
+      "description": "مرجعی فصل‌به‌فصل برای زبان برنامه‌نویسی C؛ از مبانی، متغیرها و عملگرها تا اشاره‌گرها، آرایه‌ها، توابع، مدیریت حافظه، کتابخانهٔ استاندارد و ویژگی‌های مدرن C.",
+      "language": "en",
+      "direction": "ltr",
+      "status": "published",
+      "topics": [
+        "زبان C",
+        "برنامه‌نویسی",
+        "اشاره‌گرها",
+        "مدیریت حافظه",
+        "کتابخانهٔ استاندارد"
+      ],
+      "sources": [
+        "C Quick Syntax Reference — Mikael Olsson"
+      ],
+      "path": "library/books/c",
+      "engine": "mdbook",
+      "output": "book",
+      "authors": [
+        "Mikael Olsson"
       ]
     }
   ]

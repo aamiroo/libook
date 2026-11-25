@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import re
 import sys
+import tomllib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -36,12 +37,17 @@ def check_book(book: dict) -> None:
     if not toml.exists():
         fail(f"[{bid}] missing book.toml")
         return
-    cfg = toml.read_text(encoding="utf-8")
-    if 'language = "fa"' not in cfg or 'text-direction = "rtl"' not in cfg:
-        fail(f"[{bid}] book.toml must set language=fa and text-direction=rtl")
+    cfg = tomllib.loads(toml.read_text(encoding="utf-8"))
+    book_cfg = cfg.get("book", {})
+    html_cfg = cfg.get("output", {}).get("html", {})
+    language = book_cfg.get("language")
+    direction = book_cfg.get("text-direction", "ltr")
+    if not language or direction not in {"ltr", "rtl"}:
+        fail(f"[{bid}] book.toml must define a language and a valid text-direction")
     else:
-        ok(f"[{bid}] mdBook RTL configuration")
-    if 'additional-css = ["theme/custom.css"]' not in cfg:
+        ok(f"[{bid}] mdBook language/direction: {language}/{direction}")
+    additional_css = html_cfg.get("additional-css", [])
+    if "theme/custom.css" not in additional_css:
         fail(f"[{bid}] does not use the shared reader theme")
     else:
         ok(f"[{bid}] shared reader theme configured")
@@ -95,10 +101,11 @@ def check_book(book: dict) -> None:
         fail(f"[{bid}] build output missing: {built_index.relative_to(ROOT)}")
     else:
         html = built_index.read_text(encoding="utf-8", errors="replace")
-        if 'dir="rtl"' not in html and "direction: rtl" not in html:
-            fail(f"[{bid}] built HTML has no RTL marker")
+        direction_marker = f'dir="{direction}"'
+        if direction_marker not in html and f"direction: {direction}" not in html:
+            fail(f"[{bid}] built HTML does not match configured direction ({direction})")
         else:
-            ok(f"[{bid}] built HTML has RTL marker")
+            ok(f"[{bid}] built HTML direction matches {direction}")
         search_indexes = list(built.glob("searchindex*.js")) + list(built.glob("searchindex*.json"))
         if not search_indexes:
             fail(f"[{bid}] search index missing")
