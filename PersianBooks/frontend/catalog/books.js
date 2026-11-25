@@ -1,6 +1,6 @@
 window.PERSIAN_BOOKS = {
   "library": {
-    "title": "کتابخانه دیجیتال فارسی",
+    "title": "کتابخانه دیجیتال",
     "description": "مجموعه‌ای از کتاب‌های فارسی در زمینهٔ فناوری و دانش عمومی.",
     "language": "fa",
     "direction": "rtl"

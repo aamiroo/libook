@@ -144,13 +144,13 @@ def main() -> None:
     <button type="button" data-view-mode="grid" aria-pressed="true">نمای شبکه‌ای</button>
     <button type="button" data-view-mode="list" aria-pressed="false">نمای فهرستی</button>
   </div>
-  <span class="catalog-count" data-catalog-count>{len(books)} کتاب</span>
+  <span class="catalog-count" data-catalog-count role="status" aria-live="polite">{len(books)} کتاب</span>
 </div>
 
 <div class="book-grid" data-book-grid>
 {cards}
 </div>
-<p class="catalog-empty" data-catalog-empty hidden>کتابی با این عبارت پیدا نشد.</p>
+<p class="catalog-empty" data-catalog-empty role="status" aria-live="polite" hidden></p>
 '''
     (CATALOG_SRC / "catalog.md").write_text(catalog, encoding="utf-8")
     print(f"generated mdBook catalog for {len(books)} book(s)")

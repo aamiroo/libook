@@ -8,7 +8,7 @@
     <button type="button" data-view-mode="grid" aria-pressed="true">نمای شبکه‌ای</button>
     <button type="button" data-view-mode="list" aria-pressed="false">نمای فهرستی</button>
   </div>
-  <span class="catalog-count" data-catalog-count>3 کتاب</span>
+  <span class="catalog-count" data-catalog-count role="status" aria-live="polite">3 کتاب</span>
 </div>
 
 <div class="book-grid" data-book-grid>
@@ -37,4 +37,4 @@
   <a class="book-card__action" href="books/c.html">مشاهدهٔ کتاب <span aria-hidden="true">←</span></a>
 </article>
 </div>
-<p class="catalog-empty" data-catalog-empty hidden>کتابی با این عبارت پیدا نشد.</p>
+<p class="catalog-empty" data-catalog-empty role="status" aria-live="polite" hidden></p>

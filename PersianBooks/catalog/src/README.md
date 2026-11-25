@@ -1,6 +1,6 @@
 <div class="library-hero">
-  <div class="library-hero__eyebrow">PERSIAN DIGITAL LIBRARY</div>
-  <h1>کتابخانهٔ دیجیتال فارسی</h1>
+  <div class="library-hero__eyebrow">DIGITAL LIBRARY</div>
+  <h1>کتابخانه دیجیتال</h1>
   <p>مجموعه‌ای از کتاب‌های فارسی برای یادگیری، کشف و مطالعه؛ با محیطی یکپارچه و ساده.</p>
   <a class="library-primary-link" href="catalog.html">مشاهدهٔ همهٔ کتاب‌ها <span aria-hidden="true">←</span></a>
 </div>

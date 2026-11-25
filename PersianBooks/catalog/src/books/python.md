@@ -5,7 +5,7 @@
   <div>
     <p class="book-card__subtitle">تدوین فارسی بر پایهٔ The Python Quick Syntax Reference</p>
     <p>راهنمای فارسی برای مرور سریع مبانی و نحو پایتون؛ از اجرای برنامه و متغیرها تا ساختارهای داده، توابع، کتابخانه‌ها و کلاس‌ها. محتوای منبع قدیمی با مثال‌های Python 3 بازنویسی و نکته‌های تاریخی مشخص شده‌اند.</p>
-    <p class="book-detail__meta">نویسنده: Gregory Walters · زبان: fa · وضعیت: منتشرشده</p>
+    <p class="book-detail__meta">نویسنده: Gregory Walters · زبان: en · وضعیت: منتشرشده</p>
     <div class="book-detail__topics"><span class="book-topic">پایتون</span><span class="book-topic">برنامه‌نویسی</span><span class="book-topic">نحو</span><span class="book-topic">ساختار داده</span><span class="book-topic">توابع</span><span class="book-topic">شیءگرایی</span></div>
     <div class="book-detail__actions">
       <a class="library-primary-link" href="python/index.html">شروع مطالعه <span aria-hidden="true">←</span></a>

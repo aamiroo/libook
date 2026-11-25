@@ -4,6 +4,75 @@
 
   if (document.getElementById('dwl-progress')) return;
 
+  /* mdBook 0.5.4 indexes English-only tokens and drops Persian. Restore
+     full-text results from mdBook's own index store and result elements. */
+  function patchNonAsciiSearch() {
+    var bar = document.getElementById('mdbook-searchbar');
+    if (!bar) return;
+    var attempts = 0;
+    var norm = function (value) {
+      return String(value || '')
+        .replace(/[\u0640\u200b\u200c\u200d\ufeff]/g, '')
+        .replace(/ي/g, 'ی').replace(/ك/g, 'ک')
+        .toLocaleLowerCase('fa');
+    };
+    var render = function (query, finalPass) {
+      var search = window.search || {};
+      var docs = search.index && search.index.documentStore && search.index.documentStore.docs;
+      if (!docs) {
+        if (attempts++ < 40) window.setTimeout(function () { render(query, finalPass); }, 100);
+        return;
+      }
+      var terms = norm(query).trim().split(/\s+/).filter(Boolean);
+      var matched = Object.keys(docs).filter(function (id) {
+        var doc = docs[id];
+        var hay = norm([doc.title, doc.breadcrumbs, doc.body].join(' '));
+        return terms.every(function (term) { return hay.indexOf(term) !== -1; });
+      }).slice(0, (search.results_options && search.results_options.limit_results) || 30);
+
+      var list = document.getElementById('mdbook-searchresults');
+      var outer = document.getElementById('mdbook-searchresults-outer');
+      var header = document.getElementById('mdbook-searchresults-header');
+      if (!list || !outer || !header) return;
+      list.textContent = '';
+      matched.forEach(function (id, index) {
+        var doc = docs[id];
+        var url = (search.doc_urls[id] || '').split('#');
+        var li = document.createElement('li');
+        var link = document.createElement('a');
+        link.href = (window.path_to_root || '') + url[0]
+          + '?highlight=' + encodeURIComponent(query).replace(/'/g, '%27')
+          + (url[1] ? '#' + url[1] : '');
+        link.textContent = doc.breadcrumbs || doc.title || url[0];
+        link.setAttribute('aria-details', 'fallback-teaser_' + index);
+        var teaser = document.createElement('span');
+        teaser.className = 'teaser';
+        teaser.id = 'fallback-teaser_' + index;
+        teaser.setAttribute('aria-label', 'Search Result Teaser');
+        teaser.textContent = String(doc.body || '').replace(/\s+/g, ' ').slice(0, 220);
+        li.appendChild(link);
+        li.appendChild(teaser);
+        list.appendChild(li);
+      });
+      var noun = matched.length === 1 ? ' search result for ' : ' search results for ';
+      header.textContent = matched.length
+        ? matched.length + noun + "'" + query + "':"
+        : "No search results for '" + query + "'.";
+      outer.classList.toggle('hidden', matched.length === 0);
+      if (!finalPass) window.setTimeout(function () { render(query, true); }, 350);
+    };
+    bar.addEventListener('keyup', function () {
+      var query = bar.value.trim();
+      if (query && /[^\x00-\x7F]/.test(query)) render(query);
+    });
+    var initial = new URLSearchParams(window.location.search).get('search');
+    if (initial && /[^\x00-\x7F]/.test(initial)) {
+      bar.value = initial;
+      render(initial);
+    }
+  }
+  patchNonAsciiSearch();
+
   /* Transcribed PDF examples are plain <p> elements containing real newlines.
      Mark only line-shaped, code-like paragraphs so CSS can frame them. */
   function normalizeCodeParagraphs() {
@@ -60,7 +129,8 @@
   }
 
   topButton.addEventListener('click', function () {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
   });
 
   window.addEventListener('scroll', requestUpdate, { passive: true });
