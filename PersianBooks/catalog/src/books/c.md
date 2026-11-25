@@ -1,7 +1,7 @@
 # C Quick Syntax Reference
 
 <div class="book-detail">
-  <div class="book-detail__cover"><span aria-hidden="true">کتاب</span></div>
+  <div class="book-detail__cover"><img src="../covers/c-cover.jpg" alt="جلد C Quick Syntax Reference"></div>
   <div>
     <p class="book-card__subtitle">مرجع فشردهٔ نحو زبان C</p>
     <p>مرجعی فصل‌به‌فصل برای زبان برنامه‌نویسی C؛ از مبانی، متغیرها و عملگرها تا اشاره‌گرها، آرایه‌ها، توابع، مدیریت حافظه، کتابخانهٔ استاندارد و ویژگی‌های مدرن C.</p>

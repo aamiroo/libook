@@ -81,6 +81,7 @@
       "path": "library/books/c",
       "engine": "mdbook",
       "output": "book",
+      "cover": "cover.jpg",
       "authors": [
         "Mikael Olsson"
       ]

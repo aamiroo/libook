@@ -29,7 +29,7 @@
   <a class="book-card__action" href="books/python.html">مشاهدهٔ کتاب <span aria-hidden="true">←</span></a>
 </article>
 <article class="book-card" data-book-card>
-  <a class="book-card__cover" href="books/c.html" aria-label="مشاهدهٔ C Quick Syntax Reference"><span aria-hidden="true">کتاب</span></a>
+  <a class="book-card__cover" href="books/c.html" aria-label="مشاهدهٔ C Quick Syntax Reference"><img src="covers/c-cover.jpg" alt="جلد C Quick Syntax Reference"></a>
   <h2><a href="books/c.html">C Quick Syntax Reference</a></h2>
   <p class="book-card__subtitle">مرجع فشردهٔ نحو زبان C</p>
   <p class="book-card__description">مرجعی فصل‌به‌فصل برای زبان برنامه‌نویسی C؛ از مبانی، متغیرها و عملگرها تا اشاره‌گرها، آرایه‌ها، توابع، مدیریت حافظه، کتابخانهٔ استاندارد و ویژگی‌های مدرن C.</p>
