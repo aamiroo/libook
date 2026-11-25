@@ -8,7 +8,7 @@
     <button type="button" data-view-mode="grid" aria-pressed="true">نمای شبکه‌ای</button>
     <button type="button" data-view-mode="list" aria-pressed="false">نمای فهرستی</button>
   </div>
-  <span class="catalog-count" data-catalog-count>2 کتاب</span>
+  <span class="catalog-count" data-catalog-count>3 کتاب</span>
 </div>
 
 <div class="book-grid" data-book-grid>
@@ -27,6 +27,14 @@
   <p class="book-card__description">راهنمای فارسی برای مرور سریع مبانی و نحو پایتون؛ از اجرای برنامه و متغیرها تا ساختارهای داده، توابع، کتابخانه‌ها و کلاس‌ها. محتوای منبع قدیمی با مثال‌های Python 3 بازنویسی و نکته‌های تاریخی مشخص شده‌اند.</p>
   <div class="book-card__topics"><span class="book-topic">پایتون</span><span class="book-topic">برنامه‌نویسی</span><span class="book-topic">نحو</span><span class="book-topic">ساختار داده</span><span class="book-topic">توابع</span><span class="book-topic">شیءگرایی</span></div>
   <a class="book-card__action" href="books/python.html">مشاهدهٔ کتاب <span aria-hidden="true">←</span></a>
+</article>
+<article class="book-card" data-book-card>
+  <a class="book-card__cover" href="books/c.html" aria-label="مشاهدهٔ C Quick Syntax Reference"><span aria-hidden="true">کتاب</span></a>
+  <h2><a href="books/c.html">C Quick Syntax Reference</a></h2>
+  <p class="book-card__subtitle">مرجع فشردهٔ نحو زبان C</p>
+  <p class="book-card__description">مرجعی فصل‌به‌فصل برای زبان برنامه‌نویسی C؛ از مبانی، متغیرها و عملگرها تا اشاره‌گرها، آرایه‌ها، توابع، مدیریت حافظه، کتابخانهٔ استاندارد و ویژگی‌های مدرن C.</p>
+  <div class="book-card__topics"><span class="book-topic">زبان C</span><span class="book-topic">برنامه‌نویسی</span><span class="book-topic">اشاره‌گرها</span><span class="book-topic">مدیریت حافظه</span><span class="book-topic">کتابخانهٔ استاندارد</span></div>
+  <a class="book-card__action" href="books/c.html">مشاهدهٔ کتاب <span aria-hidden="true">←</span></a>
 </article>
 </div>
 <p class="catalog-empty" data-catalog-empty hidden>کتابی با این عبارت پیدا نشد.</p>
