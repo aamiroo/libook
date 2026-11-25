@@ -1,6 +1,6 @@
 /*
- * Persian reader theme for mdBook
- * Focus: calm editorial layout, readable RTL typography, clear navigation.
+ * Reader theme for mdBook
+ * Direction and typography follow each book's language/text-direction.
  */
 @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;450;500;550;600;650;700;750;800&family=Fira+Code:wght@400;500;600&display=swap');
 
@@ -20,6 +20,10 @@
   --reader-warning: #fff6e6;
   --reader-shadow: 0 8px 28px rgba(27, 49, 37, .055);
   --reader-radius: 14px;
+  --reader-font: 'Vazirmatn', Tahoma, sans-serif;
+  --reader-line-height: 2.05;
+  --reader-quote-radius: 0 9px 9px 0;
+  --reader-sidebar-shadow: 4px 0 22px rgba(20, 40, 30, .025);
 }
 
 .navy {
@@ -39,9 +43,16 @@
   --reader-shadow: 0 8px 28px rgba(0, 0, 0, .16);
 }
 
-html { direction: rtl; scroll-behavior: smooth; }
+/* English books get LTR typography; mdBook supplies direction from book.toml. */
+html[dir="ltr"] {
+  --reader-font: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --reader-line-height: 1.75;
+  --reader-quote-radius: 9px 0 0 9px;
+  --reader-sidebar-shadow: -4px 0 22px rgba(20, 40, 30, .025);
+}
+
+html { scroll-behavior: smooth; }
 body { background: var(--reader-bg); color: var(--reader-text); }
-.content, #mdbook-sidebar, .sidebar, .page-wrapper { direction: rtl; text-align: right; }
 
 /* Reading surface */
 .content main {
@@ -53,10 +64,10 @@ body { background: var(--reader-bg); color: var(--reader-text); }
   border-radius: 18px;
   box-shadow: var(--reader-shadow);
   color: var(--reader-text);
-  font-family: 'Vazirmatn', Tahoma, sans-serif;
+  font-family: var(--reader-font);
   font-size: 1.02rem;
   font-weight: 400;
-  line-height: 2.05;
+  line-height: var(--reader-line-height);
 }
 
 .content main > *:first-child { margin-top: 0; }
@@ -66,10 +77,10 @@ body { background: var(--reader-bg); color: var(--reader-text); }
 
 h1, h2, h3, h4, h5, h6 {
   color: var(--reader-text);
-  font-family: 'Vazirmatn', Tahoma, sans-serif;
+  font-family: var(--reader-font);
   font-weight: 750;
   line-height: 1.65;
-  text-align: right;
+  text-align: start;
   scroll-margin-top: 2rem;
 }
 .content main h1 {
@@ -82,8 +93,8 @@ h1, h2, h3, h4, h5, h6 {
 }
 .content main h2 {
   margin: 2.7em 0 .8em;
-  padding-right: .85rem;
-  border-right: 3px solid var(--reader-accent);
+  padding-inline-start: .85rem;
+  border-inline-start: 3px solid var(--reader-accent);
   font-size: 1.42rem;
 }
 .content main h3 { margin: 2em 0 .55em; color: var(--reader-accent-strong); font-size: 1.17rem; }
@@ -114,6 +125,7 @@ a:hover { color: var(--reader-accent); }
 .content main pre {
   direction: ltr;
   text-align: left;
+  max-width: 100%;
   overflow-x: auto;
   margin: 1.6rem 0;
   padding: 1.35rem 1.25rem !important;
@@ -149,8 +161,8 @@ a:hover { color: var(--reader-accent); }
 }
 
 /* Lists */
-.content main ul, .content main ol { padding-right: 1.65rem; padding-left: 0; }
-.content main li { padding-right: .15rem; margin: .42em 0; }
+.content main ul, .content main ol { padding-inline-start: 1.65rem; padding-inline-end: 0; }
+.content main li { padding-inline-start: .15rem; margin: .42em 0; }
 .content main li::marker { color: var(--reader-accent); font-weight: 700; }
 .content main li > p { margin: .45em 0; }
 
@@ -159,8 +171,8 @@ a:hover { color: var(--reader-accent); }
   margin: 1.7rem 0;
   padding: .8rem 1.2rem;
   border: 0;
-  border-right: 3px solid var(--reader-accent);
-  border-radius: 0 9px 9px 0;
+  border-inline-start: 3px solid var(--reader-accent);
+  border-radius: var(--reader-quote-radius);
   background: var(--reader-note);
   color: var(--reader-muted);
 }
@@ -172,7 +184,7 @@ a:hover { color: var(--reader-accent); }
 .content main table {
   display: table;
   width: 100%;
-  direction: rtl;
+  direction: inherit;
   border-collapse: separate;
   border-spacing: 0;
   overflow: hidden;
@@ -182,13 +194,13 @@ a:hover { color: var(--reader-accent); }
 }
 .content main th, .content main td {
   padding: .7rem .85rem;
-  border-left: 1px solid var(--reader-border);
+  border-inline-end: 1px solid var(--reader-border);
   border-bottom: 1px solid var(--reader-border);
-  text-align: right;
+  text-align: start;
 }
 .content main th { background: var(--reader-accent-soft); color: var(--reader-accent-strong); font-weight: 700; }
 .content main tr:last-child td { border-bottom: 0; }
-.content main td:last-child, .content main th:last-child { border-left: 0; }
+.content main td:last-child, .content main th:last-child { border-inline-end: 0; }
 .content main tr:nth-child(even) td { background: color-mix(in srgb, var(--reader-note) 48%, transparent); }
 
 /* Images */
@@ -206,18 +218,17 @@ a:hover { color: var(--reader-accent); }
 
 /* mdBook sidebar */
 #mdbook-sidebar, .sidebar {
-  border-left: 1px solid var(--reader-border);
+  border-inline-start: 1px solid var(--reader-border);
   background: var(--reader-paper);
-  box-shadow: 4px 0 22px rgba(20, 40, 30, .025);
+  box-shadow: var(--reader-sidebar-shadow);
 }
 .sidebar-scrollbox {
-  direction: rtl;
   padding: 1rem .8rem 2rem;
-  font-family: 'Vazirmatn', Tahoma, sans-serif;
+  font-family: var(--reader-font);
   font-size: .88rem;
   line-height: 1.8;
 }
-.sidebar-scrollbox .chapter { padding-right: 0; }
+.sidebar-scrollbox .chapter { padding-inline-start: 0; }
 .sidebar-scrollbox .chapter li { margin: .18rem 0; }
 .sidebar-scrollbox .chapter li a {
   display: block;
@@ -239,8 +250,8 @@ a:hover { color: var(--reader-accent); }
   font-weight: 700;
 }
 .sidebar-scrollbox .chapter .section {
-  padding-right: .75rem;
-  border-right: 1px solid var(--reader-border);
+  padding-inline-start: .75rem;
+  border-inline-start: 1px solid var(--reader-border);
 }
 
 /* Top toolbar and chapter navigation */
@@ -258,18 +269,17 @@ a:hover { color: var(--reader-accent); }
   border-radius: 9px;
   background: var(--reader-paper);
   color: var(--reader-muted);
-  font-family: 'Vazirmatn', Tahoma, sans-serif;
+  font-family: var(--reader-font);
   transition: border-color .15s ease, background .15s ease;
 }
 .nav-chapters .nav-chapter:hover { border-color: var(--reader-accent); background: var(--reader-accent-soft); text-decoration: none; }
 
 /* Search */
 #mdbook-searchbar, #searchbar {
-  direction: rtl;
   border: 1px solid var(--reader-border);
   border-radius: 9px;
   background: var(--reader-bg);
-  font-family: 'Vazirmatn', Tahoma, sans-serif;
+  font-family: var(--reader-font);
 }
 #mdbook-searchbar:focus, #searchbar:focus { border-color: var(--reader-accent); }
 mark { border-radius: 3px; background: #ffedb5; color: #5b4511; }
@@ -279,7 +289,7 @@ mark { border-radius: 3px; background: #ffedb5; color: #5b4511; }
   position: fixed;
   z-index: 9999;
   top: 0;
-  right: 0;
+  inset-inline-start: 0;
   height: 3px;
   width: 0;
   background: var(--reader-accent);
@@ -289,7 +299,7 @@ mark { border-radius: 3px; background: #ffedb5; color: #5b4511; }
 #dwl-top-btn {
   position: fixed;
   z-index: 9998;
-  left: 1.4rem;
+  inset-inline-start: 1.4rem;
   bottom: 1.4rem;
   display: none;
   width: 42px;
@@ -323,7 +333,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
     padding: 1.35rem 1.05rem 2rem;
     border-radius: 12px;
     font-size: .96rem;
-    line-height: 1.95;
+    line-height: var(--reader-line-height);
   }
   .content main h1 { font-size: 1.55rem; }
   .content main h2 { margin-top: 2.1em; font-size: 1.25rem; }
@@ -331,7 +341,83 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   .content main pre code { font-size: .78rem; }
   .content main table { min-width: 560px; }
   .nav-chapters { padding-inline: .6rem; }
-  #dwl-top-btn { left: .8rem; bottom: .8rem; width: 38px; height: 38px; }
+  #dwl-top-btn { inset-inline-start: .8rem; bottom: .8rem; width: 38px; height: 38px; }
+}
+
+/* English (LTR) presentation. mdBook only mirrors chrome for dir="rtl",
+   so mirror those pieces explicitly while text stays LTR. */
+html[dir="ltr"] .content main { font-size: 1.02em; }
+html[dir="ltr"] .content main h1 { font-size: clamp(1.7em, 3vw, 2.2em); line-height: 1.25; letter-spacing: -.02em; }
+html[dir="ltr"] .content main h2 { font-size: 1.45em; line-height: 1.35; }
+html[dir="ltr"] .content main h3 { font-size: 1.17em; line-height: 1.35; }
+html[dir="ltr"] .content main h4 { font-size: 1.05em; line-height: 1.4; }
+/* mdBook adds 1rem padding to code and absolutely positioned copy buttons;
+   reserve top space on the pre and clear the nested padding to avoid overlap. */
+html[dir="ltr"] .content main pre {
+  padding: 4.2rem 1.15rem 1.15rem !important;
+  line-height: 1.6;
+}
+html[dir="ltr"] .content main pre > code {
+  display: block;
+  padding: 0;
+  white-space: pre;
+}
+html[dir="ltr"] .content main pre > .buttons { top: .35rem; right: .35rem; }
+html[dir="ltr"] .content main pre > .buttons button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: .15rem .35rem;
+  font-size: 1.2rem;
+  line-height: 0;
+}
+html[dir="ltr"] .content main pre > .buttons button.clip-button { padding: .15rem .35rem; }
+html[dir="ltr"] .content main pre code,
+html[dir="ltr"] .content main pre .hljs { font-size: .88em; }
+html[dir="ltr"] .content main table { font-size: .95em; }
+html[dir="ltr"] .sidebar-scrollbox { font-size: .9em; }
+html[dir="ltr"] .nav-chapters .nav-chapter { padding: .65em .9em; }
+
+/* Sidebar on the right, reading content on the left. */
+html[dir="ltr"] .sidebar { left: auto; right: 0; }
+html[dir="ltr"] .sidebar .sidebar-resize-handle {
+  left: calc(var(--sidebar-resize-indicator-width) * -1);
+  right: auto;
+}
+html[dir="ltr"] #mdbook-sidebar-toggle-anchor:not(:checked) ~ .sidebar {
+  transform: translateX(calc(var(--sidebar-width) + var(--sidebar-resize-indicator-width)));
+}
+html[dir="ltr"] #mdbook-sidebar-toggle-anchor:checked ~ .page-wrapper {
+  transform: translateX(calc(0px - var(--sidebar-width) - var(--sidebar-resize-indicator-width)));
+}
+@media only screen and (min-width: 620px) {
+  html[dir="ltr"] #mdbook-sidebar-toggle-anchor:checked ~ .page-wrapper {
+    transform: none;
+    margin-inline-start: 0;
+    margin-inline-end: calc(var(--sidebar-width) + var(--sidebar-resize-indicator-width));
+  }
+}
+
+/* Toolbar and chapter navigation follow the right-hand sidebar. */
+html[dir="ltr"] #mdbook-menu-bar { flex-direction: row-reverse; }
+html[dir="ltr"] .theme-popup { left: auto; right: 10px; }
+html[dir="ltr"] .previous { float: right; }
+html[dir="ltr"] .next { float: left; right: auto; left: var(--page-padding); }
+html[dir="ltr"] .nav-chapters.previous {
+  margin-inline-start: 0;
+  margin-inline-end: var(--sidebar-resize-indicator-width);
+}
+html[dir="ltr"] .nav-wide-wrapper .nav-chapters.previous {
+  right: calc(var(--sidebar-width) + var(--sidebar-resize-indicator-width) + var(--page-padding));
+}
+html[dir="ltr"]:not(.sidebar-visible) .nav-wide-wrapper .nav-chapters.previous {
+  right: var(--page-padding);
+}
+
+@media (max-width: 760px) {
+  html[dir="ltr"] .content main { font-size: .98em; }
+  html[dir="ltr"] .content main pre { padding: 4rem .8rem .8rem !important; }
+  html[dir="ltr"] .content main pre code { font-size: .84em; }
 }
 
 @media print {

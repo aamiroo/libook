@@ -10,10 +10,11 @@
   document.body.appendChild(progress);
 
   var topButton = document.createElement('button');
+  var english = document.documentElement.dir === 'ltr' || /^en\b/i.test(document.documentElement.lang);
   topButton.id = 'dwl-top-btn';
   topButton.type = 'button';
-  topButton.setAttribute('aria-label', 'بازگشت به ابتدای صفحه');
-  topButton.title = 'بازگشت به بالا';
+  topButton.setAttribute('aria-label', english ? 'Back to top' : 'بازگشت به ابتدای صفحه');
+  topButton.title = english ? 'Back to top' : 'بازگشت به بالا';
   topButton.textContent = '↑';
   document.body.appendChild(topButton);
 
