@@ -372,6 +372,30 @@ html[dir="ltr"] .content main pre > .buttons button {
   line-height: 0;
 }
 html[dir="ltr"] .content main pre > .buttons button.clip-button { padding: .15rem .35rem; }
+/* Pre blocks inside numbered explanations inherit list indentation; align them
+   with the rest of the code blocks without changing the Markdown structure. */
+html[dir="ltr"] .content main li > pre {
+  box-sizing: border-box;
+  width: calc(100% + 1.8rem);
+  max-width: calc(100% + 1.8rem);
+  margin-inline-start: -1.8rem;
+}
+/* Some PDF-transcribed examples are plain paragraphs with preserved newlines.
+   Give those lines the same visual boundary as real code blocks. */
+html[dir="ltr"] .content main p.reader-code-paragraph {
+  white-space: pre;
+  overflow-x: auto;
+  margin: 1.6rem 0;
+  padding: 1.2rem 1.35rem;
+  border: 1px solid var(--reader-code-border);
+  border-radius: 12px;
+  background: var(--reader-code-bg);
+  color: var(--reader-code-text);
+  font-family: 'Fira Code', 'DejaVu Sans Mono', monospace;
+  font-size: .88em;
+  line-height: 1.6;
+  tab-size: 4;
+}
 html[dir="ltr"] .content main pre code,
 html[dir="ltr"] .content main pre .hljs { font-size: .88em; }
 html[dir="ltr"] .content main table { font-size: .95em; }
@@ -398,19 +422,22 @@ html[dir="ltr"] #mdbook-sidebar-toggle-anchor:checked ~ .page-wrapper {
   }
 }
 
-/* Toolbar and chapter navigation follow the right-hand sidebar. */
+/* Toolbar follows the right-hand sidebar; chapter arrows stay LTR.
+   mdBook emits correct prev/next hrefs; only placement was mirrored before. */
 html[dir="ltr"] #mdbook-menu-bar { flex-direction: row-reverse; }
 html[dir="ltr"] .theme-popup { left: auto; right: 10px; }
-html[dir="ltr"] .previous { float: right; }
-html[dir="ltr"] .next { float: left; right: auto; left: var(--page-padding); }
-html[dir="ltr"] .nav-chapters.previous {
-  margin-inline-start: 0;
-  margin-inline-end: var(--sidebar-resize-indicator-width);
-}
+html[dir="ltr"] .nav-chapters.previous { margin-inline: 0; }
+html[dir="ltr"] .mobile-nav-chapters.previous { float: left; }
+html[dir="ltr"] .mobile-nav-chapters.next { float: right; }
 html[dir="ltr"] .nav-wide-wrapper .nav-chapters.previous {
+  left: var(--page-padding);
+  right: auto;
+}
+html[dir="ltr"] .nav-wide-wrapper .nav-chapters.next {
+  left: auto;
   right: calc(var(--sidebar-width) + var(--sidebar-resize-indicator-width) + var(--page-padding));
 }
-html[dir="ltr"]:not(.sidebar-visible) .nav-wide-wrapper .nav-chapters.previous {
+html[dir="ltr"]:not(.sidebar-visible) .nav-wide-wrapper .nav-chapters.next {
   right: var(--page-padding);
 }
 
