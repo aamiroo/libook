@@ -1,0 +1,34 @@
+[book]
+title = "Dance with Linux"
+authors = ["Sahar Shaker"]
+description = "یادگیری گنو/لینوکس به روش سرگرم‌کننده — نسخهٔ mdBook، تبدیل‌شده از PDF اصلی"
+language = "fa"
+text-direction = "rtl"
+src = "src"
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"
+additional-css = ["theme/custom.css"]
+additional-js = ["theme/custom.js"]
+git-repository-url = ""
+mathjax-support = false
+no-section-label = false
+
+[output.html.fold]
+enable = true
+level = 1
+
+[output.html.playground]
+runnable = false
+
+[output.html.search]
+enable = true
+limit-results = 20
+teaser-word-count = 25
+use-boolean-and = true
+boost-title = 2
+boost-hierarchy = 1
+boost-paragraph = 1
+expand = true
+heading-split-level = 2

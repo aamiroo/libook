@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Consolas, monospace">
+  <defs>
+    <style>
+      .layer-user { fill: #fff6e5; stroke: #f5a524; stroke-width: 1.8; }
+      .layer-shell { fill: #eafbf3; stroke: #1fae6e; stroke-width: 1.8; }
+      .layer-kernel { fill: #1fae6e; stroke: #0e7a4c; stroke-width: 1.8; }
+      .layer-hw { fill: #16241d; stroke: #000; stroke-width: 1.8; }
+      .lbl { font-size: 20px; font-weight: bold; }
+      .lbl-dark { fill: #16241d; }
+      .lbl-light { fill: #ffffff; }
+      .sub { font-size: 13px; fill: #4c5f56; }
+      .sub-light { font-size: 13px; fill: #d8f3e4; }
+      .arrow { stroke: #4c5f56; stroke-width: 2; fill: none; marker-end: url(#arrowhead); }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#4c5f56"/>
+    </marker>
+  </defs>
+
+  <!-- User layer -->
+  <rect class="layer-user" x="60" y="20" width="520" height="70" rx="12"/>
+  <text class="lbl lbl-dark" x="320" y="52" text-anchor="middle">User (کاربر)</text>
+  <text class="sub" x="320" y="74" text-anchor="middle">شما، پشت کیبورد</text>
+
+  <line class="arrow" x1="320" y1="90" x2="320" y2="112"/>
+
+  <!-- Shell layer -->
+  <rect class="layer-shell" x="60" y="115" width="520" height="70" rx="12"/>
+  <text class="lbl lbl-dark" x="320" y="147" text-anchor="middle">Shell (bash)</text>
+  <text class="sub" x="320" y="169" text-anchor="middle">می‌خواند، تفسیر می‌کند، به کرنل می‌سپارد</text>
+
+  <line class="arrow" x1="320" y1="185" x2="320" y2="207"/>
+
+  <!-- Kernel layer -->
+  <rect class="layer-kernel" x="60" y="210" width="520" height="70" rx="12"/>
+  <text class="lbl lbl-light" x="320" y="242" text-anchor="middle">Kernel</text>
+  <text class="sub-light" x="320" y="264" text-anchor="middle">مدیریت پردازش، حافظه، فایل، دسترسی</text>
+
+  <line class="arrow" x1="320" y1="280" x2="320" y2="302"/>
+
+  <!-- Hardware layer -->
+  <rect class="layer-hw" x="60" y="305" width="520" height="70" rx="12"/>
+  <text class="lbl lbl-light" x="320" y="337" text-anchor="middle">Hardware</text>
+  <text class="sub-light" x="320" y="359" text-anchor="middle">CPU، RAM، دیسک، شبکه</text>
+</svg>

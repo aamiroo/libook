@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="Consolas, monospace">
+  <defs>
+    <style>
+      .node { fill: #eafbf3; stroke: #1fae6e; stroke-width: 1.6; }
+      .rootnode { fill: #1fae6e; stroke: #0e7a4c; stroke-width: 1.6; }
+      .curnode { fill: #f5a524; stroke: #a56a00; stroke-width: 2; }
+      .targetnode { fill: #35d68f; stroke: #0e7a4c; stroke-width: 2; }
+      .label { font-size: 14px; fill: #16241d; text-anchor: middle; }
+      .rootlabel { font-size: 15px; fill: #ffffff; font-weight: bold; text-anchor: middle; }
+      .line { stroke: #cfe3d8; stroke-width: 2; fill: none; }
+      .abspath { stroke: #1fae6e; stroke-width: 2.5; fill: none; stroke-dasharray: 6 4; marker-end: url(#a1); }
+      .relpath { stroke: #f5a524; stroke-width: 2.5; fill: none; stroke-dasharray: 6 4; marker-end: url(#a2); }
+      .caption { font-size: 14px; fill: #4c5f56; text-anchor: middle; font-family: Vazirmatn, sans-serif; }
+      .heading { font-size: 16px; font-weight: bold; fill: #16241d; text-anchor: middle; }
+    </style>
+    <marker id="a1" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#1fae6e"/></marker>
+    <marker id="a2" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#f5a524"/></marker>
+  </defs>
+
+  <text class="heading" x="380" y="25">cd /usr/bin ⟵⟶ cd ../../usr/bin</text>
+
+  <!-- tree structure -->
+  <rect class="rootnode" x="345" y="50" width="70" height="36" rx="8"/>
+  <text class="rootlabel" x="380" y="73">/</text>
+
+  <path class="line" d="M380,86 L150,140"/>
+  <path class="line" d="M380,86 L380,140"/>
+  <path class="line" d="M380,86 L610,140"/>
+
+  <rect class="node" x="105" y="140" width="90" height="34" rx="8"/>
+  <text class="label" x="150" y="162">home</text>
+
+  <rect class="targetnode" x="335" y="140" width="90" height="34" rx="8"/>
+  <text class="label" x="380" y="162" fill="#ffffff">usr</text>
+
+  <rect class="node" x="565" y="140" width="90" height="34" rx="8"/>
+  <text class="label" x="610" y="162">etc</text>
+
+  <path class="line" d="M150,174 L150,228"/>
+  <rect class="node" x="105" y="228" width="90" height="34" rx="8"/>
+  <text class="label" x="150" y="250">sahar</text>
+
+  <path class="line" d="M380,174 L380,228"/>
+  <rect class="targetnode" x="335" y="228" width="90" height="34" rx="8"/>
+  <text class="label" x="380" y="250" fill="#ffffff">bin</text>
+
+  <path class="line" d="M150,262 L150,316"/>
+  <rect class="curnode" x="95" y="316" width="110" height="34" rx="8"/>
+  <text class="label" x="150" y="338" fill="#ffffff">projects (شما اینجایید)</text>
+
+  <!-- absolute path arrow: from root down to usr/bin -->
+  <path class="abspath" d="M415,68 C 520,120 420,190 420,228"/>
+
+  <!-- relative path arrow: from current dir up and over to usr/bin -->
+  <path class="relpath" d="M150,316 C 60,270 300,270 380,228"/>
+
+  <text class="caption" x="560" y="110" fill="#1fae6e" font-weight="bold">Absolute: /usr/bin</text>
+  <text class="caption" x="230" y="290" fill="#a56a00" font-weight="bold">Relative: ../../usr/bin</text>
+</svg>
